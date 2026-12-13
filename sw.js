@@ -1,4 +1,4 @@
-const CACHE_NAME = 'connor-fc-v6-cel-glb-bloom';
+const CACHE_NAME = 'connor-fc-v7-pause-ipad-scale';
 const CORE_ASSETS = [
   './',
   './index.html',

@@ -627,8 +627,8 @@
           </div>
         </div>
 
-        <!-- 16:9 Playable 3D WebGL Arena Stage -->
-        <div class="relative w-full aspect-[860/480] rounded-[16px] overflow-hidden border-[3px] border-[#162e26] bg-[#162e26]">
+        <!-- Responsive Playable 3D WebGL Arena Stage (scales cleanly across 4:3 iPad, Portrait, & 16:9 Desktop) -->
+        <div id="arcadeStageBox" class="relative w-full min-h-[380px] sm:min-h-[450px] lg:min-h-0 aspect-[4/3] sm:aspect-[16/10] lg:aspect-[16/9] rounded-[16px] overflow-hidden border-[3px] border-[#162e26] bg-[#162e26]">
           <canvas id="adlerArcadeCanvas" class="w-full h-full block touch-none"></canvas>
         </div>
 
@@ -3237,6 +3237,9 @@
 
       /* ---------- NAVIGATION ---------- */
       function switchTab(tabId) {
+        if (tabId !== 'arcade' && arcadeInstance && typeof arcadeInstance.pauseGame === 'function') {
+          arcadeInstance.pauseGame(true);
+        }
         state.activeTab = tabId;
         saveState();
 

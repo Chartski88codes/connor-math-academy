@@ -4,27 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Connor FC" />
   <meta name="theme-color" content="#162e26" />
   <title>Connor FC — Alpine Strikers 3D</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="icon" type="image/svg+xml" href="assets/connor-fc-crest.svg" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=JetBrains+Mono:wght@700;800&display=swap');
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-    html, body { margin: 0; padding: 0; width: 100%; height: 100dvh; overflow: hidden; background: #162e26; font-family: 'Archivo', sans-serif; user-select: none; -webkit-user-select: none; }
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; height: 100dvh; overflow: hidden; background: #162e26; font-family: 'Archivo', sans-serif; user-select: none; -webkit-user-select: none; }
     .mono-math { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
   </style>
 </head>
-<body class="w-screen h-[100dvh] relative overflow-hidden bg-[#162e26]">
+<body class="w-screen h-full h-[100dvh] relative overflow-hidden bg-[#162e26]">
   <!-- Edge-to-Edge 100% Full-Screen 3D WebGL Stage -->
   <div id="fullStage" class="w-full h-full relative overflow-hidden">
     <canvas id="adlerArcadeCanvas" class="w-full h-full block touch-none"></canvas>
   </div>
-
-  <!-- Back to Expedition Pill (Bottom-Center subtle link) -->
-  <a href="index.html" class="fixed top-3 left-1/2 -translate-x-1/2 z-30 px-3 py-1 rounded-full bg-[#162e26]/85 hover:bg-[#1b4332] text-[#faf5e8] border border-white/20 text-[11px] font-extrabold tracking-wide transition">
-    Zur Mathe-Expedition
-  </a>
 
   <script src="js/three.min.js"></script>
   <script src="js/three-addons.js"></script>
@@ -69,7 +68,8 @@
         kitId: saved.equippedKit || 'sge-home',
         ballId: saved.equippedBall || 'crimson',
         difficulty: 2,
-        freePlay: true
+        freePlay: true,
+        exitUrl: 'index.html'
       });
     })();
   </script>

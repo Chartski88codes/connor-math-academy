@@ -48,6 +48,9 @@
       this.freePlay = false;
 
       this.phase = 'idle';
+      this.prePausePhase = 'playing';
+      this.exitUrl = '';
+      this.isPseudoFullscreen = false;
       this.matchTime = MATCH_DURATION;
       this.overtime = false;
       this.scoreHome = 0;
@@ -70,6 +73,7 @@
       this.keys = {};
       this.prevPadShoot = false;
       this.prevPadPass = false;
+      this.prevPadPause = false;
 
       this.players = [];
       this.boostPads = [];
@@ -79,6 +83,7 @@
       this.glbAnimations = [];
 
       this.rafId = null;
+      this.pausePadTimer = null;
       this.lastTs = 0;
 
       this.initThreeScene();
@@ -102,6 +107,7 @@
       if (opts.ballId && BALL_PALETTES[opts.ballId]) this.ballId = opts.ballId;
       if (typeof opts.difficulty === 'number') this.difficulty = opts.difficulty;
       if (typeof opts.freePlay === 'boolean') this.freePlay = opts.freePlay;
+      if (typeof opts.exitUrl === 'string') this.exitUrl = opts.exitUrl;
 
       if (kitChanged) this.refreshHomeKitMaterials();
       if (ballChanged) this.refreshBallMaterial();
@@ -910,76 +916,157 @@
     }
 
     /* ==================== HUD & TWIN-STICK OVERLAY ==================== */
+    injectStageStyles() {
+      if (typeof document === 'undefined' || !document.head || document.getElementById('s3dStageStyles')) return;
+      const st = document.createElement('style');
+      st.id = 's3dStageStyles';
+      st.textContent = `
+        .s3d-stage:fullscreen,
+        .s3d-stage:-webkit-full-screen,
+        .s3d-stage.s3d-pseudo-fullscreen {
+          position: fixed !important;
+          inset: 0 !important;
+          width: 100vw !important;
+          height: 100dvh !important;
+          max-width: none !important;
+          max-height: none !important;
+          min-height: 0 !important;
+          aspect-ratio: auto !important;
+          margin: 0 !important;
+          border: 0 !important;
+          border-radius: 0 !important;
+          z-index: 9999 !important;
+          background: #162e26 !important;
+        }
+        #strikers3dHud {
+          padding-top: max(10px, env(safe-area-inset-top));
+          padding-right: max(10px, env(safe-area-inset-right));
+          padding-bottom: max(10px, env(safe-area-inset-bottom));
+          padding-left: max(10px, env(safe-area-inset-left));
+        }
+        #s3dStickZone {
+          width: clamp(84px, 16vmin, 132px);
+          height: clamp(84px, 16vmin, 132px);
+        }
+        #s3dStickKnob {
+          width: clamp(36px, 7vmin, 52px);
+          height: clamp(36px, 7vmin, 52px);
+        }
+        #s3dBtnPass {
+          width: clamp(50px, 10vmin, 66px);
+          height: clamp(50px, 10vmin, 66px);
+        }
+        #s3dBtnShoot {
+          width: clamp(64px, 12.5vmin, 84px);
+          height: clamp(64px, 12.5vmin, 84px);
+        }
+        .s3d-compact #s3dModalCard {
+          padding: 12px 14px !important;
+        }
+        .s3d-compact #s3dStickZone {
+          width: 78px !important;
+          height: 78px !important;
+        }
+        .s3d-compact #s3dStickKnob {
+          width: 34px !important;
+          height: 34px !important;
+        }
+        .s3d-compact #s3dBtnPass {
+          width: 48px !important;
+          height: 48px !important;
+        }
+        .s3d-compact #s3dBtnShoot {
+          width: 60px !important;
+          height: 60px !important;
+        }
+      `;
+      document.head.appendChild(st);
+    }
+
     buildHudOverlay() {
       if (!this.container || typeof document === 'undefined' || !document.createElement) return;
-      this.container.style.position = 'relative';
+      this.injectStageStyles();
+      this.container.style.position = this.container.style.position || 'relative';
+      if (this.container.classList) this.container.classList.add('s3d-stage');
 
       const hud = document.createElement('div');
       hud.id = 'strikers3dHud';
-      hud.className = 'absolute inset-0 pointer-events-none flex flex-col justify-between p-2.5 sm:p-4 select-none';
+      hud.className = 'absolute inset-0 pointer-events-none flex flex-col justify-between select-none';
       hud.innerHTML = `
-        <div class="flex items-start justify-between gap-2 z-20">
-          <div class="px-3 py-1.5 rounded-xl bg-[#162e26]/92 text-[#faf5e8] border-2 border-[#faf5e8]/25 shadow-lg flex items-center gap-2.5 text-xs sm:text-sm font-black mono-math">
+        <div class="flex flex-wrap items-center justify-between gap-1.5 sm:gap-2 z-20">
+          <div class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#162e26]/92 text-[#faf5e8] border-2 border-[#faf5e8]/25 shadow-lg flex items-center gap-2 text-xs sm:text-sm font-black mono-math">
             <span class="text-[#ff4d5e]">CFC</span>
-            <span id="s3dScoreHome" class="text-base sm:text-lg">0</span>
+            <span id="s3dScoreHome" class="text-sm sm:text-lg">0</span>
             <span class="text-[#c7dfd4]">:</span>
-            <span id="s3dScoreAway" class="text-base sm:text-lg">0</span>
+            <span id="s3dScoreAway" class="text-sm sm:text-lg">0</span>
             <span class="text-[#38bdf8]">ALP</span>
             <span class="h-4 w-px bg-white/20 mx-0.5"></span>
             <span id="s3dClock" class="text-[#fef3c7]">01:15</span>
           </div>
 
-          <div class="flex items-center gap-2">
-            <div class="hidden sm:flex flex-col gap-1 bg-[#162e26]/90 px-2.5 py-1.5 rounded-xl border border-white/20 w-36">
-              <div class="flex justify-between text-[10px] font-extrabold text-[#fef3c7]">
-                <span>HYPER-ADLER</span>
+          <div class="flex items-center gap-1.5 sm:gap-2">
+            <div class="flex flex-col gap-0.5 bg-[#162e26]/90 px-2 sm:px-2.5 py-1 rounded-xl border border-white/20 w-24 sm:w-36">
+              <div class="flex justify-between text-[9px] sm:text-[10px] font-extrabold text-[#fef3c7]">
+                <span>HYPER</span>
                 <span id="s3dHyperPct" class="mono-math">50%</span>
               </div>
-              <div class="h-2 rounded-full bg-black/50 overflow-hidden">
+              <div class="h-1.5 sm:h-2 rounded-full bg-black/50 overflow-hidden">
                 <div id="s3dHyperFill" class="h-full bg-gradient-to-r from-[#f59e0b] to-[#e1000f] transition-all duration-100" style="width:50%"></div>
               </div>
             </div>
 
-            <span id="s3dPadBadge" class="hidden px-2.5 py-1.5 rounded-xl bg-[#15803d] text-white text-[11px] font-extrabold">Gamepad</span>
+            <span id="s3dPadBadge" class="hidden px-2 py-1 rounded-xl bg-[#15803d] text-white text-[11px] font-extrabold">Gamepad</span>
 
-            <button type="button" id="s3dFullscreenBtn" class="pointer-events-auto min-h-[36px] px-2.5 rounded-xl bg-[#162e26]/90 hover:bg-[#1b4332] text-[#faf5e8] border border-white/25 text-xs font-extrabold">
+            <button type="button" id="s3dPauseBtn" aria-label="Pause" class="hidden pointer-events-auto min-h-[36px] min-w-[36px] px-2.5 rounded-xl bg-[#162e26]/92 hover:bg-[#1b4332] active:scale-95 text-[#faf5e8] border border-white/30 text-xs font-extrabold mono-math flex items-center justify-center gap-1 shadow">
+              <span id="s3dPauseIcon" class="inline-flex items-center justify-center"><svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg></span>
+            </button>
+
+            <button type="button" id="s3dFullscreenBtn" class="pointer-events-auto min-h-[36px] px-2.5 rounded-xl bg-[#162e26]/92 hover:bg-[#1b4332] active:scale-95 text-[#faf5e8] border border-white/30 text-xs font-extrabold shadow">
               Vollbild
             </button>
           </div>
         </div>
 
-        <div class="my-auto flex flex-col items-center justify-center z-20">
-          <div id="s3dCallout" class="hidden px-5 py-2.5 rounded-2xl bg-[#faf5e8] text-[#162e26] border-[3px] border-[#162e26] font-black text-lg sm:text-2xl tracking-tight shadow-2xl">
+        <div class="my-auto flex flex-col items-center justify-center z-20 min-h-0 flex-1 py-1">
+          <div id="s3dCallout" class="hidden px-4 sm:px-5 py-2 sm:py-2.5 rounded-2xl bg-[#faf5e8] text-[#162e26] border-[3px] border-[#162e26] font-black text-base sm:text-2xl tracking-tight text-center shadow-2xl max-w-[92%]">
             TOOOR!
           </div>
 
-          <div id="s3dModalCard" class="pointer-events-auto max-w-md w-full mx-3 p-5 rounded-[22px] bg-[#faf5e8] text-[#162e26] border-[3px] border-[#162e26] text-center space-y-3" style="box-shadow: 0 6px 0 #162e26;">
-            <div class="inline-block px-2.5 py-0.5 rounded-full bg-[#1b4332] text-[#fef3c7] text-[11px] font-extrabold mono-math">CEL-SHADED GLTF 3D · BLOOM</div>
-            <h3 id="s3dModalTitle" class="text-xl sm:text-2xl font-black tracking-tight">Alpine Strikers 3D</h3>
+          <div id="s3dModalCard" class="pointer-events-auto max-w-md w-[92%] max-h-full overflow-y-auto p-4 sm:p-5 rounded-[22px] bg-[#faf5e8] text-[#162e26] border-[3px] border-[#162e26] text-center space-y-2.5 sm:space-y-3" style="box-shadow: 0 6px 0 #162e26;">
+            <div id="s3dModalBadge" class="inline-block px-2.5 py-0.5 rounded-full bg-[#1b4332] text-[#fef3c7] text-[10px] sm:text-[11px] font-extrabold mono-math">ALPINE STRIKERS 3D</div>
+            <h3 id="s3dModalTitle" class="text-lg sm:text-2xl font-black tracking-tight">Alpine Strikers 3D</h3>
             <p id="s3dModalSub" class="text-xs sm:text-sm text-[#496359] font-semibold leading-relaxed">
               Dribble in 360°, spiele Doppelpässe mit #7, sammle leuchtende Boost-Kristalle und halte [A] für den Zeitlupen-Hyper-Adler-Schuss!
             </p>
-            <button type="button" id="s3dStartMatchBtn" class="w-full py-3.5 px-5 rounded-xl bg-[#d90429] hover:brightness-105 text-white font-black text-sm sm:text-base border-2 border-[#162e26]" style="box-shadow: 0 4px 0 #162e26;">
+            <button type="button" id="s3dStartMatchBtn" class="w-full py-3 sm:py-3.5 px-4 sm:px-5 rounded-xl bg-[#d90429] hover:brightness-105 active:scale-[0.99] text-white font-black text-sm sm:text-base border-2 border-[#162e26]" style="box-shadow: 0 4px 0 #162e26;">
               [A] 3D-Match anpfeifen
             </button>
+            <div id="s3dModalExtraRow" class="hidden flex items-center justify-center gap-2 pt-1">
+              <button type="button" id="s3dRestartBtn" class="hidden flex-1 py-2.5 px-3 rounded-xl bg-[#e6dcc8] hover:bg-[#ddd0b6] text-[#162e26] font-extrabold text-xs sm:text-sm border-2 border-[#162e26]">
+                Neu starten
+              </button>
+              <a id="s3dExitLink" href="index.html" class="hidden flex-1 py-2.5 px-3 rounded-xl bg-[#1b4332] hover:bg-[#162e26] text-[#faf5e8] font-extrabold text-xs sm:text-sm border-2 border-[#162e26] text-center no-underline">
+                Zur Expedition
+              </a>
+            </div>
           </div>
         </div>
 
-        <div id="s3dTouchControls" class="hidden items-end justify-between w-full z-20 pb-1">
-          <div id="s3dStickZone" class="pointer-events-auto relative w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-[#162e26]/45 border-2 border-[#faf5e8]/35 flex items-center justify-center touch-none">
-            <div id="s3dStickKnob" class="w-12 h-12 rounded-full bg-[#faf5e8]/90 border-2 border-[#162e26] shadow-md pointer-events-none"></div>
+        <div id="s3dTouchControls" class="hidden items-end justify-between w-full z-20 pb-0.5">
+          <div id="s3dStickZone" class="pointer-events-auto relative rounded-full bg-[#162e26]/45 border-2 border-[#faf5e8]/40 flex items-center justify-center touch-none">
+            <div id="s3dStickKnob" class="rounded-full bg-[#faf5e8]/95 border-2 border-[#162e26] shadow-md pointer-events-none"></div>
           </div>
 
           <div class="pointer-events-auto flex items-end gap-2 sm:gap-3 touch-none">
-            <button type="button" id="s3dBtnPass" class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#faf5e8]/92 active:scale-95 text-[#162e26] border-[2.5px] border-[#162e26] font-black text-xs flex flex-col items-center justify-center shadow-lg">
-              <span class="mono-math text-[11px] text-[#15803d]">B</span>
+            <button type="button" id="s3dBtnPass" class="rounded-full bg-[#faf5e8]/92 active:scale-95 text-[#162e26] border-[2.5px] border-[#162e26] font-black text-[11px] sm:text-xs flex flex-col items-center justify-center shadow-lg">
+              <span class="mono-math text-[10px] sm:text-[11px] text-[#15803d]">B</span>
               <span id="s3dLblPass">PASS</span>
             </button>
-            <div class="flex flex-col gap-2 items-center">
-              <button type="button" id="s3dBtnTurbo" class="h-11 px-3 rounded-2xl bg-[#f59e0b]/95 active:scale-95 text-[#162e26] border-2 border-[#162e26] font-black text-[11px] flex items-center justify-center shadow-md">
+            <div class="flex flex-col gap-1.5 sm:gap-2 items-center">
+              <button type="button" id="s3dBtnTurbo" class="h-9 sm:h-11 px-2.5 sm:px-3 rounded-2xl bg-[#f59e0b]/95 active:scale-95 text-[#162e26] border-2 border-[#162e26] font-black text-[10px] sm:text-[11px] flex items-center justify-center shadow-md">
                 ZR BOOST
               </button>
-              <button type="button" id="s3dBtnShoot" class="w-[72px] h-[72px] sm:w-20 sm:h-20 rounded-full bg-[#d90429]/95 active:scale-95 text-white border-[3px] border-[#faf5e8] font-black text-xs flex flex-col items-center justify-center shadow-xl">
+              <button type="button" id="s3dBtnShoot" class="rounded-full bg-[#d90429]/95 active:scale-95 text-white border-[3px] border-[#faf5e8] font-black text-[11px] sm:text-xs flex flex-col items-center justify-center shadow-xl">
                 <span class="mono-math text-xs">A</span>
                 <span id="s3dLblShoot">SCHUSS</span>
               </button>
@@ -993,6 +1080,20 @@
       this.updateHudText();
     }
 
+    formatClockStr() {
+      if (this.overtime) return 'GOLDEN GOAL';
+      const secs = Math.max(0, Math.ceil(this.matchTime));
+      const m = Math.floor(secs / 60);
+      const s = String(secs % 60).padStart(2, '0');
+      return `0${m}:${s}`;
+    }
+
+    isInFullscreen() {
+      if (this.isPseudoFullscreen) return true;
+      if (typeof document === 'undefined') return false;
+      return !!(document.fullscreenElement || document.webkitFullscreenElement);
+    }
+
     updateHudText() {
       if (!this.hudEl) return;
       const q = (id) => this.hudEl.querySelector('#' + id);
@@ -1000,17 +1101,48 @@
       const touchRow = q('s3dTouchControls');
       const startBtn = q('s3dStartMatchBtn');
       const fsBtn = q('s3dFullscreenBtn');
+      const pauseBtn = q('s3dPauseBtn');
+      const pauseIcon = q('s3dPauseIcon');
+      const extraRow = q('s3dModalExtraRow');
+      const restartBtn = q('s3dRestartBtn');
+      const exitLink = q('s3dExitLink');
+      const modalBadge = q('s3dModalBadge');
 
-      if (fsBtn) fsBtn.textContent = this.t('Vollbild', 'Fullscreen');
+      if (fsBtn) {
+        const isStandalonePwa = typeof window !== 'undefined' && (
+          window.navigator.standalone === true ||
+          (typeof window.matchMedia === 'function' && window.matchMedia('(display-mode: standalone)').matches)
+        );
+        if (isStandalonePwa && this.exitUrl) {
+          fsBtn.classList.add('hidden');
+        } else {
+          fsBtn.classList.remove('hidden');
+          fsBtn.textContent = this.isInFullscreen()
+            ? this.t('Beenden', 'Exit')
+            : this.t('Vollbild', 'Fullscreen');
+        }
+      }
 
+      if (pauseBtn) {
+        const canPause = this.phase === 'playing' || this.phase === 'goal_replay' || this.phase === 'paused';
+        pauseBtn.classList.toggle('hidden', !canPause);
+        if (pauseIcon) {
+          pauseIcon.innerHTML = this.phase === 'paused'
+            ? '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>'
+            : '<svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>';
+        }
+      }
+
+      const showExtraExit = !!this.exitUrl;
       if (this.phase === 'idle') {
         if (modalCard) modalCard.classList.remove('hidden');
         if (touchRow) { touchRow.classList.add('hidden'); touchRow.classList.remove('flex'); }
+        if (modalBadge) modalBadge.textContent = 'ALPINE STRIKERS 3D · CEL-SHADED GLB';
         if (q('s3dModalTitle')) q('s3dModalTitle').textContent = 'Alpine Strikers 3D';
         if (q('s3dModalSub')) {
           q('s3dModalSub').textContent = this.t(
-            'Cel-Shaded 3v3 Gebirgs-Arena: Links steuern (oder WASD / Switch-Controller), [B] Doppelpass mit #7, [ZR] Turbo-Dash und [A] halten für Zeitlupen-Hyper-Adler-Schuss!',
-            'Cel-Shaded 3v3 Cliffside Arena: Steer with Left Stick (or WASD / Switch Controller), [B] 1-2 Pass with #7, [ZR] Turbo-Dash, and hold [A] for Slow-Mo Hyper-Strike!'
+            'Links steuern (oder WASD / Switch-Controller), [B] Doppelpass mit #7, [ZR] Turbo-Dash und [A] halten für Zeitlupen-Hyper-Schuss. [II / P] pausiert.',
+            'Steer with Left Stick (or WASD / Switch Controller), [B] 1-2 Pass with #7, [ZR] Turbo-Dash, hold [A] for Slow-Mo Hyper Strike. [II / P] pauses.'
           );
         }
         if (startBtn) {
@@ -1018,11 +1150,43 @@
             ? this.t('[A] Freies 3D-Testmatch starten', '[A] Start Free 3D Test Match')
             : this.t('[A] 3D-Match anpfeifen (1 Token)', '[A] Kick Off 3D Match (1 Token)');
         }
+        if (restartBtn) restartBtn.classList.add('hidden');
+        if (exitLink) {
+          exitLink.href = this.exitUrl || 'index.html';
+          exitLink.textContent = this.t('Zur Mathe-Expedition', 'Back to Math');
+          exitLink.classList.toggle('hidden', !showExtraExit);
+        }
+        if (extraRow) extraRow.classList.toggle('hidden', !showExtraExit);
+      } else if (this.phase === 'paused') {
+        if (modalCard) modalCard.classList.remove('hidden');
+        if (touchRow) { touchRow.classList.add('hidden'); touchRow.classList.remove('flex'); }
+        if (modalBadge) modalBadge.textContent = 'PAUSE';
+        if (q('s3dModalTitle')) q('s3dModalTitle').textContent = this.t('Spiel pausiert', 'Game Paused');
+        if (q('s3dModalSub')) {
+          q('s3dModalSub').textContent = this.t(
+            `Aktueller Stand: CFC ${this.scoreHome} : ${this.scoreAway} ALP · Restzeit ${this.formatClockStr()}`,
+            `Current Score: CFC ${this.scoreHome} : ${this.scoreAway} ALP · Time Left ${this.formatClockStr()}`
+          );
+        }
+        if (startBtn) startBtn.textContent = this.t('[A] Weiter spielen', '[A] Resume Match');
+        if (restartBtn) {
+          restartBtn.classList.remove('hidden');
+          restartBtn.textContent = this.freePlay
+            ? this.t('Neu starten', 'Restart Match')
+            : this.t('Match beenden', 'End Match');
+        }
+        if (exitLink) {
+          exitLink.href = this.exitUrl || 'index.html';
+          exitLink.textContent = this.t('Zur Expedition', 'Back to Math');
+          exitLink.classList.toggle('hidden', !showExtraExit);
+        }
+        if (extraRow) extraRow.classList.remove('hidden');
       } else if (this.phase === 'summary') {
         if (modalCard) modalCard.classList.remove('hidden');
         if (touchRow) { touchRow.classList.add('hidden'); touchRow.classList.remove('flex'); }
         const won = this.scoreHome > this.scoreAway;
         const draw = this.scoreHome === this.scoreAway;
+        if (modalBadge) modalBadge.textContent = this.t('ABPFIFF', 'FULL TIME');
         if (q('s3dModalTitle')) {
           q('s3dModalTitle').textContent = won
             ? this.t(`Gipfelsieg! ${this.scoreHome} : ${this.scoreAway}`, `Summit Victory! ${this.scoreHome} : ${this.scoreAway}`)
@@ -1039,6 +1203,13 @@
             ? this.t('[A] Revanche spielen (Test-Modus)', '[A] Play Rematch (Free Test)')
             : this.t('[A] Neues Match (1 Token)', '[A] Play Again (1 Token)');
         }
+        if (restartBtn) restartBtn.classList.add('hidden');
+        if (exitLink) {
+          exitLink.href = this.exitUrl || 'index.html';
+          exitLink.textContent = this.t('Zur Mathe-Expedition', 'Back to Math');
+          exitLink.classList.toggle('hidden', !showExtraExit);
+        }
+        if (extraRow) extraRow.classList.toggle('hidden', !showExtraExit);
       } else {
         if (modalCard) modalCard.classList.add('hidden');
         if (touchRow) { touchRow.classList.remove('hidden'); touchRow.classList.add('flex'); }
@@ -1052,14 +1223,7 @@
       if (q('s3dScoreAway')) q('s3dScoreAway').textContent = String(this.scoreAway);
 
       if (q('s3dClock')) {
-        if (this.overtime) {
-          q('s3dClock').textContent = 'GOLDEN GOAL';
-        } else {
-          const secs = Math.max(0, Math.ceil(this.matchTime));
-          const m = Math.floor(secs / 60);
-          const s = String(secs % 60).padStart(2, '0');
-          q('s3dClock').textContent = `0${m}:${s}`;
-        }
+        q('s3dClock').textContent = this.formatClockStr();
       }
 
       const hp = Math.round(clamp(this.hyperMeter, 0, 100));
@@ -1092,12 +1256,189 @@
       this._calloutTimer = setTimeout(() => el.classList.add('hidden'), (durationSec || 1.4) * 1000);
     }
 
+    /* ==================== PAUSE & FULLSCREEN CONTROLS ==================== */
+    pauseGame(silent) {
+      if (this.phase !== 'playing' && this.phase !== 'goal_replay') return;
+      this.prePausePhase = this.phase;
+      this.phase = 'paused';
+      if (this.rafId && typeof cancelAnimationFrame === 'function') {
+        cancelAnimationFrame(this.rafId);
+        this.rafId = null;
+      }
+      this.timeScale = 1.0;
+      this.input.chargingShot = false;
+      this.input.hyperCharging = false;
+      this.input.shotCharge = 0;
+      this.touchMoveX = 0;
+      this.touchMoveZ = 0;
+      this.keys = {};
+      const knob = this.hudEl && this.hudEl.querySelector('#s3dStickKnob');
+      if (knob) knob.style.transform = 'translate(0px, 0px)';
+      if (this.connor && this.connor.chargeRing) this.connor.chargeRing.material.opacity = 0;
+
+      this.updateHudText();
+      this.renderSingleFrame();
+      if (!silent && this.cb.onSfx) this.cb.onSfx('tap');
+
+      // Lightweight controller polling while paused so Switch '+' or 'A' can resume
+      if (!this.pausePadTimer && typeof setInterval === 'function') {
+        this.pausePadTimer = setInterval(() => {
+          if (this.phase !== 'paused') {
+            clearInterval(this.pausePadTimer);
+            this.pausePadTimer = null;
+            return;
+          }
+          if (typeof navigator === 'undefined' || typeof navigator.getGamepads !== 'function') return;
+          const pads = navigator.getGamepads() || [];
+          for (let i = 0; i < pads.length; i++) {
+            const gp = pads[i];
+            if (!gp || !gp.connected) continue;
+            const pausePressed = !!(gp.buttons[9] && gp.buttons[9].pressed);
+            const resumePressed = !!(gp.buttons[0] && gp.buttons[0].pressed);
+            if ((pausePressed && !this.prevPadPause) || (resumePressed && !this.prevPadShoot)) {
+              this.prevPadPause = pausePressed;
+              this.prevPadShoot = resumePressed;
+              this.resumeGame();
+              return;
+            }
+            this.prevPadPause = pausePressed;
+            this.prevPadShoot = resumePressed;
+            break;
+          }
+        }, 90);
+      }
+    }
+
+    resumeGame() {
+      if (this.phase !== 'paused') return;
+      if (this.pausePadTimer) {
+        clearInterval(this.pausePadTimer);
+        this.pausePadTimer = null;
+      }
+      this.phase = this.prePausePhase || 'playing';
+      this.updateHudText();
+      this.refreshLiveScorebug();
+      if (this.cb.onSfx) this.cb.onSfx('tap');
+      this.startLoop();
+    }
+
+    togglePause() {
+      if (this.phase === 'playing' || this.phase === 'goal_replay') this.pauseGame();
+      else if (this.phase === 'paused') this.resumeGame();
+    }
+
+    enterPseudoFullscreen() {
+      if (!this.container) return;
+      if (this.container.classList) this.container.classList.add('s3d-pseudo-fullscreen');
+      if (typeof document !== 'undefined' && document.body) {
+        this._prevBodyOverflow = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+      }
+      this.isPseudoFullscreen = true;
+      this.updateHudText();
+      this.resize();
+      setTimeout(() => this.resize(), 60);
+    }
+
+    exitPseudoFullscreen() {
+      if (!this.container) return;
+      if (this.container.classList) this.container.classList.remove('s3d-pseudo-fullscreen');
+      if (typeof document !== 'undefined' && document.body) {
+        document.body.style.overflow = this._prevBodyOverflow || '';
+      }
+      this.isPseudoFullscreen = false;
+      this.updateHudText();
+      this.resize();
+      setTimeout(() => this.resize(), 60);
+    }
+
+    toggleFullscreen() {
+      if (typeof document === 'undefined') return;
+      const fsEl = document.fullscreenElement || document.webkitFullscreenElement;
+      if (fsEl || this.isPseudoFullscreen) {
+        if (fsEl) {
+          const exitFn = document.exitFullscreen || document.webkitExitFullscreen;
+          if (typeof exitFn === 'function') {
+            try {
+              const p = exitFn.call(document);
+              if (p && typeof p.catch === 'function') p.catch(() => {});
+            } catch (e) {}
+          }
+        }
+        if (this.isPseudoFullscreen) this.exitPseudoFullscreen();
+        setTimeout(() => { this.updateHudText(); this.resize(); }, 80);
+        return;
+      }
+
+      const target = this.container || this.canvas;
+      const rect = target.getBoundingClientRect ? target.getBoundingClientRect() : { width: 860, height: 480 };
+      const isEmbeddedSmaller = typeof window !== 'undefined' && (window.innerWidth - rect.width > 40 || window.innerHeight - rect.height > 40);
+      const reqFn = target && (target.requestFullscreen || target.webkitRequestFullscreen || target.webkitRequestFullScreen);
+      const canNativeFs = !!(document.fullscreenEnabled || document.webkitFullscreenEnabled) && typeof reqFn === 'function';
+
+      if (canNativeFs) {
+        try {
+          const res = reqFn.call(target);
+          if (res && typeof res.then === 'function') {
+            res.then(() => {
+              this.updateHudText();
+              this.resize();
+              setTimeout(() => this.resize(), 80);
+            }).catch(() => {
+              if (isEmbeddedSmaller) this.enterPseudoFullscreen();
+              else this.flashCallout(this.t('iPad-Vollbild: Teilen → „Zum Home-Bildschirm“', 'iPad Fullscreen: Share → Add to Home Screen'), 2.8);
+            });
+            return;
+          }
+          setTimeout(() => { this.updateHudText(); this.resize(); }, 80);
+          return;
+        } catch (e) {}
+      }
+
+      // iPad Safari & browsers blocking element fullscreen: expand embedded stage via CSS, or guide user on full-page play.html
+      if (isEmbeddedSmaller) {
+        this.enterPseudoFullscreen();
+      } else {
+        this.flashCallout(this.t('iPad-Vollbild: Teilen → „Zum Home-Bildschirm“', 'iPad Fullscreen: Share → Add to Home Screen'), 2.8);
+      }
+    }
+
     /* ==================== INPUTS ==================== */
     bindInputs() {
       if (typeof window === 'undefined') return;
-      window.addEventListener('resize', () => this.resize());
+      const syncSize = () => this.resize();
+      window.addEventListener('resize', syncSize);
+      window.addEventListener('orientationchange', () => setTimeout(syncSize, 120));
+      if (window.visualViewport && typeof window.visualViewport.addEventListener === 'function') {
+        window.visualViewport.addEventListener('resize', syncSize);
+      }
+      if (typeof ResizeObserver === 'function' && this.container) {
+        this._resizeObserver = new ResizeObserver(() => this.resize());
+        this._resizeObserver.observe(this.container);
+      }
+
+      if (typeof document !== 'undefined') {
+        const onFsChange = () => {
+          this.updateHudText();
+          setTimeout(syncSize, 50);
+        };
+        document.addEventListener('fullscreenchange', onFsChange);
+        document.addEventListener('webkitfullscreenchange', onFsChange);
+        document.addEventListener('visibilitychange', () => {
+          if (document.hidden && (this.phase === 'playing' || this.phase === 'goal_replay')) {
+            this.pauseGame(true);
+          }
+        });
+      }
 
       window.addEventListener('keydown', (e) => {
+        if ((e.code === 'Escape' || e.code === 'KeyP') && !e.repeat) {
+          if (this.phase === 'playing' || this.phase === 'goal_replay' || this.phase === 'paused') {
+            e.preventDefault();
+            this.togglePause();
+            return;
+          }
+        }
         if (this.phase !== 'playing') return;
         this.keys[e.code] = true;
         if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) e.preventDefault();
@@ -1123,16 +1464,40 @@
       if (startBtn) {
         startBtn.addEventListener('click', (e) => {
           e.preventDefault();
-          if (this.cb.onRequestStart) this.cb.onRequestStart();
+          if (this.phase === 'paused') {
+            this.resumeGame();
+          } else if (this.cb.onRequestStart) {
+            this.cb.onRequestStart();
+          }
+        });
+      }
+
+      const pauseBtn = this.hudEl.querySelector('#s3dPauseBtn');
+      if (pauseBtn) {
+        pauseBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          this.togglePause();
+        });
+      }
+
+      const restartBtn = this.hudEl.querySelector('#s3dRestartBtn');
+      if (restartBtn) {
+        restartBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          if (this.pausePadTimer) { clearInterval(this.pausePadTimer); this.pausePadTimer = null; }
+          if (this.freePlay) {
+            this.startNewRun();
+          } else {
+            this.endMatch();
+          }
         });
       }
 
       const fsBtn = this.hudEl.querySelector('#s3dFullscreenBtn');
       if (fsBtn) {
-        fsBtn.addEventListener('click', () => {
-          const target = this.container || this.canvas;
-          if (!document.fullscreenElement && target.requestFullscreen) target.requestFullscreen().catch(() => {});
-          else if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen().catch(() => {});
+        fsBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          this.toggleFullscreen();
         });
       }
 
@@ -1219,7 +1584,13 @@
           const shootPressed = !!(gp.buttons[0] && gp.buttons[0].pressed) || !!(gp.buttons[2] && gp.buttons[2].pressed);
           const passPressed = !!(gp.buttons[1] && gp.buttons[1].pressed);
           const turboPressed = !!(gp.buttons[7] && gp.buttons[7].pressed) || !!(gp.buttons[5] && gp.buttons[5].pressed);
+          const pausePressed = !!(gp.buttons[9] && gp.buttons[9].pressed);
 
+          if (pausePressed && !this.prevPadPause) {
+            this.prevPadPause = true;
+            this.togglePause();
+            break;
+          }
           if (shootPressed && !this.prevPadShoot) this.onActionADown();
           if (!shootPressed && this.prevPadShoot) this.onActionAUp();
           if (passPressed && !this.prevPadPass) this.onActionBPress();
@@ -1227,6 +1598,7 @@
 
           this.prevPadShoot = shootPressed;
           this.prevPadPass = passPressed;
+          this.prevPadPause = pausePressed;
           break;
         }
       }
@@ -1391,6 +1763,10 @@
     }
 
     startNewRun() {
+      if (this.pausePadTimer) {
+        clearInterval(this.pausePadTimer);
+        this.pausePadTimer = null;
+      }
       this.scoreHome = 0;
       this.scoreAway = 0;
       this.runCoins = 0;
@@ -1406,7 +1782,10 @@
       this.refreshLiveScorebug();
       this.flashCallout(this.t('ANSTOSS · 2.962 M!', 'KICK OFF · 2,962 M!'), 1.4);
       if (this.cb.onSfx) this.cb.onSfx('goal');
+      this.startLoop();
+    }
 
+    startLoop() {
       if (!this.rafId && typeof requestAnimationFrame === 'function') {
         this.lastTs = performance.now();
         const loop = (ts) => {
@@ -1915,17 +2294,20 @@
 
     updateCamera(rawDt) {
       if (!this.camera) return;
+      const aspect = this.camera.aspect || 1.78;
+      const narrowPull = aspect < 1.55 ? clamp((1.55 - aspect) * 9.5, 0, 7.2) : 0;
+
       if (this.phase === 'goal_replay') {
         const focusX = this.lastScorerTeam === 'home' ? (PITCH_HALF_X - 4) : (-PITCH_HALF_X + 4);
-        this.cameraPosTarget.set(focusX * 0.72, 7.2, 13.0);
+        this.cameraPosTarget.set(focusX * 0.72, 7.2 + narrowPull * 0.4, 13.0 + narrowPull * 0.7);
         this.cameraLookTarget.set(focusX, 1.45, 0);
       } else if (this.input.hyperCharging && this.connor) {
-        this.cameraPosTarget.set(this.connor.x - 6.2, 4.8, this.connor.z + 6.4);
+        this.cameraPosTarget.set(this.connor.x - 6.2, 4.8 + narrowPull * 0.35, this.connor.z + 6.4 + narrowPull * 0.5);
         this.cameraLookTarget.set(this.connor.x + 8.0, 1.4, this.connor.z * 0.4);
       } else {
         const fx = (this.ball.x * 0.62 + this.connor.x * 0.38);
         const fz = (this.ball.z * 0.5 + this.connor.z * 0.5);
-        this.cameraPosTarget.set(clamp(fx * 0.58, -11, 11), 16.2, 21.6 + fz * 0.28);
+        this.cameraPosTarget.set(clamp(fx * 0.58, -11, 11), 16.2 + narrowPull * 0.65, 21.6 + narrowPull + fz * 0.28);
         this.cameraLookTarget.set(fx * 0.72, 0.9, fz * 0.35);
       }
 
@@ -1983,13 +2365,26 @@
     resize() {
       if (!this.renderer || !this.camera) return;
       const rect = (this.container || this.canvas).getBoundingClientRect();
-      const w = Math.max(320, Math.round(rect.width || 860));
+      const w = Math.max(280, Math.round(rect.width || 860));
       const h = Math.max(180, Math.round(rect.height || w * (480 / 860)));
-      this.camera.aspect = w / h;
+      const aspect = w / h;
+      this.camera.aspect = aspect;
+
+      // Horizontal-safe responsive FOV so 4:3 iPad & portrait orientations keep pitch width visible
+      const targetHFovRad = (72 * Math.PI) / 180;
+      const vFovRad = 2 * Math.atan(Math.tan(targetHFovRad * 0.5) / Math.max(0.62, aspect));
+      this.camera.fov = clamp((vFovRad * 180) / Math.PI, 43, 74);
       this.camera.updateProjectionMatrix();
+
+      const dpr = Math.min((typeof window !== 'undefined' && window.devicePixelRatio) || 1, 2);
+      this.renderer.setPixelRatio(dpr);
       this.renderer.setSize(w, h, false);
       if (this.composer) {
+        if (typeof this.composer.setPixelRatio === 'function') this.composer.setPixelRatio(dpr);
         this.composer.setSize(w, h);
+      }
+      if (this.hudEl && this.hudEl.classList) {
+        this.hudEl.classList.toggle('s3d-compact', h < 440 || w < 520);
       }
       this.renderSingleFrame();
     }
