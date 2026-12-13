@@ -627,19 +627,19 @@
           </div>
         </div>
 
-        <!-- 16:9 Playable Canvas with Painted Nano Banana Alpenglow Stadium Backdrop -->
-        <div class="relative w-full rounded-[16px] overflow-hidden border-[3px] border-[#162e26] bg-[#162e26]">
-          <canvas id="adlerArcadeCanvas" class="w-full block aspect-[860/480] touch-none cursor-pointer"></canvas>
+        <!-- 16:9 Playable 3D WebGL Arena Stage -->
+        <div class="relative w-full aspect-[860/480] rounded-[16px] overflow-hidden border-[3px] border-[#162e26] bg-[#162e26]">
+          <canvas id="adlerArcadeCanvas" class="w-full h-full block touch-none"></canvas>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
           <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#cfc3ab]">
-            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip1_title">Etappe 1 · Gipfel-Sprint</div>
-            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip1_desc">Tippe aufs Feld zum Springen (2× für Doppelsprung). Sammle Münzen und +1S Bonus-Schüsse bis zum Strafraum.</p>
+            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip1_title">360° Steuerung &amp; Switch-Controller</div>
+            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip1_desc">Linker Touch-Stick (oder WASD / Bluetooth Nintendo Switch Controller) zum Dribbeln. [B] spielt Doppelpässe mit #7, [ZR] zündet den Turbo-Dash.</p>
           </div>
           <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#cfc3ab]">
-            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip2_title">Etappe 2 · Gebirgstor-Finale</div>
-            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip2_desc">Wische vom Ball in den Torwinkel. Ein Bogen beim Wischen gibt Effet (×2 Punkte im goldenen Ring).</p>
+            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip2_title">[A] Kurvenschuss, Grätsche &amp; Hyper-Adler</div>
+            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip2_desc">Halte [A] mit Ball für harte Effet-Schüsse (bei 100 % Energie: Zeitlupen-Hyper-Adler-Schuss!). Ohne Ball führt [A] eine Grätsche aus.</p>
           </div>
         </div>
       </div>
@@ -740,6 +740,7 @@
 
   </main>
 
+  <script src="js/three.min.js"></script>
   <script src="js/arcade-game.js"></script>
 
   <script>
@@ -787,13 +788,13 @@
           lbl_pick_unit: 'Kleinere Ziel-Einheit wählen:',
           btn_ruler: 'Lineal: Doppelt unterstreichen',
           btn_shoot_check: 'Abschluss prüfen',
-          arcade_title: 'Gipfel-Sprint & Torjäger',
-          btn_start_arcade: 'Lauf starten (1 Token)',
+          arcade_title: 'Alpine Strikers 3D · 3v3 Gebirgs-Arena',
+          btn_start_arcade: '3D-Match starten (1 Token)',
           btn_earn_more: 'Tokens im Training',
-          arc_tip1_title: 'Etappe 1 · Gipfel-Sprint',
-          arc_tip1_desc: 'Tippe aufs Feld zum Springen (2× für Doppelsprung). Sammle Münzen und +1S Bonus-Schüsse bis zum Strafraum.',
-          arc_tip2_title: 'Etappe 2 · Gebirgstor-Finale',
-          arc_tip2_desc: 'Wische vom Ball in den Torwinkel. Ein Bogen beim Wischen gibt Effet (×2 Punkte im goldenen Ring).',
+          arc_tip1_title: '360° Steuerung & Switch-Controller',
+          arc_tip1_desc: 'Linker Touch-Stick (oder WASD / Bluetooth Nintendo Switch Controller) zum Dribbeln. [B] spielt Doppelpässe mit #7, [ZR] zündet den Turbo-Dash.',
+          arc_tip2_title: '[A] Kurvenschuss, Grätsche & Hyper-Adler',
+          arc_tip2_desc: 'Halte [A] mit Ball für harte Effet-Schüsse (bei 100 % Energie: Zeitlupen-Hyper-Adler-Schuss!). Ohne Ball führt [A] eine Grätsche aus.',
           locker_card_title: 'Berghütten-Kabine',
           locker_kits_title: 'Trikots · Eintracht-Expedition',
           locker_balls_title: 'Spielbälle für das Finale',
@@ -837,13 +838,13 @@
           lbl_pick_unit: 'Select smaller target unit:',
           btn_ruler: 'Ruler: Double-underline',
           btn_shoot_check: 'Check Answer',
-          arcade_title: 'Alpine Sprint & Striker',
-          btn_start_arcade: 'Start Run (1 Token)',
+          arcade_title: 'Alpine Strikers 3D · 3v3 Mountain Arena',
+          btn_start_arcade: 'Kick Off 3D Match (1 Token)',
           btn_earn_more: 'Earn Tokens',
-          arc_tip1_title: 'Stage 1 · Alpine Sprint',
-          arc_tip1_desc: 'Tap the pitch to jump (2× for double jump). Collect coins and +1S bonus shots on the way to the box.',
-          arc_tip2_title: 'Stage 2 · Mountain Goal Finale',
-          arc_tip2_desc: 'Swipe from the ball toward the top corners. Curve your swipe for spin (×2 inside golden ring).',
+          arc_tip1_title: '360° Analog & Switch Controller Support',
+          arc_tip1_desc: 'Left Touch Stick (or WASD / Bluetooth Nintendo Switch Controller) to dribble. [B] plays 1-2 passes with #7, [ZR] triggers Turbo-Dash.',
+          arc_tip2_title: '[A] Curve Shot, Slide Tackle & Hyper-Strike',
+          arc_tip2_desc: 'Hold [A] with the ball to charge curved shots (at 100% Hyper: Slow-Mo Hyper-Eagle Strike!). Without the ball, [A] performs a slide tackle.',
           locker_card_title: 'Mountain Clubhouse',
           locker_kits_title: 'Club Kits · Eintracht Expedition',
           locker_balls_title: 'Finale Matchballs',

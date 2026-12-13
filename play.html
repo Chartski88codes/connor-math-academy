@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#162e26" />
+  <title>Connor FC — Alpine Strikers 3D</title>
+  <link rel="icon" type="image/svg+xml" href="assets/connor-fc-crest.svg" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=JetBrains+Mono:wght@700;800&display=swap');
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+    html, body { margin: 0; padding: 0; width: 100%; height: 100dvh; overflow: hidden; background: #162e26; font-family: 'Archivo', sans-serif; user-select: none; -webkit-user-select: none; }
+    .mono-math { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body class="w-screen h-[100dvh] relative overflow-hidden bg-[#162e26]">
+  <!-- Edge-to-Edge 100% Full-Screen 3D WebGL Stage -->
+  <div id="fullStage" class="w-full h-full relative overflow-hidden">
+    <canvas id="adlerArcadeCanvas" class="w-full h-full block touch-none"></canvas>
+  </div>
+
+  <!-- Back to Expedition Pill (Bottom-Center subtle link) -->
+  <a href="index.html" class="fixed top-3 left-1/2 -translate-x-1/2 z-30 px-3 py-1 rounded-full bg-[#162e26]/85 hover:bg-[#1b4332] text-[#faf5e8] border border-white/20 text-[11px] font-extrabold tracking-wide transition">
+    Zur Mathe-Expedition
+  </a>
+
+  <script src="js/three.min.js"></script>
+  <script src="js/arcade-game.js"></script>
+  <script>
+    (function () {
+      let audioCtx = null;
+      function sfx(kind) {
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const now = audioCtx.currentTime;
+          const tone = (f, s, d, t, v) => {
+            const o = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            o.type = t || 'triangle';
+            o.frequency.setValueAtTime(f, now + s);
+            g.gain.setValueAtTime(v || 0.12, now + s);
+            g.gain.exponentialRampToValueAtTime(0.001, now + s + d);
+            o.connect(g); g.connect(audioCtx.destination);
+            o.start(now + s); o.stop(now + s + d);
+          };
+          if (kind === 'goal') { tone(523, 0, 0.12); tone(659, 0.09, 0.12); tone(784, 0.18, 0.15); tone(1046, 0.3, 0.34); }
+          else if (kind === 'whistle') { tone(2400, 0, 0.1, 'sine', 0.08); tone(2250, 0.12, 0.16, 'sine', 0.08); }
+          else if (kind === 'kick') { tone(150, 0, 0.1, 'triangle', 0.16); }
+          else if (kind === 'jump') { tone(360, 0, 0.08, 'sine', 0.08); tone(540, 0.05, 0.09, 'sine', 0.08); }
+          else if (kind === 'coin') { tone(988, 0, 0.07, 'sine', 0.1); tone(1318, 0.06, 0.12, 'sine', 0.1); }
+          else { tone(700, 0, 0.035, 'sine', 0.05); }
+        } catch (e) {}
+      }
+
+      const saved = JSON.parse(localStorage.getItem('connor_fc_sge_academy_v2') || '{}');
+      const canvas = document.getElementById('adlerArcadeCanvas');
+      const game = new window.AdlerArcadeGame(canvas, {
+        onSfx: sfx,
+        onRequestStart: function () { game.startNewRun(); }
+      });
+      game.setConfig({
+        lang: saved.lang || 'de',
+        kitId: saved.equippedKit || 'sge-home',
+        ballId: saved.equippedBall || 'crimson',
+        difficulty: 2,
+        freePlay: true
+      });
+    })();
+  </script>
+</body>
+</html>

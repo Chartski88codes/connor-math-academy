@@ -1,7 +1,8 @@
-const CACHE_NAME = 'connor-fc-v4-alpine-expedition';
+const CACHE_NAME = 'connor-fc-v5-alpine-strikers-3d';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './js/three.min.js',
   './js/arcade-game.js',
   './manifest.webmanifest',
   './assets/connor-fc-crest.svg',
