@@ -1,0 +1,30 @@
+{
+  "name": "Connor FC — Mathe-Akademie & Torjäger",
+  "short_name": "Connor FC",
+  "description": "Interaktives Klasse-5-Gymnasium Mathe-Training & Fußball-Arcade-Saison für Connor FC",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/connor-fc-crest.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

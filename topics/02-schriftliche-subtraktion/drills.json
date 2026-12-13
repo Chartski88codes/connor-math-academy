@@ -1,0 +1,28 @@
+{
+  "topic": "02-schriftliche-subtraktion",
+  "title": "Schriftliche Subtraktion mit Übertrag (Aufgabe 2a & 3a)",
+  "position": "Center-Back (#4)",
+  "trap": "Whenever the top ones digit was smaller than the bottom ones digit (`1 - 2` in `451 - 172`, `2 - 4` in `382 - 134`), Connor flipped them (`2 - 1 = 1`, `4 - 2 = 2`) and skipped the borrow (*Übertrag*).",
+  "drills": [
+    {
+      "problem": "451 - 172",
+      "answer": "279",
+      "flipped_trap": "281"
+    },
+    {
+      "problem": "382 - 134",
+      "answer": "248",
+      "flipped_trap": "252"
+    },
+    {
+      "problem": "623 - 247",
+      "answer": "376",
+      "flipped_trap": "424"
+    },
+    {
+      "problem": "504 - 168",
+      "answer": "336",
+      "flipped_trap": "464"
+    }
+  ]
+}

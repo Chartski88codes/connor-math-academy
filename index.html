@@ -1,0 +1,2978 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Connor FC" />
+  <meta name="theme-color" content="#09090b" />
+  <title>Connor FC — Mathe-Akademie &amp; Torjäger</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/connor-fc-crest.svg" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600;700;800&display=swap');
+
+    :root {
+      --sge-red: #e1000f;
+      --sge-red-dark: #a8000b;
+      --sge-black: #09090b;
+      --sge-panel: #131318;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f4f4f6;
+      color: #09090b;
+      overscroll-behavior-y: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .selectable-text {
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .mono-math {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    }
+
+    /* Eintracht Red & Black Diagonal/Vertical Accent Header */
+    .sge-stripes-bg {
+      background-color: #09090b;
+      background-image: repeating-linear-gradient(
+        90deg,
+        rgba(225, 0, 15, 0.16) 0px,
+        rgba(225, 0, 15, 0.16) 32px,
+        transparent 32px,
+        transparent 64px
+      );
+    }
+
+    /* Floodlit Pitch Turf */
+    .pitch-turf {
+      background-color: #14532d;
+      background-image: repeating-linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.05) 0px,
+        rgba(255, 255, 255, 0.05) 44px,
+        transparent 44px,
+        transparent 88px
+      );
+    }
+
+    /* Authentic German Gymnasium 5mm Kariertes Schulheft */
+    .heft-grid {
+      background-color: #ffffff;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.28) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.28) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Gymnasium Ruler Double Underline */
+    .double-underline {
+      border-bottom: 4px double #e1000f;
+      padding-bottom: 2px;
+    }
+
+    /* Tactile iPad Keypad & Input Slots */
+    .math-slot {
+      transition: all 0.12s ease;
+    }
+    .math-slot-active {
+      border-color: #e1000f !important;
+      box-shadow: 0 0 0 3px rgba(225, 0, 15, 0.22);
+      background-color: #fff1f2 !important;
+    }
+
+    .numpad-key {
+      transition: transform 0.06s ease, background-color 0.1s ease;
+    }
+    .numpad-key:active {
+      transform: scale(0.95);
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @media print {
+      header, nav, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+      #view-report {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ==================== STADIUM HEADER ==================== -->
+  <header class="bg-zinc-950 text-white border-b-2 border-red-600 sticky top-0 z-40 shadow-lg">
+    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 flex flex-wrap items-center justify-between gap-2.5">
+      <!-- Club Brand -->
+      <div class="flex items-center gap-3">
+        <img src="assets/connor-fc-crest.svg" alt="Connor FC Wappen" class="w-11 h-11 rounded-xl shadow-md shrink-0" />
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-black text-base sm:text-lg tracking-tight uppercase">Connor FC</h1>
+            <span class="text-[11px] font-extrabold px-2 py-0.5 rounded-md bg-red-600 text-white tracking-wide" id="headerSubBadge">Saison 26/27 · Klasse 5</span>
+          </div>
+          <p class="text-xs text-zinc-400 font-medium" id="headerMotto">Adler-Akademie · Training &amp; Spieltag</p>
+        </div>
+      </div>
+
+      <!-- Live Currencies + Language + Audio -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 flex-wrap">
+        <!-- Arcade Tokens -->
+        <button type="button" id="headerTokenPill" class="flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-800 border border-red-500/60 px-2.5 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition" title="Arcade Tokens">
+          <span>⚡</span>
+          <span class="text-amber-400" id="headerTokensCount">0</span>
+          <span class="text-zinc-300 text-xs font-semibold" id="headerTokensLabel">Tokens</span>
+        </button>
+
+        <!-- Club Coins -->
+        <button type="button" id="headerCoinsPill" class="flex items-center gap-1.5 bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 px-2.5 py-1.5 rounded-xl text-xs sm:text-sm font-extrabold transition" title="Adler-Münzen">
+          <span>🪙</span>
+          <span class="text-amber-300" id="headerCoinsCount">50</span>
+        </button>
+
+        <!-- Total Goals -->
+        <div class="hidden sm:flex items-center gap-1.5 bg-zinc-900 border border-zinc-800 px-2.5 py-1.5 rounded-xl text-xs font-bold">
+          <span>⚽</span>
+          <span class="text-white" id="headerGoalsCount">0</span>
+          <span class="text-zinc-400" id="headerGoalsLabel">Tore</span>
+        </div>
+
+        <!-- DE / EN Language Switch -->
+        <button type="button" id="langSwitchBtn" class="px-2.5 py-1.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-extrabold tracking-wide flex items-center gap-1 transition">
+          <span id="langFlag">🇩🇪</span>
+          <span id="langCode">DE</span>
+        </button>
+
+        <!-- Stadium Sound Toggle -->
+        <button type="button" id="soundToggleBtn" class="px-2.5 py-1.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xs font-bold flex items-center gap-1 transition" aria-label="Sound">
+          <span id="soundIconWrap">🔊</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Navigation Bar (iPad Thumb-Friendly Tabs) -->
+    <nav class="bg-zinc-900/95 border-t border-zinc-800">
+      <div class="max-w-6xl mx-auto px-3 sm:px-5 flex overflow-x-auto no-scrollbar gap-1.5 py-1.5" id="mainNavTabs">
+        <button type="button" data-tab="season" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition bg-red-600 text-white shadow-sm">
+          🏟️ <span data-i18n="nav_season">Saison &amp; Liga</span>
+        </button>
+        <button type="button" data-tab="drills" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition text-zinc-300 hover:bg-zinc-800">
+          📐 <span data-i18n="nav_drills">Training &amp; Spieltag</span>
+        </button>
+        <button type="button" data-tab="arcade" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition text-zinc-300 hover:bg-zinc-800 flex items-center gap-1.5">
+          🎮 <span data-i18n="nav_arcade">Adler-Arcade</span>
+          <span id="arcadeNavBadge" class="hidden px-1.5 py-0.5 text-[10px] rounded-full bg-amber-400 text-zinc-950 font-black">!</span>
+        </button>
+        <button type="button" data-tab="locker" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition text-zinc-300 hover:bg-zinc-800">
+          👕 <span data-i18n="nav_locker">Kabine</span>
+        </button>
+        <button type="button" data-tab="report" class="nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition text-zinc-300 hover:bg-zinc-800">
+          📓 <span data-i18n="nav_report">Heft &amp; Export</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Toast Banner -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden max-w-sm bg-zinc-950 text-white px-4 py-3 rounded-2xl shadow-2xl border-2 border-red-600 text-sm font-bold flex items-center gap-2.5">
+    <span id="toastIcon">⚽</span>
+    <span id="toastMessage">Gespeichert!</span>
+  </div>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-3 sm:px-5 py-5 space-y-6">
+
+    <!-- ==================== VIEW 1: SAISON & LIGA ==================== -->
+    <section id="view-season" class="space-y-6">
+      <!-- Eintracht Stadium Hero & Next Matchday Card -->
+      <div class="rounded-3xl overflow-hidden shadow-xl border-2 border-zinc-900 sge-stripes-bg text-white relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12">
+          <!-- Left: Club Status & Next Fixture -->
+          <div class="lg:col-span-8 p-5 sm:p-7 flex flex-col justify-between gap-5 z-10">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div class="space-y-2 max-w-xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-600/25 border border-red-500/50 text-red-200 text-xs font-extrabold uppercase tracking-wider">
+                  <span id="heroFixtureBadge">🏆 U11 Adler-Bundesliga · Nächstes Spiel</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-black tracking-tight leading-tight" id="heroHeadline">
+                  Beweise dein Wissen &amp; schieß Connor FC an die Spitze!
+                </h2>
+                <p class="text-zinc-300 text-xs sm:text-sm leading-relaxed" id="heroSubtext">
+                  Jede gelöste Trainingsaufgabe bringt dir +1 ⚡ Spiel-Token für das Arcade-Spiel. Bestehe die 5er Spieltag-Prüfung ohne Hilfe für +3 Liga-Punkte!
+                </p>
+              </div>
+              <!-- Mini Equipped Kit Avatar -->
+              <div id="heroKitPreview" class="w-20 h-24 shrink-0 hidden sm:flex items-center justify-center"></div>
+            </div>
+
+            <!-- Key Club Metrics -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="bg-zinc-900/90 border border-zinc-800 rounded-2xl p-3">
+                <div class="text-[11px] text-zinc-400 font-bold uppercase" data-i18n="stat_rank">Tabellenplatz</div>
+                <div class="text-xl sm:text-2xl font-black text-white mt-0.5" id="statLeagueRank">#7</div>
+              </div>
+              <div class="bg-zinc-900/90 border border-zinc-800 rounded-2xl p-3">
+                <div class="text-[11px] text-zinc-400 font-bold uppercase" data-i18n="stat_points">Liga-Punkte</div>
+                <div class="text-xl sm:text-2xl font-black text-red-400 mt-0.5" id="statLeaguePts">0 Pkt</div>
+              </div>
+              <div class="bg-zinc-900/90 border border-zinc-800 rounded-2xl p-3">
+                <div class="text-[11px] text-zinc-400 font-bold uppercase" data-i18n="stat_proofs">Spieltage bestanden</div>
+                <div class="text-xl sm:text-2xl font-black text-emerald-400 mt-0.5" id="statProofsWon">0 / 5</div>
+              </div>
+              <div class="bg-zinc-900/90 border border-zinc-800 rounded-2xl p-3">
+                <div class="text-[11px] text-zinc-400 font-bold uppercase" data-i18n="stat_tokens">Arcade-Tokens</div>
+                <div class="text-xl sm:text-2xl font-black text-amber-400 mt-0.5" id="statTokensHero">0 ⚡</div>
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-3">
+              <button type="button" id="heroTrainNextBtn" class="px-5 py-3 rounded-2xl bg-red-600 hover:bg-red-500 text-white text-sm font-black shadow-lg transition flex items-center gap-2">
+                <span>📐</span>
+                <span id="heroTrainNextLabel">Jetzt trainieren (+1 ⚡ Token)</span>
+              </button>
+              <button type="button" id="heroMatchdayBtn" class="px-5 py-3 rounded-2xl bg-white hover:bg-zinc-100 text-zinc-950 text-sm font-black shadow-md transition flex items-center gap-2">
+                <span>🏆</span>
+                <span id="heroMatchdayLabel">Spieltag-Prüfung (3 Punkte)</span>
+              </button>
+              <button type="button" id="heroPlayArcadeBtn" class="px-4 py-3 rounded-2xl bg-zinc-800 hover:bg-zinc-700 border border-amber-400/50 text-amber-300 text-sm font-extrabold transition flex items-center gap-2">
+                <span>🎮</span>
+                <span id="heroPlayArcadeLabel">Arcade spielen</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Floodlit Stadium Art -->
+          <div class="lg:col-span-4 relative min-h-[180px] lg:min-h-full">
+            <img src="assets/stadium-banner.jpg" alt="Waldstadion Flutlicht" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-zinc-950 via-zinc-950/45 to-transparent"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pitch Formation (5 Stations) + League Table -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Left 7 cols: Tactical Pitch -->
+        <div class="lg:col-span-7 bg-white rounded-3xl shadow-sm border border-zinc-200 p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-black text-zinc-900" data-i18n="pitch_title">Taktik-Aufstellung: Deine 5 Mathe-Stationen</h3>
+              <p class="text-xs text-zinc-600" data-i18n="pitch_sub">Tippe auf eine Position für Training oder die offizielle 5er Spieltag-Prüfung.</p>
+            </div>
+          </div>
+
+          <div class="pitch-turf rounded-2xl p-4 border-4 border-emerald-900 relative overflow-hidden">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 relative z-10" id="pitchPositionsGrid">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 cols: U11 Adler-Bundesliga Standings -->
+        <div class="lg:col-span-5 bg-white rounded-3xl shadow-sm border border-zinc-200 p-5 space-y-3">
+          <div class="flex items-center justify-between">
+            <div>
+              <h3 class="text-lg font-black text-zinc-900" data-i18n="league_title">🏆 U11 Adler-Liga Tabelle</h3>
+              <p class="text-xs text-zinc-500" data-i18n="league_sub">Sieg bei Spieltag-Prüfung = +3 Pkt · Unentschieden = +1 Pkt</p>
+            </div>
+          </div>
+          <div class="overflow-hidden rounded-2xl border border-zinc-200">
+            <table class="w-full text-xs sm:text-sm">
+              <thead class="bg-zinc-950 text-zinc-300 text-[11px] uppercase">
+                <tr>
+                  <th class="py-2 px-2.5 text-left">#</th>
+                  <th class="py-2 px-2 text-left" data-i18n="tbl_club">Verein</th>
+                  <th class="py-2 px-2 text-center" data-i18n="tbl_mp">Sp</th>
+                  <th class="py-2 px-2 text-center" data-i18n="tbl_goals">Tore</th>
+                  <th class="py-2 px-2.5 text-right" data-i18n="tbl_pts">Pkt</th>
+                </tr>
+              </thead>
+              <tbody id="leagueTableBody" class="divide-y divide-zinc-100 font-semibold">
+                <!-- Populated by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 2: TRAINING & SPIELTAG (MATH ENGINE) ==================== -->
+    <section id="view-drills" class="hidden space-y-4">
+      <!-- Top Mode Bar: Topic Selector + Training vs Matchday Toggle -->
+      <div class="bg-white rounded-2xl shadow-sm border border-zinc-200 p-3.5 flex flex-wrap items-center justify-between gap-3">
+        <!-- Topic Switcher Dropdown / Pills -->
+        <div class="flex items-center gap-2 flex-wrap flex-1 min-w-[240px]">
+          <label for="topicSelectDropdown" class="text-xs font-black uppercase text-zinc-500" data-i18n="lbl_station">Station:</label>
+          <select id="topicSelectDropdown" class="flex-1 max-w-md px-3.5 py-2 rounded-xl bg-zinc-100 border border-zinc-300 text-sm font-extrabold text-zinc-900 outline-none focus:border-red-600">
+            <!-- Populated by JS -->
+          </select>
+        </div>
+
+        <!-- Mode Switch: Freies Training vs Spieltag-Prüfung -->
+        <div class="flex items-center bg-zinc-100 p-1 rounded-xl border border-zinc-200">
+          <button type="button" id="modeTrainingBtn" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-zinc-950 text-white shadow-sm">
+            🎯 <span data-i18n="mode_training">Training (+1 ⚡)</span>
+          </button>
+          <button type="button" id="modeMatchdayBtn" class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition text-zinc-700 hover:text-zinc-950">
+            🏆 <span data-i18n="mode_matchday">Spieltag-Prüfung (5er Test)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Split Workspace: Left Squared-Paper Notebook (7 cols) | Right iPad Touch Keypad & Coach (5 cols) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+
+        <!-- Left: Kariertes Schulheft Problem Card -->
+        <div class="lg:col-span-7 bg-white rounded-3xl shadow-md border-2 border-zinc-200 overflow-hidden">
+          <!-- Card Header -->
+          <div class="bg-zinc-950 text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2 border-b-2 border-red-600">
+            <div>
+              <div class="flex items-center gap-2">
+                <span class="text-xs font-extrabold px-2 py-0.5 rounded bg-red-600 text-white" id="activePositionBadge">🧤 Torwart</span>
+                <span class="text-xs text-zinc-400 font-bold" id="activeModeStatusLabel">Freies Training</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-black mt-1" id="activeTopicTitleLabel">Einheiten ohne Komma</h3>
+            </div>
+
+            <!-- Training Sub-controls OR Matchday Progress Dots -->
+            <div id="drillHeaderRightControls" class="flex items-center gap-2">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Coach Hint Drawer (Only available in Training Mode!) -->
+          <div id="coachHintBox" class="hidden mx-5 mt-4 p-3.5 rounded-2xl bg-amber-50 border-2 border-amber-300 text-amber-950 text-xs sm:text-sm space-y-1">
+            <div class="font-black flex items-center gap-1.5" id="coachHintHeader">📋 Trainer-Tipp an der Seitenlinie:</div>
+            <p id="coachHintText" class="leading-relaxed font-medium"></p>
+          </div>
+
+          <!-- Squared-Paper (Kariertes Heft) Interactive Math Area -->
+          <div class="heft-grid p-5 sm:p-6 min-h-[300px] border-l-4 border-l-rose-400/70 flex flex-col justify-between gap-5" id="drillInteractiveWorkspace">
+            <!-- Populated per drill type -->
+          </div>
+
+          <!-- VAR / Goal Feedback Banner -->
+          <div id="drillFeedbackPanel" class="hidden mx-5 mb-5 p-4 rounded-2xl border-2 text-sm space-y-2.5">
+            <!-- Populated on Check -->
+          </div>
+        </div>
+
+        <!-- Right: Integrated iPad Touch Keypad & Gymnasium Ruler Bar (No iOS Keyboard Popups!) -->
+        <div class="lg:col-span-5 bg-zinc-950 text-white rounded-3xl shadow-lg border-2 border-zinc-800 p-4 sm:p-5 space-y-4">
+          <div class="flex items-center justify-between">
+            <div class="text-xs font-black uppercase tracking-wider text-zinc-400" id="keypadTitleLabel">
+              🧮 Touch-Zahlenfeld &amp; Lineal
+            </div>
+            <button type="button" id="newRandomTaskBtn" class="px-3 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-bold border border-zinc-700 transition">
+              🎲 <span data-i18n="btn_new_task">Neue Aufgabe</span>
+            </button>
+          </div>
+
+          <!-- Contextual Unit / Quick Pills (shown automatically for unit drills) -->
+          <div id="keypadUnitBar" class="hidden space-y-1.5">
+            <div class="text-[11px] font-bold text-amber-300 uppercase" data-i18n="lbl_pick_unit">Neue kleinere Einheit wählen:</div>
+            <div class="flex flex-wrap gap-1.5" id="keypadUnitButtons"></div>
+          </div>
+
+          <!-- 0-9 Ergonomic Touch Grid -->
+          <div class="grid grid-cols-3 gap-2" id="touchNumpadGrid">
+            <button type="button" data-key="7" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">7</button>
+            <button type="button" data-key="8" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">8</button>
+            <button type="button" data-key="9" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">9</button>
+            <button type="button" data-key="4" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">4</button>
+            <button type="button" data-key="5" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">5</button>
+            <button type="button" data-key="6" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">6</button>
+            <button type="button" data-key="1" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">1</button>
+            <button type="button" data-key="2" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">2</button>
+            <button type="button" data-key="3" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">3</button>
+            <button type="button" data-key="CLR" class="numpad-key py-3.5 rounded-2xl bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-xs font-black text-zinc-300">CLR</button>
+            <button type="button" data-key="0" class="numpad-key py-3.5 rounded-2xl bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-xl font-black mono-math">0</button>
+            <button type="button" data-key="DEL" class="numpad-key py-3.5 rounded-2xl bg-zinc-800 hover:bg-zinc-700 border border-zinc-700 text-base font-black text-rose-300">⌫</button>
+          </div>
+
+          <!-- Gymnasium Ruler Double-Underline Button -->
+          <button type="button" id="rulerUnderlineBtn" class="w-full py-3 px-4 rounded-2xl border-2 border-zinc-700 bg-zinc-900 hover:bg-zinc-800 text-xs sm:text-sm font-extrabold flex items-center justify-between transition">
+            <span class="flex items-center gap-2">
+              <span>📏</span>
+              <span data-i18n="btn_ruler">Lineal: Ergebnis doppelt unterstreichen</span>
+            </span>
+            <span id="rulerStatusBadge" class="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 text-xs font-black">⬜</span>
+          </button>
+
+          <!-- Primary Submit / Shoot Button -->
+          <button type="button" id="submitMathAnswerBtn" class="w-full py-4 rounded-2xl bg-red-600 hover:bg-red-500 text-white text-base font-black shadow-lg transition flex items-center justify-center gap-2">
+            <span>⚽</span>
+            <span data-i18n="btn_shoot_check">Abschluss prüfen!</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 3: ADLER-ARCADE (CANVAS GAME) ==================== -->
+    <section id="view-arcade" class="hidden space-y-4">
+      <div class="bg-zinc-950 text-white rounded-3xl shadow-xl border-2 border-zinc-800 p-4 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-md bg-red-600 text-xs font-black uppercase">Connor FC Arcade</span>
+              <span class="text-xs text-zinc-400 font-bold" id="arcadeHighscoreLabel">Rekord: 0 Pkt</span>
+            </div>
+            <h2 class="text-xl sm:text-2xl font-black mt-1" data-i18n="arcade_title">Adler-Sprint &amp; Torjäger-Finale</h2>
+          </div>
+
+          <!-- Arcade Live HUD -->
+          <div class="flex items-center gap-2 flex-wrap">
+            <div class="px-3 py-1.5 rounded-xl bg-zinc-900 border border-red-500/50 text-xs sm:text-sm font-black">
+              ⚡ <span id="arcadeTokensAvail">0</span> <span data-i18n="lbl_tokens_avail">Spiel-Tokens</span>
+            </div>
+            <button type="button" id="arcadeStartRunBtn" class="px-4 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-black shadow transition">
+              ▶ <span data-i18n="btn_start_arcade">Lauf starten (1 ⚡)</span>
+            </button>
+            <button type="button" id="arcadeEarnTokensBtn" class="px-3.5 py-2 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-extrabold border border-zinc-700 transition">
+              📐 <span data-i18n="btn_earn_more">+ Tokens im Training holen</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Responsive 16:9 iPad Touch Canvas -->
+        <div class="relative w-full rounded-2xl overflow-hidden border-2 border-zinc-800 bg-black shadow-inner">
+          <canvas id="adlerArcadeCanvas" class="w-full block aspect-[860/480] touch-none cursor-pointer"></canvas>
+        </div>
+
+        <!-- Touch Instructions Footer -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-zinc-300">
+          <div class="bg-zinc-900/90 border border-zinc-800 rounded-xl p-3 flex items-center gap-2.5">
+            <span class="text-xl">🏃‍♂️</span>
+            <div>
+              <div class="font-black text-white" data-i18n="arc_tip1_title">Etappe 1: Waldstadion-Sprint</div>
+              <div class="text-zinc-400" data-i18n="arc_tip1_desc">Tippe aufs Spielfeld zum Springen (2× Tippen = Doppelsprung über hohe Hürden). Sammle ★ Münzen und +1⚽ Bonus-Schüsse!</div>
+            </div>
+          </div>
+          <div class="bg-zinc-900/90 border border-zinc-800 rounded-xl p-3 flex items-center gap-2.5">
+            <span class="text-xl">🥅</span>
+            <div>
+              <div class="font-black text-white" data-i18n="arc_tip2_title">Etappe 2: Torjäger-Finale</div>
+              <div class="text-zinc-400" data-i18n="arc_tip2_desc">Wische mit dem Finger vom Ball Richtung Torwinkel! Ein Bogen beim Wischen gibt dem Ball Effet (×2 Bonus im goldenen Ring).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 4: KABINE (LOCKER ROOM & KITS) ==================== -->
+    <section id="view-locker" class="hidden space-y-5">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <!-- Player Card Preview -->
+        <div class="lg:col-span-4 bg-zinc-950 text-white rounded-3xl p-6 border-2 border-red-600 shadow-xl flex flex-col items-center text-center justify-between gap-4">
+          <div class="space-y-1">
+            <span class="px-2.5 py-0.5 rounded-full bg-red-600 text-[11px] font-black uppercase">Connor FC · #10</span>
+            <h3 class="text-xl font-black" data-i18n="locker_card_title">Dein Spielertrikot</h3>
+          </div>
+          <div id="lockerBigJerseySvg" class="w-44 h-48 flex items-center justify-center"></div>
+          <div class="w-full bg-zinc-900 border border-zinc-800 rounded-2xl p-3 flex items-center justify-around text-xs font-bold">
+            <div>
+              <div class="text-zinc-400" data-i18n="lbl_coins_balance">Guthaben</div>
+              <div class="text-lg font-black text-amber-300 mt-0.5"><span id="lockerCoinsLabel">50</span> 🪙</div>
+            </div>
+            <div class="h-8 w-px bg-zinc-800"></div>
+            <div>
+              <div class="text-zinc-400" data-i18n="lbl_season_goals">Saison-Tore</div>
+              <div class="text-lg font-black text-white mt-0.5"><span id="lockerGoalsLabel">0</span> ⚽</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kits & Matchballs Shop -->
+        <div class="lg:col-span-8 space-y-5">
+          <div class="bg-white rounded-3xl shadow-sm border border-zinc-200 p-5 space-y-3">
+            <h3 class="text-lg font-black text-zinc-900" data-i18n="locker_kits_title">👕 Trikots (Inspiriert von Eintracht Frankfurt)</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="lockerKitsGrid"></div>
+          </div>
+
+          <div class="bg-white rounded-3xl shadow-sm border border-zinc-200 p-5 space-y-3">
+            <h3 class="text-lg font-black text-zinc-900" data-i18n="locker_balls_title">⚽ Spielbälle für das Arcade-Finale</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="lockerBallsGrid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VIEW 5: HEFT-BERICHTIGUNG & 1-TAP TEACHER EXPORT ==================== -->
+    <section id="view-report" class="hidden space-y-6">
+      <!-- 1-Tap Parent / Teacher Scout Report Card -->
+      <div class="bg-white rounded-3xl shadow-sm border-2 border-zinc-900 p-5 sm:p-6 space-y-5">
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-md bg-red-600 text-white text-xs font-black uppercase" data-i18n="rep_badge">Lernnachweis &amp; Lehrer-Export</span>
+            <h2 class="text-xl sm:text-2xl font-black text-zinc-900 mt-1" data-i18n="rep_title">Connor FC — Leistungsnachweis (Klasse 5 Gymnasium)</h2>
+            <p class="text-xs sm:text-sm text-zinc-600 mt-0.5" data-i18n="rep_sub">
+              Zeigt geprüfte Spieltag-Ergebnisse (ohne Hilfen gelöst), Trainingsfleiß und überwundene Fehlerfallen — direkt per 1-Tippen teilbar.
+            </p>
+          </div>
+
+          <!-- 1-Tap Share / Print / Backup Controls -->
+          <div class="flex flex-wrap items-center gap-2 no-print">
+            <button type="button" id="oneTapShareReportBtn" class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-black shadow transition flex items-center gap-1.5">
+              <span>📤</span>
+              <span data-i18n="btn_share_report">1-Tap Bericht teilen / kopieren</span>
+            </button>
+            <button type="button" id="printReportBtn" class="px-3.5 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs sm:text-sm font-extrabold transition">
+              🖨️ <span data-i18n="btn_print_pdf">Drucken / PDF</span>
+            </button>
+            <button type="button" id="exportJsonBackupBtn" class="px-3 py-2.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-800 border border-zinc-300 text-xs font-bold transition">
+              ⬇ JSON
+            </button>
+          </div>
+        </div>
+
+        <!-- Topic Mastery Proof Table -->
+        <div class="overflow-x-auto rounded-2xl border border-zinc-200">
+          <table class="w-full text-xs sm:text-sm">
+            <thead class="bg-zinc-100 text-zinc-700 uppercase text-[11px] font-black">
+              <tr>
+                <th class="py-2.5 px-3 text-left" data-i18n="rep_col_topic">Thema</th>
+                <th class="py-2.5 px-3 text-center" data-i18n="rep_col_train">Training gelöst</th>
+                <th class="py-2.5 px-3 text-center" data-i18n="rep_col_proof">Spieltag-Prüfung (ohne Hilfe)</th>
+                <th class="py-2.5 px-3 text-left" data-i18n="rep_col_trap">Geprüfte Mechanik</th>
+              </tr>
+            </thead>
+            <tbody id="reportMasteryTableBody" class="divide-y divide-zinc-200 selectable-text"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Official Exam 1 Berichtigung Notebook Checklist -->
+      <div class="bg-white rounded-3xl shadow-sm border border-zinc-200 p-5 sm:p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 class="text-lg font-black text-zinc-900" data-i18n="ber_title">📝 Heft-Berichtigung: Klassenarbeit 1</h3>
+            <p class="text-xs sm:text-sm text-zinc-600" data-i18n="ber_sub">Hake die 4 Hefte-Regeln und jede Aufgabe ab, sobald sie sauber mit Lineal im Mathe-Heft steht.</p>
+          </div>
+          <span class="px-3 py-1.5 rounded-xl bg-emerald-100 text-emerald-900 text-xs font-black" id="berichtigungProgressBadge">0 / 5</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5" id="goldenRulesGrid"></div>
+        <div class="space-y-3" id="berichtigungTasksContainer"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Load Canvas Arcade Engine -->
+  <script src="js/arcade-game.js"></script>
+
+  <!-- ==================== CORE APPLICATION & MATH ENGINE ==================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY = 'connor_fc_sge_academy_v2';
+      const LEGACY_KEY = 'connor_football_math_academy_v1';
+
+      /* ---------- BILINGUAL DICTIONARY (DE DEFAULT + EN TOGGLE) ---------- */
+      const I18N = {
+        de: {
+          header_sub: 'Saison 26/27 · Klasse 5',
+          header_motto: 'Adler-Akademie · Eintracht-Edition',
+          tokens_lbl: 'Tokens',
+          goals_lbl: 'Tore',
+          nav_season: 'Saison & Liga',
+          nav_drills: 'Training & Spieltag',
+          nav_arcade: 'Adler-Arcade',
+          nav_locker: 'Kabine',
+          nav_report: 'Heft & Export',
+          hero_badge: '🏆 U11 Adler-Bundesliga · Spieltag-Zentrale',
+          hero_headline: 'Beweise dein Mathe-Können & führ Connor FC zur Meisterschaft!',
+          hero_sub: 'Jede richtige Trainingsaufgabe bringt +1 ⚡ Spiel-Token für das Arcade-Spiel. Bestehe die 5er Spieltag-Prüfung ohne Hilfe für +3 Liga-Punkte!',
+          stat_rank: 'Tabellenplatz',
+          stat_points: 'Liga-Punkte',
+          stat_proofs: 'Spieltage bestanden',
+          stat_tokens: 'Arcade-Tokens',
+          btn_hero_train: 'Jetzt trainieren (+1 ⚡ Token)',
+          btn_hero_match: 'Spieltag-Prüfung (3 Punkte)',
+          btn_hero_arcade: 'Arcade spielen',
+          pitch_title: 'Taktik-Aufstellung: Deine 5 Mathe-Stationen',
+          pitch_sub: 'Tippe auf eine Position für freies Training oder die offizielle 5er Spieltag-Prüfung.',
+          league_title: '🏆 U11 Adler-Liga Tabelle',
+          league_sub: '5/5 im Spieltag = Sieg (+3 Pkt) · 4/5 = Remis (+1 Pkt)',
+          tbl_club: 'Verein',
+          tbl_mp: 'Sp',
+          tbl_goals: 'Tore',
+          tbl_pts: 'Pkt',
+          lbl_station: 'Station:',
+          mode_training: 'Training (+1 ⚡)',
+          mode_matchday: 'Spieltag-Prüfung (5er Test)',
+          btn_new_task: 'Neue Aufgabe',
+          lbl_pick_unit: 'Neue kleinere Einheit wählen:',
+          btn_ruler: 'Lineal: Ergebnis doppelt unterstreichen',
+          btn_shoot_check: 'Abschluss prüfen!',
+          arcade_title: 'Adler-Sprint & Torjäger-Finale',
+          lbl_tokens_avail: 'Spiel-Tokens',
+          btn_start_arcade: 'Lauf starten (1 ⚡)',
+          btn_earn_more: '+ Tokens im Training holen',
+          arc_tip1_title: 'Etappe 1: Waldstadion-Sprint',
+          arc_tip1_desc: 'Tippe aufs Spielfeld zum Springen (2× Tippen = Doppelsprung). Sammle ★ Münzen und +1⚽ Bonus-Schüsse!',
+          arc_tip2_title: 'Etappe 2: Torjäger-Finale',
+          arc_tip2_desc: 'Wische mit dem Finger vom Ball Richtung Torwinkel! Ein Bogen gibt Effet (×2 Bonus im goldenen Ring).',
+          locker_card_title: 'Dein Connor-FC-Trikot',
+          lbl_coins_balance: 'Adler-Münzen',
+          lbl_season_goals: 'Saison-Tore',
+          locker_kits_title: '👕 Trikots (Eintracht-Edition)',
+          locker_balls_title: '⚽ Spielbälle für das Arcade-Finale',
+          rep_badge: 'Lernnachweis & Lehrer-Export',
+          rep_title: 'Connor FC — Leistungsnachweis (Klasse 5 Gymnasium)',
+          rep_sub: 'Zeigt geprüfte Spieltag-Ergebnisse (ohne Hilfen gelöst), Trainingsfleiß und überwundene Fehlerfallen.',
+          btn_share_report: '1-Tap Bericht teilen / kopieren',
+          btn_print_pdf: 'Drucken / PDF',
+          rep_col_topic: 'Thema',
+          rep_col_train: 'Training gelöst',
+          rep_col_proof: 'Spieltag-Prüfung (ohne Hilfe)',
+          rep_col_trap: 'Geprüfte Mechanik',
+          ber_title: '📝 Heft-Berichtigung: Klassenarbeit 1',
+          ber_sub: 'Hake die 4 Hefte-Regeln und jede Aufgabe ab, sobald sie sauber mit Lineal im Mathe-Heft steht.'
+        },
+        en: {
+          header_sub: 'Season 26/27 · Grade 5',
+          header_motto: 'Eagle Academy · Eintracht Edition',
+          tokens_lbl: 'Tokens',
+          goals_lbl: 'Goals',
+          nav_season: 'Season & League',
+          nav_drills: 'Training & Matchday',
+          nav_arcade: 'Eagle Arcade',
+          nav_locker: 'Locker Room',
+          nav_report: 'Notebook & Export',
+          hero_badge: '🏆 U11 Eagle Bundesliga · Matchday Hub',
+          hero_headline: 'Prove your math skills & lead Connor FC to the title!',
+          hero_sub: 'Every solved training task earns +1 ⚡ Play Token for the Arcade game. Pass the 5-question Matchday Proof without hints for +3 League Points!',
+          stat_rank: 'League Rank',
+          stat_points: 'League Points',
+          stat_proofs: 'Matchdays Passed',
+          stat_tokens: 'Arcade Tokens',
+          btn_hero_train: 'Train Now (+1 ⚡ Token)',
+          btn_hero_match: 'Matchday Proof (3 Points)',
+          btn_hero_arcade: 'Play Arcade',
+          pitch_title: 'Tactical Formation: Your 5 Math Stations',
+          pitch_sub: 'Tap any position for open Training or the 5-question no-hint Matchday Proof.',
+          league_title: '🏆 U11 Eagle League Table',
+          league_sub: '5/5 on Matchday = Win (+3 pts) · 4/5 = Draw (+1 pt)',
+          tbl_club: 'Club',
+          tbl_mp: 'MP',
+          tbl_goals: 'GF',
+          tbl_pts: 'Pts',
+          lbl_station: 'Station:',
+          mode_training: 'Training (+1 ⚡)',
+          mode_matchday: 'Matchday Proof (5-Task Test)',
+          btn_new_task: 'New Problem',
+          lbl_pick_unit: 'Pick new smaller unit:',
+          btn_ruler: 'Ruler: Double-underline final answer',
+          btn_shoot_check: 'Check Shot!',
+          arcade_title: 'Eagle Sprint & Striker Finale',
+          lbl_tokens_avail: 'Play Tokens',
+          btn_start_arcade: 'Start Run (1 ⚡)',
+          btn_earn_more: '+ Earn Tokens in Training',
+          arc_tip1_title: 'Stage 1: Waldstadion Sprint',
+          arc_tip1_desc: 'Tap anywhere on the pitch to jump (double-tap = double jump). Grab ★ coins and +1⚽ bonus shots!',
+          arc_tip2_title: 'Stage 2: Striker Shootout',
+          arc_tip2_desc: 'Swipe from the ball toward the top corners! Curve your finger for spin (×2 bonus inside golden ring).',
+          locker_card_title: 'Your Connor FC Kit',
+          lbl_coins_balance: 'Eagle Coins',
+          lbl_season_goals: 'Season Goals',
+          locker_kits_title: '👕 Club Kits (Eintracht Edition)',
+          locker_balls_title: '⚽ Matchballs for Arcade Finale',
+          rep_badge: 'Proof of Mastery & Teacher Export',
+          rep_title: 'Connor FC — Progress & Proof Report (Klasse 5 Gymnasium)',
+          rep_sub: 'Shows no-hint Matchday test scores, training volume, and cleared mechanical traps.',
+          btn_share_report: '1-Tap Share / Copy Report',
+          btn_print_pdf: 'Print / PDF',
+          rep_col_topic: 'Topic',
+          rep_col_train: 'Training Solved',
+          rep_col_proof: 'Matchday Proof (No Hints)',
+          rep_col_trap: 'Mechanical Focus',
+          ber_title: '📝 Exam 1 Berichtigung Checklist',
+          ber_sub: 'Check off the 4 notebook rules and each task once written cleanly with a ruler in the math notebook.'
+        }
+      };
+
+      /* ---------- INITIAL_TOPICS (PRESERVED FOR WORKSPACE SKILLS + BILINGUAL) ---------- */
+      const INITIAL_TOPICS = [
+        {
+          id: '01-einheiten-ohne-komma',
+          folder: 'topics/01-einheiten-ohne-komma/',
+          number: '01',
+          title: 'Einheiten ohne Komma',
+          titleEn: 'Unit Conversions Without Decimals',
+          subtitle: 'Komma verschieben & kleinere Einheit wählen',
+          subtitleEn: 'Shift decimal comma & switch to smaller unit',
+          position: '🧤 Torwart (#1)',
+          positionEn: '🧤 Goalkeeper (#1)',
+          examTrap: 'Komma richtig verschoben (· 1000), aber alte Einheit (km, m, g) abgeschrieben; bei 1,5 h -> · 60 = 90 min beachten.',
+          examTrapEn: 'Shifted ×1000 cleanly, but copied old unit (km, m, g); remember 1,5 h uses ×60 = 90 min.',
+          drills: [
+            {
+              id: 'u1', type: 'unit',
+              prompt: 'Klassenarbeit 1a: Schreibe ohne Komma!',
+              promptEn: 'Exam 1a Classic: Write without a comma (switch to a smaller unit)!',
+              given: '315,28 m',
+              coachHint: '1 m = 100 cm (Komma 2 Stellen nach rechts -> 31528 cm) oder 1 m = 1000 mm (315280 mm). Niemals „m“ behalten!',
+              coachHintEn: '1 m = 100 cm (shift comma 2 places right -> 31528 cm) or 1000 mm. Never keep "m"!',
+              unitOptions: ['mm', 'cm', 'dm', 'm', 'km'],
+              oldUnit: 'm',
+              accepted: [{ num: '31528', unit: 'cm' }, { num: '315280', unit: 'mm' }],
+              solutionDisplay: '31 528 cm (oder 315 280 mm)'
+            },
+            {
+              id: 'u2', type: 'unit',
+              prompt: 'Klassenarbeit 1b: Schreibe die Stadion-Distanz ohne Komma!',
+              promptEn: 'Exam 1b Classic: Convert stadium distance without a decimal comma!',
+              given: '17,05 km',
+              coachHint: '1 km = 1000 m. Komma 3 Stellen nach rechts (Null anhängen -> 17050) UND Einheit von km auf m wechseln!',
+              coachHintEn: '1 km = 1000 m. Shift 3 places right (17050) AND change km to m!',
+              unitOptions: ['cm', 'm', 'km'],
+              oldUnit: 'km',
+              accepted: [{ num: '17050', unit: 'm' }, { num: '1705000', unit: 'cm' }],
+              solutionDisplay: '17 050 m'
+            },
+            {
+              id: 'u3', type: 'unit',
+              prompt: 'Klassenarbeit 1c: Schreibe das Gewicht ohne Komma!',
+              promptEn: 'Exam 1c Classic: Write the weight without a comma!',
+              given: '9,11 g',
+              coachHint: '1 g = 1000 mg. Komma 3 Stellen nach rechts (-> 9110) und g zu mg wechseln!',
+              coachHintEn: '1 g = 1000 mg. Shift 3 places right (-> 9110) and switch g to mg!',
+              unitOptions: ['mg', 'g', 'kg'],
+              oldUnit: 'g',
+              accepted: [{ num: '9110', unit: 'mg' }],
+              solutionDisplay: '9 110 mg'
+            },
+            {
+              id: 'u4', type: 'unit',
+              prompt: 'Klassenarbeit 1d (Fußball-Spielzeit!): Schreibe ohne Komma!',
+              promptEn: 'Exam 1d Classic (90-Minute Match!): Write without a comma!',
+              given: '1,5 h',
+              coachHint: 'Achtung Zeit-Falle: Stunden haben 60 Minuten (nicht 1000)! 1 h = 60 min plus 0,5 h = 30 min -> 90 min.',
+              coachHintEn: 'Time trap alert: Hours use ×60, not ×1000! 1 h = 60 min + 0,5 h = 30 min -> 90 min.',
+              unitOptions: ['s', 'min', 'h'],
+              oldUnit: 'h',
+              accepted: [{ num: '90', unit: 'min' }, { num: '5400', unit: 's' }],
+              solutionDisplay: '90 min'
+            }
+          ]
+        },
+        {
+          id: '02-schriftliche-subtraktion',
+          folder: 'topics/02-schriftliche-subtraktion/',
+          number: '02',
+          title: 'Schriftliche Subtraktion (Übertrag)',
+          titleEn: 'Written Subtraction with Borrowing (Übertrag)',
+          subtitle: '10 borgen & kleine 1 notieren statt Ziffern umdrehen',
+          subtitleEn: 'Borrow 10 & mark carry 1 instead of flipping digits',
+          position: '🛡️ Innenverteidiger (#4)',
+          positionEn: '🛡️ Center-Back (#4)',
+          examTrap: 'Wenn oben < unten war (z. B. 1 − 2), einfach 2 − 1 gerechnet und den Übertrag vergessen.',
+          examTrapEn: 'Flipped digits when top < bottom (1 − 2 became 2 − 1) and skipped the Übertrag row.',
+          drills: [
+            {
+              id: 's1', type: 'subtraction',
+              prompt: 'Klassenarbeit 2a: Berechne schriftlich mit Übertrag!',
+              promptEn: 'Exam 2a Classic: Subtract in columns and mark every Übertrag!',
+              topDigits: [4, 5, 1], botDigits: [1, 7, 2], needsCarry: [true, true],
+              answer: '279', flippedTrapAnswer: '281',
+              coachHint: 'Einer: 1 < 2 -> borge 10: 11 − 2 = 9 (Übertrag 1). Zehner: 15 − (7+1) = 7 (Übertrag 1). Hunderter: 4 − (1+1) = 2.',
+              coachHintEn: 'Ones: 1 < 2 -> borrow 10: 11 − 2 = 9 (carry 1). Tens: 15 − (7+1) = 7 (carry 1). Hundreds: 4 − 2 = 2.',
+              solutionDisplay: '451 − 172 = 279'
+            },
+            {
+              id: 's2', type: 'subtraction',
+              prompt: 'Klassenarbeit 3a: Berechne die Differenz schriftlich!',
+              promptEn: 'Exam 3a Classic: Compute the difference with Übertrag!',
+              topDigits: [3, 8, 2], botDigits: [1, 3, 4], needsCarry: [false, true],
+              answer: '248', flippedTrapAnswer: '252',
+              coachHint: 'Einer: 2 < 4 -> NICHT 4 − 2 rechnen! 12 − 4 = 8 und kleine 1 bei den Zehnern setzen. Zehner: 8 − (3+1) = 4.',
+              coachHintEn: 'Ones: 2 < 4 -> DO NOT flip to 4 − 2! 12 − 4 = 8 (carry 1 to tens). Tens: 8 − (3+1) = 4.',
+              solutionDisplay: '382 − 134 = 248'
+            },
+            {
+              id: 's3', type: 'subtraction',
+              prompt: 'Waldstadion-Tickets: 623 Heimfans minus 247 Gästefans!',
+              promptEn: 'Waldstadion Tickets: 623 home fans minus 247 away fans!',
+              topDigits: [6, 2, 3], botDigits: [2, 4, 7], needsCarry: [true, true],
+              answer: '376', flippedTrapAnswer: '424',
+              coachHint: 'Einer: 13 − 7 = 6 (Übertrag 1). Zehner: 12 − 5 = 7 (Übertrag 1). Hunderter: 6 − 3 = 3.',
+              coachHintEn: 'Ones: 13 − 7 = 6 (carry 1). Tens: 12 − 5 = 7 (carry 1). Hundreds: 6 − 3 = 3.',
+              solutionDisplay: '623 − 247 = 376'
+            },
+            {
+              id: 's4', type: 'subtraction',
+              prompt: 'Fanshop: 504 Adler-Trikots am Start, 168 verkauft.',
+              promptEn: 'Club Shop: 504 Eagle jerseys in stock, 168 sold.',
+              topDigits: [5, 0, 4], botDigits: [1, 6, 8], needsCarry: [true, true],
+              answer: '336', flippedTrapAnswer: '464',
+              coachHint: 'Einer: 14 − 8 = 6 (Übertrag 1). Zehner: 0 < 7 -> 10 − (6+1) = 3 (Übertrag 1). Hunderter: 5 − 2 = 3.',
+              coachHintEn: 'Ones: 14 − 8 = 6 (carry 1). Tens: 0 < 7 -> 10 − 7 = 3 (carry 1). Hundreds: 5 − 2 = 3.',
+              solutionDisplay: '504 − 168 = 336'
+            }
+          ]
+        },
+        {
+          id: '03-fachbegriffe-veraenderung',
+          folder: 'topics/03-fachbegriffe-veraenderung/',
+          number: '03',
+          title: 'Fachbegriffe & Veränderung',
+          titleEn: 'Math Terms & How Results Change',
+          subtitle: 'Richtung + Betrag nennen („wird um … größer/kleiner“)',
+          subtitleEn: 'State direction + exact amount ("becomes larger/smaller by …")',
+          position: '⚙️ Sechser / Kapitän (#6)',
+          positionEn: '⚙️ Defensive Midfielder (#6)',
+          examTrap: 'Nur eine Zahl hingeschrieben statt Richtung + Veränderung („Die Differenz wird um 5 kleiner“).',
+          examTrapEn: 'Wrote a single raw number instead of direction + amount ("Die Differenz wird um 5 kleiner").',
+          drills: [
+            {
+              id: 'f1', type: 'choice',
+              prompt: 'Klassenarbeit 3c: Bei einer Subtraktion wird der Subtrahend um 5 vergrößert (Minuend bleibt gleich). Wie verändert sich der Wert der Differenz?',
+              promptEn: 'Exam 3c Classic: In a subtraction, the Subtrahend increases by 5 (Minuend stays fixed). How does the Differenz change?',
+              coachHint: 'Beispiel testen: 20 − 10 = 10. Jetzt Subtrahend + 5 -> 20 − 15 = 5. Von 10 auf 5: Die Differenz wird um 5 kleiner!',
+              coachHintEn: 'Test with easy numbers: 20 − 10 = 10. Increase subtrahend by 5 -> 20 − 15 = 5. The Differenz becomes smaller by 5!',
+              options: [
+                { id: 'a', text: 'Die Differenz wird um 5 kleiner.', correct: true, feedback: 'Volltreffer! Wer mehr abzieht (größerer Subtrahend), behält 5 weniger übrig.' },
+                { id: 'b', text: '5 (nur die Zahl ohne Richtung)', correct: false, feedback: 'VAR-Hinweis: Im Gymnasium reicht „5“ allein nicht! Immer Richtung + Betrag nennen: „wird um 5 kleiner“.' },
+                { id: 'c', text: 'Die Differenz wird um 5 größer.', correct: false, feedback: 'Achtung: Der Subtrahend wird abgezogen! Mehr abziehen macht das Ergebnis kleiner.' }
+              ],
+              solutionDisplay: 'Die Differenz wird um 5 kleiner.'
+            },
+            {
+              id: 'f2', type: 'choice',
+              prompt: 'Klassenarbeit 3d: Ein Faktor eines Produkts wird verdoppelt, der andere Faktor bleibt gleich. Wie verändert sich der Wert des Produkts?',
+              promptEn: 'Exam 3d Classic: One Faktor of a multiplication is doubled, the other stays the same. How does the Produkt change?',
+              coachHint: 'Beispiel: 4 · 5 = 20. Ersten Faktor verdoppeln: 8 · 5 = 40. Von 20 auf 40 -> Das Produkt verdoppelt sich!',
+              coachHintEn: 'Test: 4 · 5 = 20. Double one factor: 8 · 5 = 40. From 20 to 40 -> Das Produkt verdoppelt sich!',
+              options: [
+                { id: 'a', text: 'Das Produkt wird um 2 größer.', correct: false, feedback: 'Vorsicht: Verdoppeln heißt „mal 2“, nicht „plus 2“!' },
+                { id: 'b', text: 'Das Produkt verdoppelt sich (wird doppelt so groß).', correct: true, feedback: 'Stark! Wenn ein Faktor · 2 genommen wird, verdoppelt sich auch das gesamte Produkt.' },
+                { id: 'c', text: 'Das Produkt halbiert sich.', correct: false, feedback: 'Halbieren passiert nur beim Teilen — hier wird ein Faktor verdoppelt.' }
+              ],
+              solutionDisplay: 'Das Produkt verdoppelt sich.'
+            }
+          ]
+        },
+        {
+          id: '04-rechengesetze-klammern',
+          folder: 'topics/04-rechengesetze-klammern/',
+          number: '04',
+          title: 'Rechengesetze & Klammern',
+          titleEn: 'Order of Operations & Brackets',
+          subtitle: 'Keine Kettenrechnung (FS!) & Punkt vor Strich in Klammern',
+          subtitleEn: 'No false "=" chains (FS!) & Punkt vor Strich inside brackets',
+          position: '🎯 Spielmacher (#10)',
+          positionEn: '🎯 Playmaker (#10)',
+          examTrap: 'Teile der Rechnung nach dem „=“ weggelassen (FS-Fehler) oder in der Klammer von links nach rechts statt Punkt vor Strich.',
+          examTrapEn: 'Dropped part of the expression across "=" (FS error) or went left-to-right inside brackets instead of Punkt vor Strich.',
+          drills: [
+            {
+              id: 'o1', type: 'order',
+              prompt: 'Klassenarbeit 4b: Wähle die korrekte erste „=“-Zeile (ohne FS!) und berechne dann das Endergebnis:',
+              promptEn: 'Exam 4b Classic: Pick the valid complete first "=" line (no FS!) and enter the final result:',
+              expression: '80 − (12 + 4 · 6)',
+              finalAnswer: '44',
+              coachHint: '1. In der Klammer gilt Punkt vor Strich: zuerst 4 · 6 = 24. 2. GANZE Zeile mitschreiben: = 80 − (12 + 24) = 80 − 36 = 44.',
+              coachHintEn: '1. Inside brackets do Punkt vor Strich first: 4 · 6 = 24. 2. Carry the WHOLE line: = 80 − (12 + 24) = 80 − 36 = 44.',
+              options: [
+                { id: 'a', text: '= 4 · 6 = 24', correct: false, feedback: 'VAR-Pfiff (FS-Falle!): Niemals nur ein Teilstück hinter „=“ schreiben! Die „80 − (12 + …)“ muss in jeder Zeile stehen.' },
+                { id: 'b', text: '= 80 − (16 · 6)', correct: false, feedback: 'VAR-Pfiff: Auch IN der Klammer gilt Punkt vor Strich! Erst 4 · 6 rechnen, nicht 12 + 4.' },
+                { id: 'c', text: '= 80 − (12 + 24)', correct: true, feedback: 'Sauber! Komplette Gleichung mitgenommen und Punkt vor Strich in der Klammer beachtet.' }
+              ],
+              solutionDisplay: '80 − (12 + 4 · 6) = 80 − (12 + 24) = 80 − 36 = 44'
+            },
+            {
+              id: 'o2', type: 'order',
+              prompt: 'Klassenarbeit 4a-Prinzip: Wähle den gültigen Zwischenschritt ohne FS-Fehler und berechne das Ergebnis:',
+              promptEn: 'Exam 4a Principle: Choose the full valid "=" step (zero FS) and compute the final answer:',
+              expression: '(35 − 15 : 3) · 2',
+              finalAnswer: '60',
+              coachHint: 'In der Klammer zuerst 15 : 3 = 5 rechnen! Ganze Zeile: = (35 − 5) · 2 = 30 · 2 = 60.',
+              coachHintEn: 'Inside brackets divide first: 15 : 3 = 5! Full line: = (35 − 5) · 2 = 30 · 2 = 60.',
+              options: [
+                { id: 'a', text: '= (35 − 5) · 2', correct: true, feedback: 'Perfekt! 15 : 3 zuerst gelöst und „· 2“ sauber mitgenommen.' },
+                { id: 'b', text: '= (20 : 3) · 2', correct: false, feedback: 'VAR-Pfiff: Punkt vor Strich gilt auch in der Klammer — zuerst 15 : 3, nicht 35 − 15!' },
+                { id: 'c', text: '= 35 − 5 = 30', correct: false, feedback: 'VAR-Pfiff (FS!): Wo ist „· 2“ geblieben? Immer den kompletten Term mitschreiben!' }
+              ],
+              solutionDisplay: '(35 − 15 : 3) · 2 = (35 − 5) · 2 = 30 · 2 = 60'
+            }
+          ]
+        },
+        {
+          id: '05-schriftlich-mal-geteilt',
+          folder: 'topics/05-schriftlich-mal-geteilt/',
+          number: '05',
+          title: 'Schriftlich Mal & Geteilt',
+          titleEn: 'Written Multiplication & Division',
+          subtitle: 'Teilprodukte versetzt addieren & Null im Quotienten sichern',
+          subtitleEn: 'Add shifted partial products & keep zero placeholders in division',
+          position: '⚡ Mittelstürmer (#9)',
+          positionEn: '⚡ Striker (#9)',
+          examTrap: 'Bei 317 · 250 spaltenweise nach unten gerechnet (650); bei 1206 : 3 am Anfang 12 · 3 = 36 statt 12 : 3 = 4 gerechnet.',
+          examTrapEn: 'Multiplied straight down columns in 317 · 250; multiplied 12 · 3 = 36 instead of dividing 12 : 3 = 4 in 1206 : 3.',
+          drills: [
+            {
+              id: 'm1', type: 'multdiv',
+              prompt: 'Klassenarbeit 4d: Berechne 317 · 250 Schritt für Schritt!',
+              promptEn: 'Exam 4d Classic: Compute 317 · 250 step by step!',
+              expression: '317 · 250',
+              step1Label: '1. Teilprodukt (317 · 200)',
+              step2Label: '2. Teilprodukt (317 · 50)',
+              finalLabel: 'Summe (Endergebnis)',
+              step1Expected: '63400',
+              step2Expected: '15850',
+              finalExpected: '79250',
+              trapWrong: '650',
+              trapFeedback: 'VAR-Alarm: Du hast nur die Ziffern untereinander malgenommen (3·2, 1·5, 7·0)! Jede Ziffer von 250 muss mit der GANZEN 317 multipliziert werden: 63 400 + 15 850.',
+              coachHint: 'Zerlege 250 in 200 und 50: 317 · 200 = 63400. Danach 317 · 50 = 15850. Addiere 63400 + 15850 = 79250.',
+              coachHintEn: 'Split 250 into 200 + 50: 317 · 200 = 63400, and 317 · 50 = 15850. Sum: 63400 + 15850 = 79250.',
+              solutionDisplay: '317 · 250 = 63 400 + 15 850 = 79 250'
+            },
+            {
+              id: 'm2', type: 'multdiv',
+              prompt: 'Klassenarbeit 4e: Berechne 1206 : 3 (Achtung auf die Null in der Mitte!)',
+              promptEn: 'Exam 4e Classic: Divide 1206 : 3 (Watch the middle zero!)',
+              expression: '1206 : 3',
+              step1Label: 'Erster Teilschritt: 12 : 3 =',
+              step2Label: 'Nächste Ziffer 0 -> 0 : 3 =',
+              finalLabel: 'Komplettes Ergebnis (1206 : 3)',
+              step1Expected: '4',
+              step2Expected: '0',
+              finalExpected: '402',
+              trapWrong: '3602',
+              trapFeedback: 'VAR-Alarm: Das Zeichen „:“ heißt TEILEN! Du hast 12 · 3 = 36 gerechnet statt 12 : 3 = 4.',
+              coachHint: '12 : 3 = 4. Dann die 0 herunterholen: 0 : 3 = 0 (wichtige Null im Ergebnis!). Zuletzt 6 : 3 = 2 -> Ergebnis 402 (Probe: 402 · 3 = 1206).',
+              coachHintEn: '12 : 3 = 4. Bring down 0: 0 : 3 = 0 (crucial placeholder zero!). Finally 6 : 3 = 2 -> 402 (Check: 402 · 3 = 1206).',
+              solutionDisplay: '1206 : 3 = 402 (Probe: 402 · 3 = 1206)'
+            }
+          ]
+        }
+      ];
+
+      /* ---------- GOLDEN NOTEBOOK RULES & EXAM 1 BERICHTIGUNG ---------- */
+      const GOLDEN_RULES = [
+        { id: 'gr1', title: '📏 Lineal-Pflicht', titleEn: '📏 Always Use a Ruler', desc: 'Alle Rechenstriche mit Lineal ziehen (1 Ziffer pro Kästchen).', descEn: 'Draw every calculation bar with a ruler (1 digit per grid box).' },
+        { id: 'gr2', title: '🧮 Nebenrechnungen', titleEn: '🧮 Side Calculations', desc: 'Schriftliche Nebenrechnungen sauber daneben stehen lassen.', descEn: 'Write vertical Nebenrechnungen cleanly next to the problem.' },
+        { id: 'gr3', title: '🚫 Keine FS-Ketten', titleEn: '🚫 Zero FS Chains', desc: 'Hinter jedem „=“ muss der komplette restliche Term stehen.', descEn: 'Carry the complete remaining expression on every "=" line.' },
+        { id: 'gr4', title: '〓 Doppelt + Einheit', titleEn: '〓 Double Underline + Unit', desc: 'Endergebnis inklusive Einheit mit Lineal doppelt unterstreichen.', descEn: 'Double-underline the final answer including its unit.' }
+      ];
+
+      const BERICHTIGUNG_TASKS = [
+        {
+          id: 'b1',
+          title: 'Aufgabe 1 — Einheiten ohne Komma schreiben',
+          diagnosis: 'Umrechnungszahl (· 1000) gewusst, aber neue kleinere Einheit hinschreiben & 1,5 h = 90 min!',
+          steps: ['1a) 315,28 m = 31 528 cm  (oder 315 280 mm)', '1b) 17,05 km = 17 050 m', '1c) 9,11 g = 9 110 mg', '1d) 1,5 h = 90 min']
+        },
+        {
+          id: 'b2',
+          title: 'Aufgabe 2a & 3a — Schriftliche Subtraktion mit Übertrag',
+          diagnosis: 'Wenn oben < unten ist: 10 borgen und kleine Übertrags-1 in die nächste Spalte schreiben.',
+          steps: ['2a) 451 − 172 = 279  (Übertrag 1 bei Zehnern und Hundertern)', '3a) 382 − 134 = 248  (12 − 4 = 8, Übertrag 1 -> 8 − 4 = 4)']
+        },
+        {
+          id: 'b3',
+          title: 'Aufgabe 3c & 3d — Fachbegriffe & Veränderung erklären',
+          diagnosis: 'Ganzen Antwortsatz mit Richtung + Betrag formulieren.',
+          steps: ['3c) „Der Wert der Differenz wird um 5 kleiner.“', '3d) „Der Wert des Produkts verdoppelt sich.“']
+        },
+        {
+          id: 'b4',
+          title: 'Aufgabe 4a & 4b — Klammern & Punkt vor Strich (ohne FS)',
+          diagnosis: 'Komplette Zeile hinter jedem „=“ mitschreiben und in Klammern Punkt vor Strich zuerst lösen.',
+          steps: ['4b) 80 − (12 + 4 · 6) = 80 − (12 + 24) = 80 − 36 = 44']
+        },
+        {
+          id: 'b5',
+          title: 'Aufgabe 4d–4f — Schriftlich Multiplizieren & Dividieren',
+          diagnosis: 'Teilprodukte versetzt addieren; beim Teilen („:“) stellenweise dividieren + Umkehrprobe.',
+          steps: ['4d) 317 · 250:  63 400 + 15 850 = 79 250', '4e) 1206 : 3 = 402  (Probe: 402 · 3 = 1206)']
+        }
+      ];
+
+      /* ---------- LOCKER ROOM CATALOG (EINTRACHT EDITION) ---------- */
+      const KITS_CATALOG = [
+        { id: 'sge-home', nameDe: 'Heimtrikot „Adler Schwarz-Rot“', nameEn: 'Home Kit "Eagle Black-Red"', cost: 0, primary: '#111115', stripe: '#e1000f', num: '#ffffff' },
+        { id: 'sge-away', nameDe: 'Auswärtstrikot „Mainhatten Weiß“', nameEn: 'Away Kit "Mainhatten White"', cost: 120, primary: '#f8fafc', stripe: '#e1000f', num: '#111115' },
+        { id: 'sge-keeper', nameDe: 'Torwarttrikot „Waldstadion Smaragd“', nameEn: 'Keeper Kit "Waldstadion Emerald"', cost: 200, primary: '#059669', stripe: '#10b981', num: '#ffffff' },
+        { id: 'sge-euro', nameDe: 'Europapokal „Flutlicht Schwarz-Gold“', nameEn: 'Euro Nights "Floodlight Black-Gold"', cost: 300, primary: '#0a0a0d', stripe: '#f59e0b', num: '#f59e0b' },
+        { id: 'sge-retro', nameDe: 'Traditionstrikot „Pokalsieger Rot“', nameEn: 'Classic Kit "Cup Winner Crimson"', cost: 420, primary: '#e1000f', stripe: '#111115', num: '#ffffff' }
+      ];
+
+      const BALLS_CATALOG = [
+        { id: 'classic', nameDe: 'Liga-Klassiker Weiß-Schwarz', nameEn: 'Classic League Ball', cost: 0, emoji: '⚽' },
+        { id: 'crimson', nameDe: 'Feuer-Adler Matchball', nameEn: 'Fire Eagle Matchball', cost: 150, emoji: '🔴' },
+        { id: 'gold', nameDe: 'Goldener Finale-Ball', nameEn: 'Golden Finale Ball', cost: 320, emoji: '🌟' }
+      ];
+
+      /* ---------- U11 ADLER-BUNDESLIGA RIVAL CLUBS ---------- */
+      const RIVAL_CLUBS = [
+        { name: 'FC Bayern U11', mp: 5, gf: 14, pts: 13 },
+        { name: 'BVB Talente', mp: 5, gf: 12, pts: 11 },
+        { name: 'Bayer 04 U11', mp: 5, gf: 11, pts: 10 },
+        { name: 'VfB Junioren', mp: 5, gf: 9, pts: 8 },
+        { name: 'SC Freiburg U11', mp: 5, gf: 8, pts: 7 },
+        { name: 'Werder U11', mp: 5, gf: 7, pts: 5 },
+        { name: 'Mainz 05 U11', mp: 5, gf: 6, pts: 4 },
+        { name: 'SV Darmstadt U11', mp: 5, gf: 4, pts: 2 },
+        { name: 'Offenbach U11', mp: 5, gf: 3, pts: 1 }
+      ];
+
+      /* ---------- PROCEDURAL PROBLEM GENERATOR (INFINITE FRESH DRILLS) ---------- */
+      function randInt(min, max) {
+        return Math.floor(Math.random() * (max - min + 1)) + min;
+      }
+      function pickOne(arr) {
+        return arr[Math.floor(Math.random() * arr.length)];
+      }
+
+      function generateProceduralDrill(topicId, seedIdx) {
+        if (topicId === '01-einheiten-ohne-komma') {
+          const templates = [
+            () => {
+              // km -> m with zero trap like 24,06 km -> 24060 m
+              const km = randInt(3, 48);
+              const hundredths = randInt(1, 9);
+              const given = `${km},0${hundredths} km`;
+              const mVal = String(km * 1000 + hundredths * 10);
+              return {
+                id: 'gen_u_' + Date.now(), type: 'unit',
+                prompt: 'Schreibe die Distanz ohne Komma (kleinere Einheit wählen)!',
+                promptEn: 'Write the distance without a comma (pick smaller unit)!',
+                given,
+                coachHint: `1 km = 1000 m. Komma 3 Stellen nach rechts (${mVal}) UND Einheit von km zu m wechseln!`,
+                coachHintEn: `1 km = 1000 m. Shift comma 3 places right (${mVal}) AND switch km to m!`,
+                unitOptions: ['cm', 'm', 'km'],
+                oldUnit: 'km',
+                accepted: [{ num: mVal, unit: 'm' }, { num: mVal + '00', unit: 'cm' }],
+                solutionDisplay: `${mVal} m`
+              };
+            },
+            () => {
+              // m -> cm / mm like 142,35 m
+              const m = randInt(12, 390);
+              const cm = randInt(11, 98);
+              if (cm % 10 === 0) return generateProceduralDrill(topicId, 0);
+              const given = `${m},${cm} m`;
+              const ansCm = String(m * 100 + cm);
+              return {
+                id: 'gen_u_' + Date.now(), type: 'unit',
+                prompt: 'Stadion-Abmessung: Schreibe ohne Komma!',
+                promptEn: 'Pitch measurement: Write without a comma!',
+                given,
+                coachHint: `1 m = 100 cm -> Komma 2 Stellen nach rechts (${ansCm} cm) oder 1000 mm (${ansCm}0 mm). Nicht „m“ stehen lassen!`,
+                coachHintEn: `1 m = 100 cm -> shift 2 places right (${ansCm} cm) or 1000 mm (${ansCm}0 mm). Don't keep "m"!`,
+                unitOptions: ['mm', 'cm', 'dm', 'm', 'km'],
+                oldUnit: 'm',
+                accepted: [{ num: ansCm, unit: 'cm' }, { num: ansCm + '0', unit: 'mm' }],
+                solutionDisplay: `${ansCm} cm`
+              };
+            },
+            () => {
+              // g -> mg or kg -> g
+              const useKg = Math.random() < 0.5;
+              const whole = randInt(2, 19);
+              const dec = randInt(11, 99);
+              const oldU = useKg ? 'kg' : 'g';
+              const newU = useKg ? 'g' : 'mg';
+              const ans = String(whole * 1000 + dec * 10);
+              return {
+                id: 'gen_u_' + Date.now(), type: 'unit',
+                prompt: 'Gewicht im Kraftraum: Schreibe ohne Komma!',
+                promptEn: 'Gym weight check: Write without a comma!',
+                given: `${whole},${dec} ${oldU}`,
+                coachHint: `1 ${oldU} = 1000 ${newU}. Komma 3 Stellen nach rechts (Null anhängen -> ${ans}) und Einheit auf ${newU} ändern!`,
+                coachHintEn: `1 ${oldU} = 1000 ${newU}. Shift 3 places right (-> ${ans}) and switch to ${newU}!`,
+                unitOptions: ['mg', 'g', 'kg'],
+                oldUnit: oldU,
+                accepted: [{ num: ans, unit: newU }],
+                solutionDisplay: `${ans} ${newU}`
+              };
+            },
+            () => {
+              // Time trap: 0,5 h / 1,5 h / 2,5 h / 1,25 h / 2,5 min
+              const cases = [
+                { g: '1,5 h', n: '90', u: 'min', old: 'h', opts: ['s', 'min', 'h'], hDe: '1 h = 60 min + 0,5 h = 30 min -> 90 min (Zeit nutzt · 60, nicht · 1000!).', hEn: '1 h = 60 min + 0,5 h = 30 min -> 90 min (Time uses ×60, not ×1000!).' },
+                { g: '2,5 h', n: '150', u: 'min', old: 'h', opts: ['s', 'min', 'h'], hDe: '2 · 60 min = 120 min, plus halbe Stunde (30 min) = 150 min!', hEn: '2 × 60 min = 120 min, plus half an hour (30 min) = 150 min!' },
+                { g: '0,5 h', n: '30', u: 'min', old: 'h', opts: ['s', 'min', 'h'], hDe: 'Eine halbe Stunde (0,5 h) sind genau 30 min!', hEn: 'Half an hour (0,5 h) is 30 min!' },
+                { g: '3,5 min', n: '210', u: 's', old: 'min', opts: ['s', 'min', 'h'], hDe: '1 min = 60 s! 3 · 60 = 180 s, plus 0,5 min (30 s) = 210 s.', hEn: '1 min = 60 s! 3 × 60 = 180 s + 30 s = 210 s.' }
+              ];
+              const c = pickOne(cases);
+              return {
+                id: 'gen_u_' + Date.now(), type: 'unit',
+                prompt: 'Spielzeit-Check (Achtung Zeit-Umrechnung!): Schreibe ohne Komma!',
+                promptEn: 'Match Clock Check (Watch the time factor!): Write without a comma!',
+                given: c.g,
+                coachHint: c.hDe,
+                coachHintEn: c.hEn,
+                unitOptions: c.opts,
+                oldUnit: c.old,
+                accepted: [{ num: c.n, unit: c.u }],
+                solutionDisplay: `${c.n} ${c.u}`
+              };
+            }
+          ];
+          return templates[(seedIdx ?? randInt(0, 3)) % templates.length]();
+        }
+
+        if (topicId === '02-schriftliche-subtraktion') {
+          // Always generate a 3-digit subtraction where ones (and often tens) require borrowing!
+          const doubleBorrow = Math.random() < 0.65;
+          const hTop = randInt(4, 9);
+          const hBot = randInt(1, hTop - 2);
+          const oTop = randInt(0, 5);
+          const oBot = randInt(oTop + 2, 9); // guaranteed ones borrow!
+          let tTop, tBot;
+          if (doubleBorrow) {
+            tTop = randInt(0, 5);
+            tBot = randInt(tTop, 8); // since +1 carry from ones, tTop < tBot + 1 is guaranteed!
+          } else {
+            tTop = randInt(6, 9);
+            tBot = randInt(1, tTop - 2); // tTop >= tBot + 1, so only ones carry
+          }
+          const topNum = hTop * 100 + tTop * 10 + oTop;
+          const botNum = hBot * 100 + tBot * 10 + oBot;
+          const ans = String(topNum - botNum);
+          // Compute exact flipped-digit trap answer
+          const flipH = Math.abs(hTop - hBot);
+          const flipT = Math.abs(tTop - tBot);
+          const flipO = Math.abs(oTop - oBot);
+          const flippedTrap = String(flipH * 100 + flipT * 10 + flipO);
+
+          return {
+            id: 'gen_s_' + Date.now(), type: 'subtraction',
+            prompt: `Berechne schriftlich mit Übertrag: ${topNum} − ${botNum}`,
+            promptEn: `Compute in columns with borrowing (Übertrag): ${topNum} − ${botNum}`,
+            topDigits: [hTop, tTop, oTop],
+            botDigits: [hBot, tBot, oBot],
+            needsCarry: [doubleBorrow, true],
+            answer: ans,
+            flippedTrapAnswer: flippedTrap,
+            coachHint: `Einer: ${oTop} < ${oBot} -> borge 10: ${oTop + 10} − ${oBot} = ${(oTop + 10) - oBot} (Übertrag 1 setzen!). ${doubleBorrow ? 'Auch bei den Zehnern 10 borgen und Übertrag 1 zu den Hundertern!' : 'Bei den Zehnern die kleine Übertrags-1 mit abziehen!'}`,
+            coachHintEn: `Ones: ${oTop} < ${oBot} -> borrow 10: ${oTop + 10} − ${oBot} = ${(oTop + 10) - oBot} (mark carry 1!). ${doubleBorrow ? 'Tens also need to borrow 10 (mark carry 1 to hundreds)!' : 'Subtract the carry 1 in the tens column!'}`,
+            solutionDisplay: `${topNum} − ${botNum} = ${ans}`
+          };
+        }
+
+        if (topicId === '03-fachbegriffe-veraenderung') {
+          const k = randInt(4, 18);
+          const m = pickOne([2, 3, 4]);
+          const wordMultDe = m === 2 ? 'verdoppelt' : (m === 3 ? 'verdreifacht' : 'vervierfacht');
+          const variants = [
+            {
+              prompt: `Bei einer Subtraktion wird der Subtrahend um ${k} vergrößert, der Minuend bleibt gleich. Wie verändert sich der Wert der Differenz?`,
+              promptEn: `In a subtraction, the Subtrahend increases by ${k} while the Minuend stays constant. How does the Differenz change?`,
+              hintDe: `Mehr abziehen = weniger bleibt übrig! Test: 40 − 10 = 30 -> 40 − ${10 + k} = ${30 - k}.`,
+              hintEn: `Subtracting ${k} more leaves ${k} less!`,
+              correctText: `Die Differenz wird um ${k} kleiner.`,
+              wrongNum: `${k}`,
+              wrongOpp: `Die Differenz wird um ${k} größer.`
+            },
+            {
+              prompt: `Bei einer Subtraktion wird der Minuend um ${k} vergrößert, der Subtrahend bleibt gleich. Wie verändert sich die Differenz?`,
+              promptEn: `In a subtraction, the Minuend (starting number) increases by ${k}, Subtrahend stays fixed. How does the Differenz change?`,
+              hintDe: `Wenn du am Anfang ${k} mehr hast und gleich viel abziehst, bleibt am Ende ${k} mehr übrig!`,
+              hintEn: `Starting with ${k} more and subtracting the same leaves ${k} more!`,
+              correctText: `Die Differenz wird um ${k} größer.`,
+              wrongNum: `${k}`,
+              wrongOpp: `Die Differenz wird um ${k} kleiner.`
+            },
+            {
+              prompt: `Bei einer Addition wird ein Summand um ${k} verkleinert, der andere bleibt gleich. Wie verändert sich der Wert der Summe?`,
+              promptEn: `In an addition, one Summand decreases by ${k}, the other stays constant. How does the Summe change?`,
+              hintDe: `Wenn ein Teil der Summe um ${k} schrumpft, wird auch die Summe um ${k} kleiner.`,
+              hintEn: `Decreasing one summand by ${k} makes the total Summe smaller by ${k}.`,
+              correctText: `Die Summe wird um ${k} kleiner.`,
+              wrongNum: `${k}`,
+              wrongOpp: `Die Summe wird um ${k} größer.`
+            },
+            {
+              prompt: `Ein Faktor eines Produkts wird ${wordMultDe} (mal ${m}), der andere Faktor bleibt gleich. Wie verändert sich das Produkt?`,
+              promptEn: `One Faktor of a product is multiplied by ${m} (${wordMultDe}), the other stays fixed. How does the Produkt change?`,
+              hintDe: `Beispiel: 5 · 4 = 20. Erster Faktor mal ${m} -> ${5 * m} · 4 = ${20 * m}. Das Produkt ${wordMultDe} sich!`,
+              hintEn: `Test: 5 · 4 = 20 -> ${5 * m} · 4 = ${20 * m}. The Produkt multiplies by ${m}!`,
+              correctText: `Das Produkt ${wordMultDe} sich (wird ${m}-mal so groß).`,
+              wrongNum: `Das Produkt wird um ${m} größer.`,
+              wrongOpp: `Das Produkt bleibt gleich.`
+            }
+          ];
+          const v = pickOne(variants);
+          const opts = [
+            { id: 'a', text: v.correctText, correct: true, feedback: 'Stark! Genau so will es das Gymnasium: Fachbegriff + Richtung + genauer Betrag.' },
+            { id: 'b', text: v.wrongNum, correct: false, feedback: 'VAR-Hinweis: Eine nackte Zahl oder „+ statt ·“ reicht nicht! Immer Richtung und genaue Veränderung als Satz angeben.' },
+            { id: 'c', text: v.wrongOpp, correct: false, feedback: 'VAR-Hinweis: Setze ein leichtes Zahlenbeispiel ein (z. B. 30 und 10) und prüfe die Richtung!' }
+          ].sort(() => Math.random() - 0.5);
+          opts.forEach((o, idx) => { o.id = ['a', 'b', 'c'][idx]; });
+          return {
+            id: 'gen_f_' + Date.now(), type: 'choice',
+            prompt: v.prompt, promptEn: v.promptEn,
+            coachHint: v.hintDe, coachHintEn: v.hintEn,
+            options: opts,
+            solutionDisplay: v.correctText
+          };
+        }
+
+        if (topicId === '04-rechengesetze-klammern') {
+          const useMult = Math.random() < 0.55;
+          if (useMult) {
+            const b = randInt(3, 8);
+            const c = randInt(4, 7);
+            const a = randInt(6, 18);
+            const inner = a + b * c;
+            const lead = inner + randInt(15, 55);
+            const ans = String(lead - inner);
+            const opts = [
+              { id: 'a', text: `= ${lead} − (${a} + ${b * c})`, correct: true, feedback: 'Perfekt! Komplette Zeile ohne FS mitgenommen und Punkt vor Strich in der Klammer zuerst gelöst!' },
+              { id: 'b', text: `= ${b} · ${c} = ${b * c}`, correct: false, feedback: `VAR-Pfiff (FS-Kettenrechnung!): Du darfst „${lead} − (${a} + …)“ nicht einfach weglassen!` },
+              { id: 'c', text: `= ${lead} − (${a + b} · ${c})`, correct: false, feedback: `VAR-Pfiff: Auch IN der Klammer gilt Punkt vor Strich! Zuerst ${b} · ${c} rechnen, nicht ${a} + ${b}.` }
+            ].sort(() => Math.random() - 0.5);
+            opts.forEach((o, i) => { o.id = ['a', 'b', 'c'][i]; });
+            return {
+              id: 'gen_o_' + Date.now(), type: 'order',
+              prompt: 'Wähle die gültige erste „=“-Zeile (ohne FS!) und tippe das Endergebnis ein:',
+              promptEn: 'Select the valid complete "=" line (no FS!) and enter the final answer:',
+              expression: `${lead} − (${a} + ${b} · ${c})`,
+              finalAnswer: ans,
+              coachHint: `1. In der Klammer Punkt vor Strich: ${b} · ${c} = ${b * c}. 2. Ganze Zeile: = ${lead} − (${a} + ${b * c}) = ${lead} − ${inner} = ${ans}.`,
+              coachHintEn: `1. Inside brackets: ${b} · ${c} = ${b * c}. 2. Full line: = ${lead} − (${a} + ${b * c}) = ${lead} − ${inner} = ${ans}.`,
+              options: opts,
+              solutionDisplay: `${lead} − (${a} + ${b} · ${c}) = ${lead} − (${a} + ${b * c}) = ${lead} − ${inner} = ${ans}`
+            };
+          } else {
+            const divisor = randInt(3, 6);
+            const quot = randInt(3, 8);
+            const divNum = divisor * quot;
+            const start = divNum + randInt(10, 25);
+            const factor = randInt(2, 4);
+            const ans = String((start - quot) * factor);
+            const opts = [
+              { id: 'a', text: `= (${start} − ${quot}) · ${factor}`, correct: true, feedback: 'Klasse! Division in der Klammer zuerst gelöst und den äußeren Faktor sauber mitgeführt.' },
+              { id: 'b', text: `= ${divNum} : ${divisor} = ${quot}`, correct: false, feedback: 'VAR-Pfiff (FS!): Niemals nur die Nebenrechnung hinter das „=“ der Hauptaufgabe schreiben!' },
+              { id: 'c', text: `= (${start - divNum} : ${divisor}) · ${factor}`, correct: false, feedback: `VAR-Pfiff: Punkt vor Strich in der Klammer! Zuerst ${divNum} : ${divisor} rechnen!` }
+            ].sort(() => Math.random() - 0.5);
+            opts.forEach((o, i) => { o.id = ['a', 'b', 'c'][i]; });
+            return {
+              id: 'gen_o_' + Date.now(), type: 'order',
+              prompt: 'Wähle den korrekten ersten Schritt ohne FS und berechne das Endergebnis:',
+              promptEn: 'Pick the complete valid "=" line (zero FS) and compute the final value:',
+              expression: `(${start} − ${divNum} : ${divisor}) · ${factor}`,
+              finalAnswer: ans,
+              coachHint: `In der Klammer gilt Punkt vor Strich: ${divNum} : ${divisor} = ${quot}. Dann (${start} − ${quot}) · ${factor} = ${start - quot} · ${factor} = ${ans}.`,
+              coachHintEn: `Inside brackets divide first: ${divNum} : ${divisor} = ${quot}. Then (${start} − ${quot}) · ${factor} = ${ans}.`,
+              options: opts,
+              solutionDisplay: `(${start} − ${divNum} : ${divisor}) · ${factor} = (${start} − ${quot}) · ${factor} = ${ans}`
+            };
+          }
+        }
+
+        // Topic 05: Multiplication or Zero-in-Quotient Division
+        if (Math.random() < 0.5) {
+          const a = randInt(123, 346);
+          const h = randInt(1, 3);
+          const t = randInt(2, 6);
+          const b = h * 100 + t * 10; // e.g. 240, 150, 230
+          const p1 = a * (h * 100);
+          const p2 = a * (t * 10);
+          const fin = p1 + p2;
+          const aDig = String(a).split('').map(Number);
+          const trapCol = String((aDig[0] * h) * 100 + (aDig[1] * t) * 10);
+          return {
+            id: 'gen_m_' + Date.now(), type: 'multdiv',
+            prompt: `Schriftlich multiplizieren: Berechne ${a} · ${b} mit beiden Teilprodukten!`,
+            promptEn: `Written multiplication: Compute ${a} · ${b} with both partial products!`,
+            expression: `${a} · ${b}`,
+            step1Label: `1. Teilprodukt (${a} · ${h * 100})`,
+            step2Label: `2. Teilprodukt (${a} · ${t * 10})`,
+            finalLabel: 'Summe (Endergebnis)',
+            step1Expected: String(p1),
+            step2Expected: String(p2),
+            finalExpected: String(fin),
+            trapWrong: trapCol,
+            trapFeedback: `VAR-Alarm: Nicht nur spaltenweise Ziffern multiplizieren! Multipliziere die ganze ${a} zuerst mit ${h * 100} (${p1}) und dann mit ${t * 10} (${p2}).`,
+            coachHint: `Zerlege ${b} in ${h * 100} + ${t * 10}: ${a} · ${h * 100} = ${p1} und ${a} · ${t * 10} = ${p2}. Dann beide Teilprodukte addieren!`,
+            coachHintEn: `Split ${b} into ${h * 100} + ${t * 10}: ${a} · ${h * 100} = ${p1} and ${a} · ${t * 10} = ${p2}, then add them!`,
+            solutionDisplay: `${a} · ${b} = ${p1} + ${p2} = ${fin}`
+          };
+        } else {
+          // Zero-in-quotient division like 1509 : 3 = 503, 2408 : 4 = 602
+          const div = randInt(3, 7);
+          const qHundreds = randInt(3, 8);
+          const qOnes = randInt(1, 4);
+          const qFinal = qHundreds * 100 + qOnes; // e.g. 503
+          const dividend = qFinal * div; // e.g. 1509
+          const firstChunk = qHundreds * div; // e.g. 15
+          const multTrap = String((firstChunk * div) * 100 + qOnes);
+          return {
+            id: 'gen_d_' + Date.now(), type: 'multdiv',
+            prompt: `Schriftlich dividieren: Berechne ${dividend} : ${div} (Achte auf die Null in der Mitte!)`,
+            promptEn: `Written division: Compute ${dividend} : ${div} (Watch the zero placeholder!)`,
+            expression: `${dividend} : ${div}`,
+            step1Label: `1. Schritt: ${firstChunk} : ${div} =`,
+            step2Label: `Mittlere Ziffer 0 -> 0 : ${div} =`,
+            finalLabel: `Komplettes Ergebnis (${dividend} : ${div})`,
+            step1Expected: String(qHundreds),
+            step2Expected: '0',
+            finalExpected: String(qFinal),
+            trapWrong: multTrap,
+            trapFeedback: `VAR-Alarm: „:“ bedeutet TEILEN, nicht malnehmen! ${firstChunk} : ${div} = ${qHundreds} (nicht ${firstChunk} · ${div}).`,
+            coachHint: `${firstChunk} : ${div} = ${qHundreds}. Danach 0 herunterholen -> 0 : ${div} = 0 (Null ins Ergebnis schreiben!). Zuletzt ${qOnes * div} : ${div} = ${qOnes} -> ${qFinal}.`,
+            coachHintEn: `${firstChunk} : ${div} = ${qHundreds}. Bring down 0 -> 0 : ${div} = 0 (keep the 0 in quotient!). Last ${qOnes * div} : ${div} = ${qOnes} -> ${qFinal}.`,
+            solutionDisplay: `${dividend} : ${div} = ${qFinal} (Probe: ${qFinal} · ${div} = ${dividend})`
+          };
+        }
+      }
+
+      /* ---------- PERSISTENT STATE ---------- */
+      const defaultState = {
+        lang: 'de',
+        soundOn: true,
+        activeTab: 'season',
+        tokens: 0,
+        coins: 50,
+        goals: 0,
+        arcadeHighscore: 0,
+        arcadeRuns: 0,
+        equippedKit: 'sge-home',
+        unlockedKits: ['sge-home'],
+        equippedBall: 'classic',
+        unlockedBalls: ['classic'],
+        activeTopicId: '01-einheiten-ohne-komma',
+        drillMode: 'training', // 'training' | 'matchday'
+        useExamClassics: true,
+        classicIdxByTopic: {},
+        trainingSolvedByTopic: {}, // { topicId: count }
+        trapsCaughtByTopic: {},    // { topicId: count }
+        matchdayRecord: {},        // { topicId: { bestScore: 0..5, passed: bool, attempts: 0, ptsEarned: 0, lastDate: '' } }
+        completedDrills: {},
+        completedBerichtigung: {},
+        goldenRulesChecked: {},
+        customTopics: []
+      };
+
+      let state = loadState();
+
+      // Active transient drill runtime state (not persisted)
+      let runtime = {
+        currentDrill: null,
+        drillSolvedLocked: false,
+        showHint: false,
+        underlined: false,
+        selectedUnit: '',
+        selectedChoiceId: '',
+        activeSlotId: 'main',
+        slotValues: {}, // { slotId: string }
+        carries: {},    // { colIdx: bool }
+        matchdayQueue: [],
+        matchdayIndex: 0,
+        matchdayCorrect: 0,
+        matchdayLog: []
+      };
+
+      let arcadeInstance = null;
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            return Object.assign({}, defaultState, JSON.parse(raw));
+          }
+          // Migrate legacy v1 progress if present
+          const legacyRaw = localStorage.getItem(LEGACY_KEY);
+          if (legacyRaw) {
+            const leg = JSON.parse(legacyRaw);
+            return Object.assign({}, defaultState, {
+              goals: Number(leg.goals) || 0,
+              completedDrills: leg.completedDrills || {},
+              completedBerichtigung: leg.completedBerichtigung || {},
+              goldenRulesChecked: leg.goldenRulesChecked || {},
+              customTopics: Array.isArray(leg.customTopics) ? leg.customTopics : []
+            });
+          }
+        } catch (e) {}
+        return Object.assign({}, defaultState);
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {}
+      }
+
+      function t(key) {
+        const dict = I18N[state.lang] || I18N.de;
+        return dict[key] || I18N.de[key] || key;
+      }
+
+      function bi(deText, enText) {
+        return state.lang === 'en' && enText ? enText : deText;
+      }
+
+      function getAllTopics() {
+        return INITIAL_TOPICS.concat(state.customTopics || []);
+      }
+
+      function getActiveTopic() {
+        const all = getAllTopics();
+        return all.find((tp) => tp.id === state.activeTopicId) || all[0];
+      }
+
+      /* ---------- WEB AUDIO STADIUM SOUND SYNTHESIZER ---------- */
+      let audioCtx = null;
+      function playSound(kind) {
+        if (!state.soundOn) return;
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+          const now = audioCtx.currentTime;
+
+          const tone = (freq, start, dur, type, vol) => {
+            const osc = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            osc.type = type || 'triangle';
+            osc.frequency.setValueAtTime(freq, now + start);
+            g.gain.setValueAtTime(vol || 0.12, now + start);
+            g.gain.exponentialRampToValueAtTime(0.001, now + start + dur);
+            osc.connect(g);
+            g.connect(audioCtx.destination);
+            osc.start(now + start);
+            osc.stop(now + start + dur);
+          };
+
+          if (kind === 'goal') {
+            tone(523.25, 0, 0.13, 'triangle', 0.15);
+            tone(659.25, 0.1, 0.13, 'triangle', 0.15);
+            tone(783.99, 0.2, 0.16, 'triangle', 0.16);
+            tone(1046.5, 0.32, 0.34, 'triangle', 0.18);
+          } else if (kind === 'whistle') {
+            tone(2450, 0, 0.11, 'sine', 0.09);
+            tone(2320, 0.13, 0.18, 'sine', 0.09);
+          } else if (kind === 'tap') {
+            tone(660, 0, 0.04, 'sine', 0.05);
+          } else if (kind === 'ruler') {
+            tone(880, 0, 0.06, 'triangle', 0.09);
+            tone(1174, 0.06, 0.08, 'triangle', 0.1);
+          } else if (kind === 'jump') {
+            tone(360, 0, 0.09, 'sine', 0.08);
+            tone(540, 0.05, 0.1, 'sine', 0.08);
+          } else if (kind === 'kick') {
+            tone(150, 0, 0.11, 'triangle', 0.16);
+          } else if (kind === 'coin') {
+            tone(987.77, 0, 0.08, 'sine', 0.1);
+            tone(1318.5, 0.07, 0.14, 'sine', 0.11);
+          }
+        } catch (e) {}
+      }
+
+      function fireGoalConfetti() {
+        if (typeof window.confetti === 'function') {
+          window.confetti({
+            particleCount: 55,
+            spread: 68,
+            origin: { y: 0.68 },
+            colors: ['#e1000f', '#09090b', '#ffffff', '#f59e0b']
+          });
+        }
+      }
+
+      let toastTimer = null;
+      function showToast(msg, icon) {
+        const el = document.getElementById('toastBanner');
+        document.getElementById('toastIcon').textContent = icon || '⚽';
+        document.getElementById('toastMessage').textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.add('hidden'), 2800);
+      }
+
+      function escapeHtml(s) {
+        return String(s ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      /* ---------- SVG JERSEY RENDERER ---------- */
+      function renderJerseySvg(kitId) {
+        const kit = KITS_CATALOG.find((k) => k.id === kitId) || KITS_CATALOG[0];
+        return `
+          <svg viewBox="0 0 140 150" class="w-full h-full drop-shadow-md">
+            <path d="M38 18 L54 12 C62 21 78 21 86 12 L102 18 L128 42 L114 66 L99 56 L99 134 L41 134 L41 56 L26 66 L12 42 Z"
+                  fill="${kit.primary}" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+            <!-- Eintracht Vertical Stripes -->
+            <rect x="49" y="20" width="10" height="112" fill="${kit.stripe}" opacity="0.95"/>
+            <rect x="65" y="21" width="10" height="111" fill="${kit.stripe}" opacity="0.95"/>
+            <rect x="81" y="20" width="10" height="112" fill="${kit.stripe}" opacity="0.95"/>
+            <!-- Number Plate & #10 CONNOR -->
+            <rect x="48" y="44" width="44" height="52" rx="8" fill="${kit.primary}" opacity="0.88"/>
+            <text x="70" y="56" text-anchor="middle" font-size="9" font-weight="900" fill="${kit.num}" font-family="Inter, sans-serif">CONNOR</text>
+            <text x="70" y="88" text-anchor="middle" font-size="30" font-weight="900" fill="${kit.num}" font-family="Inter, sans-serif">10</text>
+          </svg>
+        `;
+      }
+
+      /* ---------- LEAGUE STANDINGS COMPUTATION ---------- */
+      function computeStandings() {
+        let connorPts = 0;
+        let connorMp = 0;
+        let passedCount = 0;
+        Object.values(state.matchdayRecord || {}).forEach((rec) => {
+          if (rec && rec.attempts > 0) {
+            connorMp += 1;
+            connorPts += Number(rec.ptsEarned) || 0;
+            if (rec.passed) passedCount += 1;
+          }
+        });
+        // Bonus league point per 8 training drills solved so steady effort moves Goal Diff & tie-breakers, while Matchday Wins drive big climbs!
+        const totalTrained = Object.values(state.trainingSolvedByTopic || {}).reduce((a, b) => a + (Number(b) || 0), 0);
+        const bonusPts = Math.floor(totalTrained / 8);
+        const totalPts = connorPts + bonusPts;
+        const connorRow = {
+          name: 'Connor FC 🦅',
+          isConnor: true,
+          mp: Math.max(connorMp, totalTrained > 0 ? 1 : 0),
+          gf: state.goals,
+          pts: totalPts
+        };
+        const rows = RIVAL_CLUBS.map((c) => Object.assign({}, c)).concat([connorRow]);
+        rows.sort((a, b) => (b.pts - a.pts) || (b.gf - a.gf) || (a.isConnor ? -1 : 1));
+        const rank = rows.findIndex((r) => r.isConnor) + 1;
+        return { rows, rank, totalPts, passedCount, totalTrained };
+      }
+
+      /* ---------- STATIC I18N DOM REFRESH ---------- */
+      function applyTranslations() {
+        document.documentElement.lang = state.lang;
+        document.getElementById('langFlag').textContent = state.lang === 'en' ? '🇬🇧' : '🇩🇪';
+        document.getElementById('langCode').textContent = state.lang.toUpperCase();
+        document.getElementById('headerSubBadge').textContent = t('header_sub');
+        document.getElementById('headerMotto').textContent = t('header_motto');
+        document.getElementById('headerTokensLabel').textContent = t('tokens_lbl');
+        document.getElementById('headerGoalsLabel').textContent = t('goals_lbl');
+
+        document.getElementById('heroFixtureBadge').textContent = t('hero_badge');
+        document.getElementById('heroHeadline').textContent = t('hero_headline');
+        document.getElementById('heroSubtext').textContent = t('hero_sub');
+        document.getElementById('heroTrainNextLabel').textContent = t('btn_hero_train');
+        document.getElementById('heroMatchdayLabel').textContent = t('btn_hero_match');
+        document.getElementById('heroPlayArcadeLabel').textContent = t('btn_hero_arcade');
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const k = el.getAttribute('data-i18n');
+          if (k) el.textContent = t(k);
+        });
+      }
+
+      function renderHeaderCounters() {
+        document.getElementById('headerTokensCount').textContent = state.tokens;
+        document.getElementById('headerCoinsCount').textContent = state.coins;
+        document.getElementById('headerGoalsCount').textContent = state.goals;
+        document.getElementById('soundIconWrap').textContent = state.soundOn ? '🔊' : '🔇';
+
+        const badge = document.getElementById('arcadeNavBadge');
+        if (state.tokens > 0) {
+          badge.textContent = state.tokens;
+          badge.classList.remove('hidden');
+        } else {
+          badge.classList.add('hidden');
+        }
+      }
+
+      /* ---------- VIEW 1: SEASON & LEAGUE ---------- */
+      function renderSeasonView() {
+        const allTopics = getAllTopics();
+        const standings = computeStandings();
+
+        document.getElementById('statLeagueRank').textContent = '#' + standings.rank;
+        document.getElementById('statLeaguePts').textContent = standings.totalPts + (state.lang === 'en' ? ' pts' : ' Pkt');
+        document.getElementById('statProofsWon').textContent = standings.passedCount + ' / ' + allTopics.length;
+        document.getElementById('statTokensHero').textContent = state.tokens + ' ⚡';
+        document.getElementById('heroKitPreview').innerHTML = renderJerseySvg(state.equippedKit);
+
+        // Tactical Pitch Cards
+        const grid = document.getElementById('pitchPositionsGrid');
+        grid.innerHTML = '';
+        allTopics.forEach((tp) => {
+          const trained = Number(state.trainingSolvedByTopic[tp.id]) || 0;
+          const rec = state.matchdayRecord[tp.id] || { bestScore: 0, passed: false };
+          const statusBadge = rec.passed
+            ? `<span class="px-2 py-0.5 rounded-full bg-emerald-500 text-zinc-950 text-[11px] font-black">★ ${rec.bestScore}/5 ${bi('Bestanden', 'Passed')}</span>`
+            : `<span class="px-2 py-0.5 rounded-full bg-zinc-800 text-zinc-300 text-[11px] font-bold">${trained} ${bi('trainiert', 'trained')}</span>`;
+
+          const card = document.createElement('div');
+          card.className = 'bg-zinc-950/92 text-white rounded-2xl p-4 border-2 transition flex flex-col justify-between gap-3 ' +
+            (rec.passed ? 'border-emerald-400' : 'border-zinc-800 hover:border-red-500');
+          card.innerHTML = `
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-extrabold text-red-400">${escapeHtml(bi(tp.position, tp.positionEn || tp.position))}</span>
+                ${statusBadge}
+              </div>
+              <h4 class="font-black text-sm sm:text-base leading-snug">${escapeHtml(bi(tp.title, tp.titleEn || tp.title))}</h4>
+              <p class="text-[11px] text-zinc-400 leading-snug">${escapeHtml(bi(tp.subtitle, tp.subtitleEn || tp.subtitle))}</p>
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+              <button type="button" data-act="train" class="flex-1 py-2 px-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white text-xs font-extrabold transition">
+                🎯 ${bi('Training', 'Train')}
+              </button>
+              <button type="button" data-act="match" class="flex-1 py-2 px-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-black transition">
+                🏆 ${bi('Spieltag', 'Matchday')}
+              </button>
+            </div>
+          `;
+          card.querySelector('[data-act="train"]').addEventListener('click', () => launchTopic(tp.id, 'training'));
+          card.querySelector('[data-act="match"]').addEventListener('click', () => launchTopic(tp.id, 'matchday'));
+          grid.appendChild(card);
+        });
+
+        // League Table
+        const tbody = document.getElementById('leagueTableBody');
+        tbody.innerHTML = '';
+        standings.rows.forEach((row, idx) => {
+          const tr = document.createElement('tr');
+          tr.className = row.isConnor
+            ? 'bg-red-50 text-zinc-950 font-black border-l-4 border-l-red-600'
+            : (idx === 0 ? 'bg-amber-50/50 text-zinc-800' : 'text-zinc-700');
+          tr.innerHTML = `
+            <td class="py-2 px-2.5 font-mono text-xs">${idx + 1}</td>
+            <td class="py-2 px-2 truncate">${escapeHtml(row.name)}</td>
+            <td class="py-2 px-2 text-center">${row.mp}</td>
+            <td class="py-2 px-2 text-center">${row.gf}</td>
+            <td class="py-2 px-2.5 text-right font-black">${row.pts}</td>
+          `;
+          tbody.appendChild(tr);
+        });
+      }
+
+      /* ---------- VIEW 2: MATH ENGINE & TOUCH KEYPAD ---------- */
+      function launchTopic(topicId, mode) {
+        state.activeTopicId = topicId;
+        state.drillMode = mode || 'training';
+        saveState();
+        if (state.drillMode === 'matchday') {
+          startMatchdayTrial();
+        } else {
+          loadNextTrainingDrill(false);
+        }
+        switchTab('drills');
+      }
+
+      function startMatchdayTrial() {
+        const tp = getActiveTopic();
+        state.drillMode = 'matchday';
+        runtime.matchdayQueue = [];
+        for (let i = 0; i < 5; i++) {
+          if (INITIAL_TOPICS.some((x) => x.id === tp.id)) {
+            runtime.matchdayQueue.push(generateProceduralDrill(tp.id, i));
+          } else {
+            // Custom topic added via /new-football-drill
+            const base = tp.drills[i % tp.drills.length];
+            runtime.matchdayQueue.push(Object.assign({}, base, { id: base.id + '_md_' + i }));
+          }
+        }
+        runtime.matchdayIndex = 0;
+        runtime.matchdayCorrect = 0;
+        runtime.matchdayLog = [];
+        prepareDrillRuntime(runtime.matchdayQueue[0]);
+        renderDrillsView();
+      }
+
+      function loadNextTrainingDrill(forceProcedural) {
+        const tp = getActiveTopic();
+        state.drillMode = 'training';
+        let drill = null;
+
+        if (!forceProcedural && state.useExamClassics && tp.drills && tp.drills.length > 0) {
+          const curIdx = Number(state.classicIdxByTopic[tp.id]) || 0;
+          drill = tp.drills[curIdx % tp.drills.length];
+          state.classicIdxByTopic[tp.id] = (curIdx + 1) % tp.drills.length;
+          // After cycling through the 4 classics once, mix in procedural drills automatically!
+          if (curIdx + 1 >= tp.drills.length && INITIAL_TOPICS.some((x) => x.id === tp.id)) {
+            state.useExamClassics = false;
+          }
+          saveState();
+        } else if (INITIAL_TOPICS.some((x) => x.id === tp.id)) {
+          drill = generateProceduralDrill(tp.id);
+        } else {
+          drill = tp.drills[0];
+        }
+
+        prepareDrillRuntime(drill);
+        renderDrillsView();
+      }
+
+      function prepareDrillRuntime(drill) {
+        runtime.currentDrill = drill;
+        runtime.drillSolvedLocked = false;
+        runtime.showHint = false;
+        runtime.underlined = false;
+        runtime.selectedUnit = '';
+        runtime.selectedChoiceId = '';
+        runtime.slotValues = {};
+        runtime.carries = {};
+
+        if (drill.type === 'unit') {
+          runtime.activeSlotId = 'unitNum';
+          runtime.slotValues.unitNum = '';
+        } else if (drill.type === 'subtraction') {
+          // Right-to-left written subtraction: start cursor at Ones column!
+          const len = drill.topDigits.length;
+          for (let i = 0; i < len; i++) runtime.slotValues['sub_' + i] = '';
+          runtime.activeSlotId = 'sub_' + (len - 1);
+        } else if (drill.type === 'order') {
+          runtime.activeSlotId = 'orderFinal';
+          runtime.slotValues.orderFinal = '';
+        } else if (drill.type === 'multdiv') {
+          runtime.slotValues.md1 = '';
+          runtime.slotValues.md2 = '';
+          runtime.slotValues.mdFin = '';
+          runtime.activeSlotId = 'md1';
+        } else {
+          runtime.activeSlotId = '';
+        }
+
+        document.getElementById('drillFeedbackPanel').classList.add('hidden');
+        document.getElementById('coachHintBox').classList.add('hidden');
+      }
+
+      function populateTopicDropdown() {
+        const sel = document.getElementById('topicSelectDropdown');
+        sel.innerHTML = '';
+        getAllTopics().forEach((tp) => {
+          const opt = document.createElement('option');
+          opt.value = tp.id;
+          opt.textContent = `${tp.number} · ${bi(tp.title, tp.titleEn || tp.title)}`;
+          if (tp.id === state.activeTopicId) opt.selected = true;
+          sel.appendChild(opt);
+        });
+      }
+
+      function renderDrillsView() {
+        populateTopicDropdown();
+        const tp = getActiveTopic();
+        const isMatch = state.drillMode === 'matchday';
+
+        // Mode toggle button styles
+        const trainBtn = document.getElementById('modeTrainingBtn');
+        const matchBtn = document.getElementById('modeMatchdayBtn');
+        if (isMatch) {
+          matchBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-red-600 text-white shadow-sm';
+          trainBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition text-zinc-700 hover:text-zinc-950';
+          document.getElementById('newRandomTaskBtn').classList.add('hidden');
+        } else {
+          trainBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition bg-zinc-950 text-white shadow-sm';
+          matchBtn.className = 'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-extrabold transition text-zinc-700 hover:text-zinc-950';
+          document.getElementById('newRandomTaskBtn').classList.remove('hidden');
+        }
+
+        document.getElementById('activePositionBadge').textContent = bi(tp.position, tp.positionEn || tp.position);
+        document.getElementById('activeTopicTitleLabel').textContent = bi(tp.title, tp.titleEn || tp.title);
+        document.getElementById('activeModeStatusLabel').textContent = isMatch
+          ? bi(`🏆 Spieltag-Prüfung · Aufgabe ${runtime.matchdayIndex + 1} von 5 (Ohne Hilfe!)`, `🏆 Matchday Proof · Task ${runtime.matchdayIndex + 1} of 5 (No Hints!)`)
+          : bi('🎯 Freies Training · +1 ⚡ Token pro Treffer', '🎯 Open Training · +1 ⚡ Token per solve');
+
+        // Header Right Controls (Coach Hint in Training vs 5 Matchday Dots)
+        const rightCtrl = document.getElementById('drillHeaderRightControls');
+        if (isMatch) {
+          let dots = '';
+          for (let i = 0; i < 5; i++) {
+            const logItem = runtime.matchdayLog[i];
+            let cls = 'bg-zinc-800 border-zinc-600 text-zinc-400';
+            let txt = String(i + 1);
+            if (logItem) {
+              cls = logItem.ok ? 'bg-emerald-500 border-emerald-400 text-zinc-950' : 'bg-rose-600 border-rose-400 text-white';
+              txt = logItem.ok ? '✓' : '✕';
+            } else if (i === runtime.matchdayIndex) {
+              cls = 'bg-amber-400 border-amber-300 text-zinc-950';
+            }
+            dots += `<span class="w-7 h-7 rounded-full border text-xs font-black flex items-center justify-center ${cls}">${txt}</span>`;
+          }
+          rightCtrl.innerHTML = `<div class="flex items-center gap-1">${dots}</div>`;
+        } else {
+          rightCtrl.innerHTML = `
+            <button type="button" id="classicSwitchBtn" class="px-2.5 py-1.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-zinc-200 text-xs font-bold border border-zinc-700 transition">
+              ${state.useExamClassics ? '📝 Klassiker' : '🎲 Zufalls-Mix'}
+            </button>
+            <button type="button" id="toggleCoachHintBtn" class="px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-zinc-950 text-xs font-black transition">
+              💡 ${bi('Trainer-Tipp', 'Coach Hint')}
+            </button>
+          `;
+          document.getElementById('classicSwitchBtn').addEventListener('click', () => {
+            state.useExamClassics = !state.useExamClassics;
+            saveState();
+            loadNextTrainingDrill(!state.useExamClassics);
+          });
+          document.getElementById('toggleCoachHintBtn').addEventListener('click', () => {
+            runtime.showHint = !runtime.showHint;
+            const box = document.getElementById('coachHintBox');
+            document.getElementById('coachHintHeader').textContent = bi('📋 Trainer-Tipp an der Seitenlinie:', '📋 Coach Sideline Tip:');
+            document.getElementById('coachHintText').textContent = bi(runtime.currentDrill.coachHint, runtime.currentDrill.coachHintEn || runtime.currentDrill.coachHint);
+            box.classList.toggle('hidden', !runtime.showHint);
+          });
+        }
+
+        if (!runtime.currentDrill) {
+          loadNextTrainingDrill(false);
+          return;
+        }
+
+        renderActiveDrillWorkspace();
+        renderKeypadContext();
+      }
+
+      function renderKeypadContext() {
+        const drill = runtime.currentDrill;
+        const unitBar = document.getElementById('keypadUnitBar');
+        const unitBtns = document.getElementById('keypadUnitButtons');
+        const rulerBtn = document.getElementById('rulerUnderlineBtn');
+        const rulerBadge = document.getElementById('rulerStatusBadge');
+
+        if (drill && drill.type === 'unit') {
+          unitBar.classList.remove('hidden');
+          unitBtns.innerHTML = '';
+          drill.unitOptions.forEach((u) => {
+            const active = runtime.selectedUnit === u;
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'px-3.5 py-2 rounded-xl text-sm font-black mono-math border-2 transition ' +
+              (active ? 'bg-red-600 border-red-400 text-white shadow' : 'bg-zinc-900 border-zinc-700 text-zinc-200 hover:border-zinc-500');
+            b.textContent = u;
+            b.addEventListener('click', () => {
+              playSound('tap');
+              runtime.selectedUnit = u;
+              renderActiveDrillWorkspace();
+              renderKeypadContext();
+            });
+            unitBtns.appendChild(b);
+          });
+        } else {
+          unitBar.classList.add('hidden');
+        }
+
+        // Ruler button highlight
+        if (drill && drill.type === 'choice') {
+          rulerBtn.classList.add('hidden');
+        } else {
+          rulerBtn.classList.remove('hidden');
+          if (runtime.underlined) {
+            rulerBtn.className = 'w-full py-3 px-4 rounded-2xl border-2 border-emerald-400 bg-emerald-950/60 text-emerald-200 text-xs sm:text-sm font-extrabold flex items-center justify-between transition';
+            rulerBadge.textContent = '✅ 〓';
+            rulerBadge.className = 'px-2 py-0.5 rounded bg-emerald-500 text-zinc-950 text-xs font-black';
+          } else {
+            rulerBtn.className = 'w-full py-3 px-4 rounded-2xl border-2 border-zinc-700 bg-zinc-900 hover:bg-zinc-800 text-zinc-200 text-xs sm:text-sm font-extrabold flex items-center justify-between transition';
+            rulerBadge.textContent = '⬜';
+            rulerBadge.className = 'px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 text-xs font-black';
+          }
+        }
+      }
+
+      function renderActiveDrillWorkspace() {
+        const ws = document.getElementById('drillInteractiveWorkspace');
+        const drill = runtime.currentDrill;
+        const promptTxt = bi(drill.prompt, drill.promptEn || drill.prompt);
+        const ulClass = runtime.underlined ? 'double-underline' : '';
+
+        if (drill.type === 'unit') {
+          const val = runtime.slotValues.unitNum || '';
+          const unitDisp = runtime.selectedUnit || bi('Einheit?', 'Unit?');
+          ws.innerHTML = `
+            <div class="space-y-5">
+              <p class="text-sm sm:text-base font-black text-zinc-900">${escapeHtml(promptTxt)}</p>
+              <div class="p-5 rounded-2xl bg-white/95 border-2 border-zinc-300 shadow-sm flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+                <span class="text-2xl sm:text-3xl font-black mono-math text-zinc-900">${escapeHtml(drill.given)}</span>
+                <span class="text-2xl font-black text-zinc-400">=</span>
+                <div class="inline-flex items-center gap-2 ${ulClass}">
+                  <button type="button" data-slot="unitNum" class="math-slot min-w-[140px] h-14 px-4 rounded-xl border-2 border-zinc-400 bg-zinc-50 text-2xl sm:text-3xl font-black mono-math text-zinc-950 flex items-center justify-end ${runtime.activeSlotId === 'unitNum' ? 'math-slot-active' : ''}">
+                    ${val ? escapeHtml(val) : '<span class="text-zinc-300 text-lg">0000</span>'}
+                  </button>
+                  <span class="px-3 h-14 rounded-xl border-2 ${runtime.selectedUnit ? 'border-zinc-900 bg-zinc-900 text-white' : 'border-dashed border-zinc-400 text-zinc-400'} text-lg font-black mono-math flex items-center">
+                    ${escapeHtml(unitDisp)}
+                  </span>
+                </div>
+              </div>
+              <p class="text-xs text-zinc-500 font-semibold text-center">
+                ${bi('1. Zahl über das Touch-Feld eingeben · 2. Rechts kleinere Einheit antippen · 3. Mit Lineal doppelt unterstreichen!', '1. Tap digits on keypad · 2. Tap new smaller unit on right · 3. Double-underline with ruler!')}
+              </p>
+            </div>
+          `;
+        } else if (drill.type === 'subtraction') {
+          const len = drill.topDigits.length;
+          let topRow = '<div class="w-11 h-11"></div>';
+          let botRow = '<div class="w-11 h-11 flex items-center justify-center font-black text-xl text-red-600 mono-math">−</div>';
+          let carryRow = `<div class="w-11 h-8 flex items-center justify-center text-[10px] font-black text-amber-700 uppercase">${bi('Üb.', 'Car.')}</div>`;
+          let ansRow = '<div class="w-11 h-12 flex items-center justify-center font-black text-lg text-zinc-400">=</div>';
+
+          for (let i = 0; i < len; i++) {
+            topRow += `<div class="w-12 h-12 rounded-lg bg-white border border-zinc-300 flex items-center justify-center text-2xl font-black mono-math">${drill.topDigits[i]}</div>`;
+            botRow += `<div class="w-12 h-12 rounded-lg bg-white border border-zinc-300 flex items-center justify-center text-2xl font-black mono-math">${drill.botDigits[i]}</div>`;
+
+            // Carry boxes sit in columns 0 .. len-2 (tens & hundreds columns receiving carry from right)
+            if (i < len - 1) {
+              const cOn = !!runtime.carries[i];
+              carryRow += `
+                <button type="button" data-carry="${i}" class="w-12 h-8 rounded-lg border-2 text-xs font-black mono-math transition ${cOn ? 'bg-amber-400 border-amber-600 text-zinc-950' : 'bg-amber-50/70 border-dashed border-amber-300 text-amber-400 hover:border-amber-500'}">
+                  ${cOn ? '1' : '+1?'}
+                </button>`;
+            } else {
+              carryRow += '<div class="w-12 h-8"></div>';
+            }
+
+            const slotId = 'sub_' + i;
+            const dVal = runtime.slotValues[slotId] || '';
+            ansRow += `
+              <button type="button" data-slot="${slotId}" class="math-slot w-12 h-13 py-2 rounded-xl border-2 border-zinc-400 bg-white text-2xl font-black mono-math flex items-center justify-center ${runtime.activeSlotId === slotId ? 'math-slot-active' : ''}">
+                ${dVal ? escapeHtml(dVal) : '<span class="text-zinc-300">·</span>'}
+              </button>`;
+          }
+
+          ws.innerHTML = `
+            <div class="space-y-4">
+              <p class="text-sm sm:text-base font-black text-zinc-900">${escapeHtml(promptTxt)}</p>
+              <div class="flex justify-center">
+                <div class="inline-block p-5 rounded-2xl bg-white/95 border-2 border-zinc-300 shadow-sm space-y-1.5">
+                  <div class="flex items-center gap-2">${topRow}</div>
+                  <div class="flex items-center gap-2">${botRow}</div>
+                  <div class="flex items-center gap-2">${carryRow}</div>
+                  <div class="border-b-2 border-zinc-900 my-1"></div>
+                  <div class="flex items-center gap-2 pt-1 ${ulClass}">${ansRow}</div>
+                </div>
+              </div>
+              <p class="text-xs text-zinc-500 font-semibold text-center">
+                ${bi('Rechne wie im Heft von rechts nach links (Einer -> Zehner -> Hunderter) und tippe nötige Überträge (+1) an!', 'Work right-to-left (Ones -> Tens -> Hundreds) and tap any needed Übertrag (+1) boxes!')}
+              </p>
+            </div>
+          `;
+
+          ws.querySelectorAll('[data-carry]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              playSound('tap');
+              const idx = Number(btn.getAttribute('data-carry'));
+              runtime.carries[idx] = !runtime.carries[idx];
+              renderActiveDrillWorkspace();
+            });
+          });
+        } else if (drill.type === 'choice') {
+          let optsHtml = '';
+          drill.options.forEach((opt) => {
+            const picked = runtime.selectedChoiceId === opt.id;
+            optsHtml += `
+              <button type="button" data-choice="${escapeHtml(opt.id)}" class="w-full text-left p-4 rounded-2xl border-2 transition flex items-start gap-3 ${picked ? 'border-red-600 bg-red-50 shadow-sm' : 'border-zinc-300 bg-white hover:border-zinc-500'}">
+                <span class="w-7 h-7 rounded-full ${picked ? 'bg-red-600 text-white' : 'bg-zinc-100 text-zinc-800'} text-xs font-black flex items-center justify-center shrink-0 uppercase">${escapeHtml(opt.id)}</span>
+                <span class="text-xs sm:text-sm font-bold text-zinc-900 leading-snug pt-0.5">${escapeHtml(opt.text)}</span>
+              </button>
+            `;
+          });
+          ws.innerHTML = `
+            <div class="space-y-4">
+              <p class="text-sm sm:text-base font-black text-zinc-900 leading-snug">${escapeHtml(promptTxt)}</p>
+              <div class="space-y-2.5">${optsHtml}</div>
+            </div>
+          `;
+          ws.querySelectorAll('[data-choice]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              playSound('tap');
+              runtime.selectedChoiceId = btn.getAttribute('data-choice');
+              renderActiveDrillWorkspace();
+            });
+          });
+        } else if (drill.type === 'order') {
+          const hasFinalInput = typeof drill.finalAnswer === 'string' && drill.finalAnswer.length > 0;
+          let optsHtml = '';
+          drill.options.forEach((opt) => {
+            const picked = runtime.selectedChoiceId === opt.id;
+            optsHtml += `
+              <button type="button" data-choice="${escapeHtml(opt.id)}" class="w-full text-left p-3.5 rounded-2xl border-2 transition flex items-center gap-3 ${picked ? 'border-red-600 bg-red-50' : 'border-zinc-300 bg-white hover:border-zinc-500'}">
+                <span class="w-6 h-6 rounded-full ${picked ? 'bg-red-600 text-white' : 'bg-zinc-100 text-zinc-800'} text-xs font-black flex items-center justify-center shrink-0 uppercase">${escapeHtml(opt.id)}</span>
+                <span class="text-sm sm:text-base font-extrabold mono-math text-zinc-900">${escapeHtml(opt.text)}</span>
+              </button>
+            `;
+          });
+
+          const finVal = runtime.slotValues.orderFinal || '';
+          ws.innerHTML = `
+            <div class="space-y-4">
+              <p class="text-sm sm:text-base font-black text-zinc-900">${escapeHtml(promptTxt)}</p>
+              <div class="p-3.5 rounded-2xl bg-zinc-950 text-amber-300 mono-math text-xl sm:text-2xl font-black text-center tracking-wide">
+                ${escapeHtml(drill.expression || '')}
+              </div>
+              <div class="space-y-2">
+                <div class="text-xs font-black uppercase text-zinc-600">${bi('Schritt 1: Gültige erste „=“-Zeile wählen (keine FS!):', 'Step 1: Pick complete valid "=" line (zero FS!):')}</div>
+                ${optsHtml}
+              </div>
+              ${hasFinalInput ? `
+                <div class="pt-2 flex flex-wrap items-center justify-between gap-3 bg-white/95 p-3.5 rounded-2xl border-2 border-zinc-300">
+                  <span class="text-xs sm:text-sm font-black text-zinc-800">${bi('Schritt 2: Endergebnis ausrechnen:', 'Step 2: Compute final value:')}</span>
+                  <div class="inline-flex items-center gap-2 ${ulClass}">
+                    <span class="text-xl font-black mono-math text-zinc-500">=</span>
+                    <button type="button" data-slot="orderFinal" class="math-slot min-w-[110px] h-12 px-3 rounded-xl border-2 border-zinc-400 bg-zinc-50 text-xl font-black mono-math flex items-center justify-end ${runtime.activeSlotId === 'orderFinal' ? 'math-slot-active' : ''}">
+                      ${finVal ? escapeHtml(finVal) : '<span class="text-zinc-300">?</span>'}
+                    </button>
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          `;
+          ws.querySelectorAll('[data-choice]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              playSound('tap');
+              runtime.selectedChoiceId = btn.getAttribute('data-choice');
+              renderActiveDrillWorkspace();
+            });
+          });
+        } else if (drill.type === 'multdiv') {
+          const v1 = runtime.slotValues.md1 || '';
+          const v2 = runtime.slotValues.md2 || '';
+          const vF = runtime.slotValues.mdFin || '';
+          ws.innerHTML = `
+            <div class="space-y-4">
+              <p class="text-sm sm:text-base font-black text-zinc-900">${escapeHtml(promptTxt)}</p>
+              ${drill.expression ? `<div class="p-3 rounded-2xl bg-zinc-950 text-amber-300 mono-math text-xl font-black text-center">${escapeHtml(drill.expression)}</div>` : ''}
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <div class="bg-white/95 p-3 rounded-2xl border border-zinc-300 space-y-1">
+                  <div class="text-xs font-extrabold text-zinc-600">${escapeHtml(drill.step1Label)}</div>
+                  <button type="button" data-slot="md1" class="math-slot w-full h-12 px-3 rounded-xl border-2 border-zinc-400 bg-zinc-50 text-xl font-black mono-math flex items-center justify-end ${runtime.activeSlotId === 'md1' ? 'math-slot-active' : ''}">
+                    ${v1 ? escapeHtml(v1) : '<span class="text-zinc-300">…</span>'}
+                  </button>
+                </div>
+                <div class="bg-white/95 p-3 rounded-2xl border border-zinc-300 space-y-1">
+                  <div class="text-xs font-extrabold text-zinc-600">${escapeHtml(drill.step2Label)}</div>
+                  <button type="button" data-slot="md2" class="math-slot w-full h-12 px-3 rounded-xl border-2 border-zinc-400 bg-zinc-50 text-xl font-black mono-math flex items-center justify-end ${runtime.activeSlotId === 'md2' ? 'math-slot-active' : ''}">
+                    ${v2 ? escapeHtml(v2) : '<span class="text-zinc-300">…</span>'}
+                  </button>
+                </div>
+              </div>
+              <div class="bg-white/95 p-3.5 rounded-2xl border-2 border-zinc-800 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs sm:text-sm font-black text-zinc-900">${escapeHtml(drill.finalLabel)}</span>
+                <div class="${ulClass}">
+                  <button type="button" data-slot="mdFin" class="math-slot min-w-[140px] h-12 px-4 rounded-xl border-2 border-zinc-500 bg-zinc-50 text-2xl font-black mono-math flex items-center justify-end ${runtime.activeSlotId === 'mdFin' ? 'math-slot-active' : ''}">
+                    ${vF ? escapeHtml(vF) : '<span class="text-zinc-300">…</span>'}
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        // Bind slot selection taps
+        ws.querySelectorAll('[data-slot]').forEach((slotBtn) => {
+          slotBtn.addEventListener('click', () => {
+            playSound('tap');
+            runtime.activeSlotId = slotBtn.getAttribute('data-slot');
+            renderActiveDrillWorkspace();
+          });
+        });
+      }
+
+      /* ---------- TOUCH KEYPAD INPUT HANDLER ---------- */
+      function handleKeypadInput(key) {
+        if (!runtime.currentDrill || runtime.drillSolvedLocked) return;
+        const slot = runtime.activeSlotId;
+        if (!slot) return;
+        playSound('tap');
+
+        const drill = runtime.currentDrill;
+
+        // Single-digit right-to-left column entry for subtraction!
+        if (drill.type === 'subtraction' && slot.startsWith('sub_')) {
+          const idx = Number(slot.split('_')[1]);
+          if (key === 'CLR') {
+            for (let i = 0; i < drill.topDigits.length; i++) runtime.slotValues['sub_' + i] = '';
+            runtime.activeSlotId = 'sub_' + (drill.topDigits.length - 1);
+          } else if (key === 'DEL') {
+            if (runtime.slotValues[slot]) {
+              runtime.slotValues[slot] = '';
+            } else if (idx < drill.topDigits.length - 1) {
+              const rightSlot = 'sub_' + (idx + 1);
+              runtime.activeSlotId = rightSlot;
+              runtime.slotValues[rightSlot] = '';
+            }
+          } else if (/^\d$/.test(key)) {
+            runtime.slotValues[slot] = key;
+            // Auto-advance left (Ones -> Tens -> Hundreds) just like real written math!
+            if (idx > 0) {
+              runtime.activeSlotId = 'sub_' + (idx - 1);
+            }
+          }
+          renderActiveDrillWorkspace();
+          return;
+        }
+
+        // Multi-digit numeric slot
+        const cur = runtime.slotValues[slot] || '';
+        if (key === 'CLR') {
+          runtime.slotValues[slot] = '';
+        } else if (key === 'DEL') {
+          runtime.slotValues[slot] = cur.slice(0, -1);
+        } else if (/^\d$/.test(key) && cur.length < 9) {
+          runtime.slotValues[slot] = cur + key;
+        }
+        renderActiveDrillWorkspace();
+      }
+
+      /* ---------- EVALUATION & VAR TRAP DETECTION ---------- */
+      function evaluateCurrentDrill() {
+        if (!runtime.currentDrill || runtime.drillSolvedLocked) return;
+        const drill = runtime.currentDrill;
+        const tp = getActiveTopic();
+        const isMatch = state.drillMode === 'matchday';
+
+        let ok = false;
+        let remindUnderlineOnly = false;
+        let title = '';
+        let detail = '';
+        let trapCaught = false;
+
+        if (drill.type === 'unit') {
+          const num = (runtime.slotValues.unitNum || '').trim();
+          const unit = runtime.selectedUnit;
+          if (!num) {
+            playSound('whistle');
+            showFeedback(false, bi('Zahl fehlt noch!', 'Number missing!'), bi('Tippe rechts auf dem Zahlenfeld den umgerechneten Wert ohne Komma ein.', 'Enter the converted comma-free number on the keypad.'));
+            return;
+          }
+          if (!unit) {
+            playSound('whistle');
+            showFeedback(false, bi('Einheit fehlt noch!', 'Pick a unit!'), bi('Wähle rechts über dem Zahlenfeld die neue kleinere Einheit aus!', 'Tap the new smaller unit above the keypad!'));
+            return;
+          }
+
+          const matched = drill.accepted.some((a) => a.num === num && a.unit === unit);
+          const rightNumOldUnit = drill.accepted.some((a) => a.num === num) && unit === drill.oldUnit;
+          const time1000Trap = drill.oldUnit === 'h' && (num === '1500' || num === '2500' || num === '500');
+
+          if (matched) {
+            if (!runtime.underlined && !isMatch) {
+              remindUnderlineOnly = true;
+            } else {
+              ok = true;
+              title = drill.solutionDisplay;
+              detail = bi('Komma sauber verschoben und neue Einheit gesetzt!', 'Shifted cleanly and switched to the smaller unit!');
+            }
+          } else if (rightNumOldUnit) {
+            trapCaught = true;
+            title = bi('📺 VAR-Check: Alte Einheit kopiert!', '📺 VAR Check: Old unit copied!');
+            detail = bi(
+              `Deine Zahl ${num} stimmt exakt! Aber du hast noch „${unit}“ gewählt — wechsle auf die kleinere Einheit!`,
+              `Your number ${num} is spot on! Switch away from the old unit "${unit}" to the smaller unit!`
+            );
+          } else if (time1000Trap) {
+            trapCaught = true;
+            title = bi('📺 VAR-Check: Zeit-Falle (· 60 statt · 1000)!', '📺 VAR Check: Time uses ×60, not ×1000!');
+            detail = bi('Eine Stunde hat 60 Minuten (nicht 1000)! Rechne in Minuten mit · 60 um.', 'One hour has 60 minutes, not 1000! Multiply hours by 60.');
+          } else {
+            title = bi('Noch nicht ganz im Tor!', 'Close — check the shift!');
+            detail = bi('Prüfe Umrechnungsfaktor (z. B. 1 km = 1000 m, 1 m = 100 cm, 1 g = 1000 mg, 1 h = 60 min) und Einheit.', 'Check the conversion factor (1 km = 1000 m, 1 m = 100 cm, 1 g = 1000 mg, 1 h = 60 min) and unit.');
+          }
+        } else if (drill.type === 'subtraction') {
+          const len = drill.topDigits.length;
+          let entered = '';
+          for (let i = 0; i < len; i++) entered += (runtime.slotValues['sub_' + i] || '');
+          if (entered.length < len) {
+            playSound('whistle');
+            showFeedback(false, bi('Alle Stellen ausfüllen!', 'Fill every column!'), bi('Trage Einer, Zehner und Hunderter vollständig ein.', 'Enter all digits from Ones to Hundreds.'));
+            return;
+          }
+          let carriesMatch = true;
+          for (let i = 0; i < drill.needsCarry.length; i++) {
+            if (!!runtime.carries[i] !== !!drill.needsCarry[i]) carriesMatch = false;
+          }
+
+          if (entered === drill.flippedTrapAnswer) {
+            trapCaught = true;
+            title = bi('📺 VAR-Alarm: Ziffern umgedreht statt geborgt!', '📺 VAR Alert: Flipped digits instead of borrowing!');
+            detail = bi(
+              'Wenn oben die kleinere Ziffer steht, NICHT unten minus oben rechnen! Borge 10 (z. B. 12 − 4 = 8) und setze die kleine Übertrags-1!',
+              'When top < bottom, never subtract bottom minus top! Borrow 10 and mark the carry +1 box!'
+            );
+          } else if (entered === drill.answer && !carriesMatch) {
+            title = bi('Ergebnis stimmt — Übertrag (+1) eintragen!', 'Answer right — mark your Übertrag (+1)!');
+            detail = bi('Im Gymnasium zählt der sichtbare Übertrag für volle Punktzahl. Tippe die genutzten +1 Kästchen an!', 'Tap the exact +1 Übertrag boxes you borrowed from so your written work earns full marks!');
+            if (!isMatch) {
+              playSound('whistle');
+              showFeedback(false, title, detail);
+              return;
+            }
+          } else if (entered === drill.answer && carriesMatch) {
+            if (!runtime.underlined && !isMatch) {
+              remindUnderlineOnly = true;
+            } else {
+              ok = true;
+              title = drill.solutionDisplay;
+              detail = bi('Jede Spalte inklusive Übertrag sitzt perfekt!', 'Every column and Übertrag carry is clean!');
+            }
+          } else {
+            title = bi('Spalten nochmal prüfen!', 'Recheck your columns!');
+            detail = bi('Vergiss nicht, die kleine Übertrags-1 in der nächsten Spalte links mit abzuziehen.', 'Make sure you subtract any carry 1 in the next column to the left.');
+          }
+        } else if (drill.type === 'choice') {
+          if (!runtime.selectedChoiceId) {
+            playSound('whistle');
+            showFeedback(false, bi('Antwort auswählen!', 'Pick an answer!'), bi('Tippe zuerst Option A, B oder C an.', 'Tap option A, B, or C first.'));
+            return;
+          }
+          const chosen = drill.options.find((o) => o.id === runtime.selectedChoiceId);
+          if (chosen && chosen.correct) {
+            ok = true;
+            title = drill.solutionDisplay;
+            detail = chosen.feedback;
+          } else {
+            trapCaught = true;
+            title = bi('📺 VAR-Check: Fachbegriff & Richtung!', '📺 VAR Check: Phrasing & Direction!');
+            detail = chosen ? chosen.feedback : '';
+          }
+        } else if (drill.type === 'order') {
+          if (!runtime.selectedChoiceId) {
+            playSound('whistle');
+            showFeedback(false, bi('Zwischenzeile wählen!', 'Select Step 1!'), bi('Wähle zuerst die korrekte erste „=“-Zeile aus.', 'Pick the valid first "=" line first.'));
+            return;
+          }
+          const chosen = drill.options.find((o) => o.id === runtime.selectedChoiceId);
+          const needsFinal = typeof drill.finalAnswer === 'string' && drill.finalAnswer.length > 0;
+          const finEntered = (runtime.slotValues.orderFinal || '').trim();
+
+          if (!chosen || !chosen.correct) {
+            trapCaught = true;
+            title = bi('📺 VAR-Pfiff bei der Gleichungszeile!', '📺 VAR Whistle on the "=" line!');
+            detail = chosen ? chosen.feedback : '';
+          } else if (needsFinal && finEntered !== drill.finalAnswer) {
+            title = bi('Zwischenzeile stark — prüfe das Endergebnis!', 'Step 1 is clean — recheck the final number!');
+            detail = bi('Deine erste „=“-Zeile stimmt! Rechne die Klammer jetzt fertig aus und trag das Endergebnis unten ein.', 'Your "=" line is right! Finish calculating the bracket value and enter the final answer.');
+            if (!isMatch) {
+              playSound('whistle');
+              showFeedback(false, title, detail);
+              return;
+            }
+          } else {
+            if (!runtime.underlined && !isMatch) {
+              remindUnderlineOnly = true;
+            } else {
+              ok = true;
+              title = drill.solutionDisplay;
+              detail = chosen.feedback;
+            }
+          }
+        } else if (drill.type === 'multdiv') {
+          const s1 = (runtime.slotValues.md1 || '').trim();
+          const s2 = (runtime.slotValues.md2 || '').trim();
+          const fin = (runtime.slotValues.mdFin || '').trim();
+
+          if (fin === drill.trapWrong) {
+            trapCaught = true;
+            title = bi('📺 VAR-Alarm: Bekannte Rechenfalle erkannt!', '📺 VAR Alert: Exam 1 mechanical trap caught!');
+            detail = drill.trapFeedback;
+          } else if (s1 === drill.step1Expected && s2 === drill.step2Expected && fin === drill.finalExpected) {
+            if (!runtime.underlined && !isMatch) {
+              remindUnderlineOnly = true;
+            } else {
+              ok = true;
+              title = drill.solutionDisplay;
+              detail = bi('Alle Zwischenschritte und das Endergebnis stimmen!', 'Every intermediate step and final result match!');
+            }
+          } else if (fin === drill.finalExpected && !isMatch) {
+            playSound('whistle');
+            showFeedback(false, bi('Endergebnis stimmt — Zwischenschritte eintragen!', 'Final result right — fill intermediate steps!'),
+              bi('Im Gymnasium bringen die vollständigen Zwischenschritte die vollen Punkte!', 'Complete both intermediate boxes above for full Gymnasium credit!'));
+            return;
+          } else {
+            title = bi('Zwischenschritte prüfen!', 'Check intermediate steps!');
+            detail = bi(`Prüfe „${drill.step1Label}“ und „${drill.step2Label}“.`, `Recheck "${drill.step1Label}" and "${drill.step2Label}".`);
+          }
+        }
+
+        // Gentle Gymnasium Ruler reminder in Training (never punishes his math!)
+        if (remindUnderlineOnly) {
+          playSound('ruler');
+          showFeedback(
+            false,
+            bi('📏 Fast perfekt — Lineal-Unterstreichung!', '📏 Almost there — Double-underline with the ruler!'),
+            bi('Deine Rechnung ist zu 100 % richtig! Tippe rechts kurz auf „📏 Lineal: Ergebnis doppelt unterstreichen“ und drück nochmal prüfen — genau wie in der Klassenarbeit!',
+               'Your calculation is 100% right! Tap "📏 Ruler: Double-underline" on the keypad and press Check to lock in full Gymnasium marks!')
+          );
+          return;
+        }
+
+        if (trapCaught) {
+          state.trapsCaughtByTopic[tp.id] = (Number(state.trapsCaughtByTopic[tp.id]) || 0) + 1;
+          saveState();
+        }
+
+        // MATCHDAY PROOF MODE (5-question no-hint trial)
+        if (isMatch) {
+          runtime.drillSolvedLocked = true;
+          runtime.matchdayLog.push({ ok, solution: drill.solutionDisplay });
+          if (ok) {
+            runtime.matchdayCorrect += 1;
+            playSound('goal');
+          } else {
+            playSound('whistle');
+          }
+
+          const isLast = runtime.matchdayIndex >= 4;
+          showFeedback(
+            ok,
+            ok ? bi(`✓ Treffer! (${drill.solutionDisplay})`, `✓ Goal! (${drill.solutionDisplay})`) : (title || bi('Knapp vorbei!', 'Missed!')),
+            ok ? detail : `${detail} — ${bi('Lösung:', 'Solution:')} ${drill.solutionDisplay}`,
+            () => {
+              if (!isLast) {
+                runtime.matchdayIndex += 1;
+                prepareDrillRuntime(runtime.matchdayQueue[runtime.matchdayIndex]);
+                renderDrillsView();
+              } else {
+                completeMatchdayTrial();
+              }
+            },
+            isLast ? bi('🏁 Spieltag-Abpfiff & Auswertung', '🏁 Full-Time Matchday Verdict') : bi('Nächste Spieltag-Aufgabe ➔', 'Next Matchday Question ➔')
+          );
+          return;
+        }
+
+        // TRAINING MODE
+        if (ok) {
+          runtime.drillSolvedLocked = true;
+          state.tokens += 1;
+          state.coins += 25;
+          state.goals += 1;
+          state.completedDrills[drill.id] = true;
+          state.trainingSolvedByTopic[tp.id] = (Number(state.trainingSolvedByTopic[tp.id]) || 0) + 1;
+          saveState();
+
+          playSound('goal');
+          fireGoalConfetti();
+          renderHeaderCounters();
+          showToast(bi('+1 ⚡ Spiel-Token & +25 🪙 Münzen!', '+1 ⚡ Play Token & +25 🪙 Coins!'), '⚽');
+
+          showFeedback(
+            true,
+            `⚽ TOOOOR! ${drill.solutionDisplay}`,
+            `${detail} (+1 ⚡ Arcade-Token, +25 🪙)`,
+            () => loadNextTrainingDrill(false),
+            bi('Nächste Trainingsaufgabe ➔', 'Next Training Drill ➔'),
+            true
+          );
+        } else {
+          playSound('whistle');
+          showFeedback(false, title, detail);
+        }
+      }
+
+      function completeMatchdayTrial() {
+        const tp = getActiveTopic();
+        const score = runtime.matchdayCorrect;
+        const prev = state.matchdayRecord[tp.id] || { bestScore: 0, passed: false, attempts: 0, ptsEarned: 0 };
+
+        const newPts = score === 5 ? 3 : (score === 4 ? 1 : 0);
+        const tokenReward = score === 5 ? 3 : (score === 4 ? 1 : 0);
+        const coinReward = score === 5 ? 150 : (score === 4 ? 75 : 20);
+
+        state.tokens += tokenReward;
+        state.coins += coinReward;
+        state.goals += score;
+
+        state.matchdayRecord[tp.id] = {
+          bestScore: Math.max(prev.bestScore || 0, score),
+          passed: prev.passed || score >= 4,
+          attempts: (prev.attempts || 0) + 1,
+          ptsEarned: Math.max(prev.ptsEarned || 0, newPts),
+          lastDate: new Date().toISOString().slice(0, 10)
+        };
+        saveState();
+        renderHeaderCounters();
+
+        if (score >= 4) {
+          playSound('goal');
+          fireGoalConfetti();
+        } else {
+          playSound('whistle');
+        }
+
+        const headline = score === 5
+          ? bi(`🏆 5 / 5 AUSWÄRTSSIEG! (+3 Liga-Punkte, +3 ⚡ Tokens, +150 🪙)`, `🏆 5 / 5 MATCHDAY WIN! (+3 League Pts, +3 ⚡ Tokens, +150 🪙)`)
+          : (score === 4
+            ? bi(`🤝 4 / 5 UNENTSCHIEDEN! (+1 Liga-Punkt, +1 ⚡ Token, +75 🪙)`, `🤝 4 / 5 DRAW! (+1 League Pt, +1 ⚡ Token, +75 🪙)`)
+            : bi(`💪 ${score} / 5 — Rückspiel nötig für Liga-Punkte (+20 🪙 Trostprämie)`, `💪 ${score} / 5 — Rematch needed for League Points (+20 🪙)`));
+
+        const ws = document.getElementById('drillInteractiveWorkspace');
+        let recapRows = '';
+        runtime.matchdayLog.forEach((item, idx) => {
+          recapRows += `
+            <li class="px-3.5 py-2 rounded-xl border flex items-center justify-between text-xs sm:text-sm font-bold mono-math ${item.ok ? 'bg-emerald-50 border-emerald-300 text-emerald-950' : 'bg-rose-50 border-rose-300 text-rose-950'}">
+              <span>#${idx + 1}: ${escapeHtml(item.solution)}</span>
+              <span>${item.ok ? '✅' : '❌'}</span>
+            </li>
+          `;
+        });
+
+        document.getElementById('drillFeedbackPanel').classList.add('hidden');
+        ws.innerHTML = `
+          <div class="bg-white/95 rounded-2xl border-2 border-zinc-900 p-5 space-y-4">
+            <h4 class="text-lg sm:text-xl font-black text-zinc-950">${escapeHtml(headline)}</h4>
+            <ul class="space-y-1.5">${recapRows}</ul>
+            <div class="flex flex-wrap gap-2.5 pt-2">
+              ${state.tokens > 0 ? `
+                <button type="button" id="mdGoArcadeBtn" class="px-4 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs sm:text-sm font-black shadow transition">
+                  🎮 ${bi('Jetzt Arcade-Spiel starten!', 'Play Arcade Game Now!')} (${state.tokens} ⚡)
+                </button>` : ''}
+              <button type="button" id="mdRematchBtn" class="px-4 py-2.5 rounded-xl bg-zinc-900 hover:bg-zinc-800 text-white text-xs sm:text-sm font-extrabold transition">
+                🔄 ${bi('Neues Spieltag-Match', 'Play Rematch')}
+              </button>
+              <button type="button" id="mdBackTrainBtn" class="px-4 py-2.5 rounded-xl bg-zinc-100 hover:bg-zinc-200 text-zinc-900 border border-zinc-300 text-xs sm:text-sm font-bold transition">
+                🎯 ${bi('Zurück ins Training', 'Back to Training')}
+              </button>
+            </div>
+          </div>
+        `;
+
+        const arcBtn = document.getElementById('mdGoArcadeBtn');
+        if (arcBtn) arcBtn.addEventListener('click', () => switchTab('arcade'));
+        document.getElementById('mdRematchBtn').addEventListener('click', () => startMatchdayTrial());
+        document.getElementById('mdBackTrainBtn').addEventListener('click', () => loadNextTrainingDrill(false));
+      }
+
+      function showFeedback(isSuccess, title, detail, onNext, nextLabel, showArcadeShortcut) {
+        const panel = document.getElementById('drillFeedbackPanel');
+        panel.classList.remove('hidden');
+        panel.className = 'mx-5 mb-5 p-4 rounded-2xl border-2 text-sm space-y-2.5 ' +
+          (isSuccess ? 'bg-emerald-50 border-emerald-500 text-emerald-950' : 'bg-rose-50 border-rose-400 text-rose-950');
+
+        let btnsHtml = '';
+        if (onNext) {
+          btnsHtml += `
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <button type="button" id="fbNextBtn" class="px-4 py-2 rounded-xl bg-zinc-950 hover:bg-zinc-800 text-white text-xs font-black transition">
+                ${escapeHtml(nextLabel || 'Weiter ➔')}
+              </button>
+              ${showArcadeShortcut && state.tokens > 0 ? `
+                <button type="button" id="fbPlayArcadeBtn" class="px-3.5 py-2 rounded-xl bg-red-600 hover:bg-red-500 text-white text-xs font-black transition">
+                  🎮 ${bi('Token im Arcade-Spiel einsetzen', 'Spend Token in Arcade')} (${state.tokens} ⚡)
+                </button>` : ''}
+            </div>
+          `;
+        }
+
+        panel.innerHTML = `
+          <div class="font-black text-sm sm:text-base mono-math">${escapeHtml(title)}</div>
+          <p class="text-xs sm:text-sm font-medium leading-relaxed">${escapeHtml(detail)}</p>
+          ${btnsHtml}
+        `;
+
+        if (onNext) {
+          document.getElementById('fbNextBtn').addEventListener('click', onNext);
+          const arcShort = document.getElementById('fbPlayArcadeBtn');
+          if (arcShort) arcShort.addEventListener('click', () => switchTab('arcade'));
+        }
+      }
+
+      /* ---------- VIEW 3: ARCADE GAME INTEGRATION ---------- */
+      function ensureArcadeInitialized() {
+        const canvas = document.getElementById('adlerArcadeCanvas');
+        if (!arcadeInstance && window.AdlerArcadeGame) {
+          arcadeInstance = new window.AdlerArcadeGame(canvas, {
+            onSfx: (sfx) => playSound(sfx),
+            onRequestStart: () => attemptStartArcadeRun(),
+            onRunComplete: (res) => {
+              state.coins += res.coins;
+              state.goals += res.goals;
+              state.arcadeRuns = (state.arcadeRuns || 0) + 1;
+              if (res.score > (state.arcadeHighscore || 0)) {
+                state.arcadeHighscore = res.score;
+              }
+              saveState();
+              renderHeaderCounters();
+              renderArcadeHud();
+              if (res.goals > 0) fireGoalConfetti();
+              showToast(
+                bi(`Abpfiff! +${res.goals} Tore & +${res.coins} 🪙 Münzen!`, `Full Time! +${res.goals} Goals & +${res.coins} 🪙 Coins!`),
+                '🏆'
+              );
+            }
+          });
+        }
+        if (arcadeInstance) {
+          const standings = computeStandings();
+          arcadeInstance.setConfig({
+            lang: state.lang,
+            kitId: state.equippedKit,
+            ballId: state.equippedBall,
+            difficulty: Math.max(1, Math.min(5, Math.ceil((11 - standings.rank) / 2)))
+          });
+          setTimeout(() => arcadeInstance.resize(), 30);
+        }
+      }
+
+      function renderArcadeHud() {
+        document.getElementById('arcadeTokensAvail').textContent = state.tokens;
+        document.getElementById('arcadeHighscoreLabel').textContent =
+          bi(`Rekord: ${state.arcadeHighscore || 0} Pkt`, `Highscore: ${state.arcadeHighscore || 0} pts`);
+      }
+
+      function attemptStartArcadeRun() {
+        ensureArcadeInitialized();
+        if (state.tokens <= 0) {
+          playSound('whistle');
+          showToast(
+            bi('Löse erst 1 Mathe-Aufgabe für +1 ⚡ Spiel-Token!', 'Solve 1 math problem first to earn +1 ⚡ Play Token!'),
+            '⚡'
+          );
+          return;
+        }
+        state.tokens -= 1;
+        saveState();
+        renderHeaderCounters();
+        renderArcadeHud();
+        arcadeInstance.startNewRun();
+      }
+
+      /* ---------- VIEW 4: LOCKER ROOM ---------- */
+      function renderLockerView() {
+        document.getElementById('lockerCoinsLabel').textContent = state.coins;
+        document.getElementById('lockerGoalsLabel').textContent = state.goals;
+        document.getElementById('lockerBigJerseySvg').innerHTML = renderJerseySvg(state.equippedKit);
+
+        const kitsGrid = document.getElementById('lockerKitsGrid');
+        kitsGrid.innerHTML = '';
+        KITS_CATALOG.forEach((kit) => {
+          const unlocked = state.unlockedKits.includes(kit.id);
+          const equipped = state.equippedKit === kit.id;
+          const card = document.createElement('div');
+          card.className = 'p-4 rounded-2xl border-2 flex items-center justify-between gap-3 ' +
+            (equipped ? 'border-red-600 bg-red-50/40' : 'border-zinc-200 bg-zinc-50');
+          card.innerHTML = `
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-14 shrink-0">${renderJerseySvg(kit.id)}</div>
+              <div>
+                <div class="font-black text-xs sm:text-sm text-zinc-900">${escapeHtml(bi(kit.nameDe, kit.nameEn))}</div>
+                <div class="text-xs text-zinc-500 font-bold mt-0.5">
+                  ${unlocked ? (equipped ? bi('✓ Ausgerüstet', '✓ Equipped') : bi('Freigeschaltet', 'Unlocked')) : `${kit.cost} 🪙`}
+                </div>
+              </div>
+            </div>
+            <button type="button" class="px-3 py-2 rounded-xl text-xs font-black transition ${
+              equipped ? 'bg-zinc-900 text-white' : (unlocked ? 'bg-zinc-200 hover:bg-zinc-300 text-zinc-900' : 'bg-red-600 hover:bg-red-500 text-white')
+            }">
+              ${equipped ? '★' : (unlocked ? bi('Anziehen', 'Equip') : bi('Kaufen', 'Buy'))}
+            </button>
+          `;
+          card.querySelector('button').addEventListener('click', () => {
+            if (equipped) return;
+            if (unlocked) {
+              state.equippedKit = kit.id;
+              playSound('tap');
+            } else {
+              if (state.coins < kit.cost) {
+                playSound('whistle');
+                showToast(bi('Noch nicht genug Adler-Münzen!', 'Not enough Eagle Coins yet!'), '🪙');
+                return;
+              }
+              state.coins -= kit.cost;
+              state.unlockedKits.push(kit.id);
+              state.equippedKit = kit.id;
+              playSound('goal');
+              fireGoalConfetti();
+            }
+            saveState();
+            renderHeaderCounters();
+            renderLockerView();
+          });
+          kitsGrid.appendChild(card);
+        });
+
+        const ballsGrid = document.getElementById('lockerBallsGrid');
+        ballsGrid.innerHTML = '';
+        BALLS_CATALOG.forEach((ball) => {
+          const unlocked = state.unlockedBalls.includes(ball.id);
+          const equipped = state.equippedBall === ball.id;
+          const card = document.createElement('div');
+          card.className = 'p-4 rounded-2xl border-2 flex flex-col justify-between gap-3 ' +
+            (equipped ? 'border-red-600 bg-red-50/40' : 'border-zinc-200 bg-zinc-50');
+          card.innerHTML = `
+            <div class="flex items-center gap-2.5">
+              <span class="text-2xl">${ball.emoji}</span>
+              <div>
+                <div class="font-black text-xs sm:text-sm text-zinc-900">${escapeHtml(bi(ball.nameDe, ball.nameEn))}</div>
+                <div class="text-xs text-zinc-500 font-bold">${unlocked ? bi('Freigeschaltet', 'Unlocked') : `${ball.cost} 🪙`}</div>
+              </div>
+            </div>
+            <button type="button" class="w-full py-2 rounded-xl text-xs font-black transition ${
+              equipped ? 'bg-zinc-900 text-white' : (unlocked ? 'bg-zinc-200 hover:bg-zinc-300 text-zinc-900' : 'bg-red-600 hover:bg-red-500 text-white')
+            }">
+              ${equipped ? bi('✓ Aktiv', '✓ Active') : (unlocked ? bi('Wählen', 'Select') : `${ball.cost} 🪙`)}
+            </button>
+          `;
+          card.querySelector('button').addEventListener('click', () => {
+            if (equipped) return;
+            if (unlocked) {
+              state.equippedBall = ball.id;
+              playSound('tap');
+            } else {
+              if (state.coins < ball.cost) {
+                playSound('whistle');
+                showToast(bi('Noch nicht genug Adler-Münzen!', 'Not enough Eagle Coins yet!'), '🪙');
+                return;
+              }
+              state.coins -= ball.cost;
+              state.unlockedBalls.push(ball.id);
+              state.equippedBall = ball.id;
+              playSound('goal');
+            }
+            saveState();
+            renderHeaderCounters();
+            renderLockerView();
+          });
+          ballsGrid.appendChild(card);
+        });
+      }
+
+      /* ---------- VIEW 5: BERICHTIGUNG & 1-TAP TEACHER/PARENT EXPORT ---------- */
+      function buildPlainTextReport() {
+        const all = getAllTopics();
+        const standings = computeStandings();
+        const berDone = BERICHTIGUNG_TASKS.filter((b) => !!state.completedBerichtigung[b.id]).length;
+        const dateStr = new Date().toLocaleDateString(state.lang === 'en' ? 'en-GB' : 'de-DE');
+
+        const lines = [];
+        if (state.lang === 'en') {
+          lines.push(`CONNOR FC — MATH MASTERY & PROOF REPORT (Klasse 5 Gymnasium)`);
+          lines.push(`Date: ${dateStr} | League Rank: #${standings.rank} (${standings.totalPts} pts) | Training Solved: ${standings.totalTrained}`);
+          lines.push(`Exam 1 Notebook Berichtigung Checked: ${berDone} / ${BERICHTIGUNG_TASKS.length}`);
+          lines.push(`------------------------------------------------------------`);
+          all.forEach((tp) => {
+            const tr = Number(state.trainingSolvedByTopic[tp.id]) || 0;
+            const rec = state.matchdayRecord[tp.id] || { bestScore: 0, passed: false, attempts: 0 };
+            const proofStr = rec.attempts > 0 ? `${rec.bestScore}/5 (${rec.passed ? 'PASSED' : 'In Progress'}, ${rec.attempts}x)` : 'Not tested yet';
+            lines.push(`• ${tp.number} ${tp.title}: Training ${tr}x | No-Hint Matchday Proof: ${proofStr}`);
+          });
+        } else {
+          lines.push(`CONNOR FC — MATHE-LEISTUNGSNACHWEIS (Klasse 5 Gymnasium)`);
+          lines.push(`Datum: ${dateStr} | Liga-Platz: #${standings.rank} (${standings.totalPts} Pkt) | Trainingsaufgaben gelöst: ${standings.totalTrained}`);
+          lines.push(`Heft-Berichtigung (Klassenarbeit 1): ${berDone} / ${BERICHTIGUNG_TASKS.length} abgehakt`);
+          lines.push(`------------------------------------------------------------`);
+          all.forEach((tp) => {
+            const tr = Number(state.trainingSolvedByTopic[tp.id]) || 0;
+            const rec = state.matchdayRecord[tp.id] || { bestScore: 0, passed: false, attempts: 0 };
+            const proofStr = rec.attempts > 0 ? `${rec.bestScore}/5 (${rec.passed ? 'BESTANDEN' : 'In Übung'}, ${rec.attempts} Versuche)` : 'Noch offen';
+            lines.push(`• ${tp.number} ${tp.title}: Training ${tr}× gelöst | Spieltag-Prüfung (ohne Hilfe): ${proofStr}`);
+          });
+        }
+        return lines.join('\n');
+      }
+
+      function renderReportView() {
+        const tbody = document.getElementById('reportMasteryTableBody');
+        tbody.innerHTML = '';
+        getAllTopics().forEach((tp) => {
+          const trCount = Number(state.trainingSolvedByTopic[tp.id]) || 0;
+          const rec = state.matchdayRecord[tp.id] || { bestScore: 0, passed: false, attempts: 0 };
+          const badge = rec.attempts > 0
+            ? `<span class="px-2.5 py-1 rounded-full text-xs font-black ${rec.passed ? 'bg-emerald-100 text-emerald-900' : 'bg-amber-100 text-amber-900'}">${rec.bestScore} / 5 ${rec.passed ? '✓' : ''}</span>`
+            : `<span class="text-zinc-400 text-xs font-semibold">${bi('Offen', 'Pending')}</span>`;
+
+          const row = document.createElement('tr');
+          row.innerHTML = `
+            <td class="py-3 px-3 font-extrabold text-zinc-900">${escapeHtml(tp.number + ' · ' + bi(tp.title, tp.titleEn || tp.title))}</td>
+            <td class="py-3 px-3 text-center font-black mono-math">${trCount}×</td>
+            <td class="py-3 px-3 text-center">${badge}</td>
+            <td class="py-3 px-3 text-xs text-zinc-600">${escapeHtml(bi(tp.examTrap, tp.examTrapEn || tp.examTrap))}</td>
+          `;
+          tbody.appendChild(row);
+        });
+
+        // Golden Notebook Rules
+        const grGrid = document.getElementById('goldenRulesGrid');
+        grGrid.innerHTML = '';
+        GOLDEN_RULES.forEach((gr) => {
+          const checked = !!state.goldenRulesChecked[gr.id];
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'text-left p-3.5 rounded-2xl border-2 transition space-y-1 ' +
+            (checked ? 'bg-emerald-50 border-emerald-500' : 'bg-zinc-50 border-zinc-200 hover:border-zinc-400');
+          btn.innerHTML = `
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-black text-zinc-900">${escapeHtml(bi(gr.title, gr.titleEn))}</span>
+              <span>${checked ? '✅' : '⬜'}</span>
+            </div>
+            <p class="text-[11px] text-zinc-600 leading-snug">${escapeHtml(bi(gr.desc, gr.descEn))}</p>
+          `;
+          btn.addEventListener('click', () => {
+            state.goldenRulesChecked[gr.id] = !state.goldenRulesChecked[gr.id];
+            playSound('tap');
+            saveState();
+            renderReportView();
+          });
+          grGrid.appendChild(btn);
+        });
+
+        // Berichtigung Tasks
+        const container = document.getElementById('berichtigungTasksContainer');
+        container.innerHTML = '';
+        let doneCount = 0;
+        BERICHTIGUNG_TASKS.forEach((bt) => {
+          const isDone = !!state.completedBerichtigung[bt.id];
+          if (isDone) doneCount++;
+          const stepsHtml = bt.steps.map((st) =>
+            `<li class="mono-math text-xs sm:text-sm text-zinc-900 bg-white px-3 py-2 rounded-xl border border-zinc-200">${escapeHtml(st)}</li>`
+          ).join('');
+
+          const card = document.createElement('div');
+          card.className = 'heft-grid rounded-2xl border-2 p-4 space-y-3 ' +
+            (isDone ? 'border-emerald-500' : 'border-zinc-200');
+          card.innerHTML = `
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h4 class="font-black text-sm sm:text-base text-zinc-900">${escapeHtml(bt.title)}</h4>
+                <p class="text-xs text-zinc-600 font-medium">${escapeHtml(bt.diagnosis)}</p>
+              </div>
+              <button type="button" class="no-print px-3 py-1.5 rounded-xl text-xs font-black transition ${
+                isDone ? 'bg-emerald-600 text-white' : 'bg-zinc-900 text-white hover:bg-red-600'
+              }">
+                ${isDone ? bi('✓ Im Heft erledigt', '✓ Written in Notebook') : bi('Im Heft abhaken (+1 ⚡)', 'Mark Written (+1 ⚡)')}
+              </button>
+            </div>
+            <ul class="space-y-1.5 selectable-text">${stepsHtml}</ul>
+          `;
+          card.querySelector('button').addEventListener('click', () => {
+            const wasDone = !!state.completedBerichtigung[bt.id];
+            state.completedBerichtigung[bt.id] = !wasDone;
+            if (!wasDone) {
+              state.tokens += 1;
+              playSound('goal');
+              showToast(bi('Berichtigung abgehakt! +1 ⚡ Spiel-Token!', 'Notebook task checked! +1 ⚡ Token!'), '📓');
+            }
+            saveState();
+            renderHeaderCounters();
+            renderReportView();
+          });
+          container.appendChild(card);
+        });
+
+        document.getElementById('berichtigungProgressBadge').textContent =
+          `${doneCount} / ${BERICHTIGUNG_TASKS.length} ${bi('im Heft', 'checked')}`;
+      }
+
+      /* ---------- TAB NAVIGATION ---------- */
+      function switchTab(tabId) {
+        state.activeTab = tabId;
+        saveState();
+
+        ['season', 'drills', 'arcade', 'locker', 'report'].forEach((id) => {
+          const sec = document.getElementById('view-' + id);
+          if (sec) sec.classList.toggle('hidden', id !== tabId);
+        });
+
+        document.querySelectorAll('.nav-tab-btn').forEach((btn) => {
+          const active = btn.getAttribute('data-tab') === tabId;
+          btn.className = 'nav-tab-btn px-3.5 py-2 rounded-xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition flex items-center gap-1.5 ' +
+            (active ? 'bg-red-600 text-white shadow-sm' : 'text-zinc-300 hover:bg-zinc-800');
+        });
+
+        if (arcadeInstance && tabId !== 'arcade' && arcadeInstance.phase === 'runner') {
+          // Pause safely if leaving tab mid-run
+        }
+
+        renderCurrentView();
+      }
+
+      function renderCurrentView() {
+        applyTranslations();
+        renderHeaderCounters();
+        if (state.activeTab === 'season') renderSeasonView();
+        else if (state.activeTab === 'drills') {
+          if (!runtime.currentDrill) loadNextTrainingDrill(false);
+          else renderDrillsView();
+        } else if (state.activeTab === 'arcade') {
+          renderArcadeHud();
+          ensureArcadeInitialized();
+        } else if (state.activeTab === 'locker') {
+          renderLockerView();
+        } else if (state.activeTab === 'report') {
+          renderReportView();
+        }
+      }
+
+      /* ---------- GLOBAL EVENT BINDINGS ---------- */
+      document.querySelectorAll('.nav-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => switchTab(btn.getAttribute('data-tab')));
+      });
+
+      document.getElementById('headerTokenPill').addEventListener('click', () => switchTab('arcade'));
+      document.getElementById('headerCoinsPill').addEventListener('click', () => switchTab('locker'));
+
+      document.getElementById('langSwitchBtn').addEventListener('click', () => {
+        state.lang = state.lang === 'de' ? 'en' : 'de';
+        playSound('tap');
+        saveState();
+        if (arcadeInstance) arcadeInstance.setConfig({ lang: state.lang });
+        renderCurrentView();
+      });
+
+      document.getElementById('soundToggleBtn').addEventListener('click', () => {
+        state.soundOn = !state.soundOn;
+        saveState();
+        renderHeaderCounters();
+        if (state.soundOn) playSound('goal');
+      });
+
+      // Hero CTAs
+      document.getElementById('heroTrainNextBtn').addEventListener('click', () => {
+        // Pick first topic not yet passed on Matchday, or current
+        const nextTp = getAllTopics().find((tp) => !(state.matchdayRecord[tp.id] && state.matchdayRecord[tp.id].passed)) || getActiveTopic();
+        launchTopic(nextTp.id, 'training');
+      });
+
+      document.getElementById('heroMatchdayBtn').addEventListener('click', () => {
+        const nextTp = getAllTopics().find((tp) => !(state.matchdayRecord[tp.id] && state.matchdayRecord[tp.id].passed)) || getActiveTopic();
+        launchTopic(nextTp.id, 'matchday');
+      });
+
+      document.getElementById('heroPlayArcadeBtn').addEventListener('click', () => switchTab('arcade'));
+
+      // Drills controls
+      document.getElementById('topicSelectDropdown').addEventListener('change', (e) => {
+        launchTopic(e.target.value, state.drillMode);
+      });
+
+      document.getElementById('modeTrainingBtn').addEventListener('click', () => {
+        if (state.drillMode !== 'training') loadNextTrainingDrill(false);
+      });
+
+      document.getElementById('modeMatchdayBtn').addEventListener('click', () => {
+        startMatchdayTrial();
+      });
+
+      document.getElementById('newRandomTaskBtn').addEventListener('click', () => {
+        playSound('tap');
+        loadNextTrainingDrill(true);
+      });
+
+      // Touch Keypad buttons
+      document.querySelectorAll('#touchNumpadGrid [data-key]').forEach((btn) => {
+        btn.addEventListener('click', () => handleKeypadInput(btn.getAttribute('data-key')));
+      });
+
+      // Hardware keyboard convenience support (iPad Magic Keyboard / Mac testing)
+      window.addEventListener('keydown', (e) => {
+        if (state.activeTab !== 'drills') return;
+        if (e.key >= '0' && e.key <= '9') {
+          e.preventDefault();
+          handleKeypadInput(e.key);
+        } else if (e.key === 'Backspace') {
+          e.preventDefault();
+          handleKeypadInput('DEL');
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          evaluateCurrentDrill();
+        }
+      });
+
+      document.getElementById('rulerUnderlineBtn').addEventListener('click', () => {
+        runtime.underlined = !runtime.underlined;
+        playSound('ruler');
+        renderActiveDrillWorkspace();
+        renderKeypadContext();
+      });
+
+      document.getElementById('submitMathAnswerBtn').addEventListener('click', () => evaluateCurrentDrill());
+
+      // Arcade buttons
+      document.getElementById('arcadeStartRunBtn').addEventListener('click', () => attemptStartArcadeRun());
+      document.getElementById('arcadeEarnTokensBtn').addEventListener('click', () => launchTopic(state.activeTopicId, 'training'));
+
+      // 1-Tap Teacher / Parent Export buttons
+      document.getElementById('oneTapShareReportBtn').addEventListener('click', async () => {
+        const reportText = buildPlainTextReport();
+        if (navigator.share) {
+          try {
+            await navigator.share({
+              title: 'Connor FC — Mathe-Leistungsnachweis',
+              text: reportText
+            });
+            showToast(bi('Bericht geteilt!', 'Report shared!'), '📤');
+            return;
+          } catch (err) {
+            if (err && err.name === 'AbortError') return;
+          }
+        }
+        try {
+          await navigator.clipboard.writeText(reportText);
+          showToast(bi('Bericht in die Zwischenablage kopiert!', 'Report copied to clipboard!'), '📋');
+        } catch (e) {
+          const blob = new Blob([reportText], { type: 'text/plain;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'connor-fc-leistungsnachweis.txt';
+          a.click();
+          URL.revokeObjectURL(url);
+          showToast(bi('Bericht heruntergeladen!', 'Report downloaded!'), '⬇');
+        }
+      });
+
+      document.getElementById('printReportBtn').addEventListener('click', () => window.print());
+
+      document.getElementById('exportJsonBackupBtn').addEventListener('click', () => {
+        const payload = {
+          student: 'Connor',
+          grade: 'Klasse 5 (Gymnasium)',
+          season: '2026/2027',
+          club: 'Connor FC (Eintracht Edition)',
+          goalsScored: state.goals,
+          tokens: state.tokens,
+          coins: state.coins,
+          trainingSolvedByTopic: state.trainingSolvedByTopic,
+          matchdayRecord: state.matchdayRecord,
+          completedDrills: state.completedDrills,
+          completedBerichtigung: state.completedBerichtigung,
+          goldenRulesChecked: state.goldenRulesChecked,
+          customTopics: state.customTopics
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'progress-tracker.json';
+        a.click();
+        URL.revokeObjectURL(url);
+        showToast(bi('Backup gespeichert!', 'JSON backup downloaded!'), '⬇');
+      });
+
+      // Register Service Worker for offline iPad PWA support when hosted via HTTP/HTTPS
+      if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('./sw.js').catch(() => {});
+        });
+      }
+
+      // Boot initial view
+      switchTab(state.activeTab || 'season');
+    })();
+  </script>
+</body>
+</html>

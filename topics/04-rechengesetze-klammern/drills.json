@@ -1,0 +1,24 @@
+{
+  "topic": "04-rechengesetze-klammern",
+  "title": "Klammern, Punkt vor Strich & Kein FS (Aufgabe 4a & 4b)",
+  "position": "Winger (#7)",
+  "trap": "Lost 0,5 pts on 4a for a false `=` chain (*Kettenrechnung* / `FS`) where part of the calculation was dropped mid-line and reattached later, and worked left-to-right inside brackets on 4b instead of multiplying first.",
+  "drills": [
+    {
+      "term": "50 - (6 + 4 · 5)",
+      "clean_chain": "= 50 - (6 + 20) = 50 - 26 = 24"
+    },
+    {
+      "term": "72 - 18 + 12",
+      "clean_chain": "= 54 + 12 = 66"
+    },
+    {
+      "term": "(40 - 12 : 3) · 2",
+      "clean_chain": "= (40 - 4) · 2 = 36 · 2 = 72"
+    },
+    {
+      "term": "100 - 3 · (8 + 2 · 6)",
+      "clean_chain": "= 100 - 3 · (8 + 12) = 100 - 3 · 20 = 100 - 60 = 40"
+    }
+  ]
+}

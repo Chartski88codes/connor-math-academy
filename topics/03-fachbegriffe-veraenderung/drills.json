@@ -1,0 +1,24 @@
+{
+  "topic": "03-fachbegriffe-veraenderung",
+  "title": "Fachbegriffe & Wie verändert sich…? (Aufgabe 3c & 3d)",
+  "position": "Playmaker (#10)",
+  "trap": "Connor knew the 5th-grade vocabulary (*Differenz, Summe, Subtrahend, Produkt, Faktor*), and only lost points because he wrote a single new number instead of stating direction + amount (*'wird um 5 kleiner'*, *'verdoppelt sich'*).",
+  "drills": [
+    {
+      "question": "Subtrahend + 5 -> Differenz?",
+      "answer": "Die Differenz wird um 5 kleiner."
+    },
+    {
+      "question": "Ein Faktor × 2 -> Produkt?",
+      "answer": "Das Produkt verdoppelt sich."
+    },
+    {
+      "question": "Beide Summanden + 4 -> Summe?",
+      "answer": "Die Summe wird um 8 größer."
+    },
+    {
+      "question": "Minuend + 10 -> Differenz?",
+      "answer": "Die Differenz wird um 10 größer."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "topic": "01-einheiten-ohne-komma",
+  "title": "Einheiten ohne Komma (Aufgabe 1)",
+  "position": "Goalkeeper (#1)",
+  "trap": "Connor knew ×1000 for km and g (`17050`, `9110`), copied the old unit (`m`, `km`, `g`) instead of switching to the smaller unit, and froze on `1,5 h` (`×60 -> 90 min`).",
+  "drills": [
+    {
+      "given": "315,28 m",
+      "answer": "31528 cm (or 315280 mm)",
+      "trap": "315280 m"
+    },
+    {
+      "given": "17,05 km",
+      "answer": "17050 m",
+      "trap": "17050 km"
+    },
+    {
+      "given": "9,11 g",
+      "answer": "9110 mg",
+      "trap": "9110 g"
+    },
+    {
+      "given": "1,5 h",
+      "answer": "90 min",
+      "trap": "1500 h"
+    }
+  ]
+}

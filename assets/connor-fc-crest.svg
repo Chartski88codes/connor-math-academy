@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#050507"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef1923"/>
+      <stop offset="100%" stop-color="#b8000c"/>
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="256" cy="256" r="212"/>
+    </clipPath>
+  </defs>
+
+  <!-- App Icon Rounded Background -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+
+  <!-- Vertical Eintracht-style Red & Black Stripes inside Round Crest -->
+  <g clip-path="url(#circleClip)">
+    <rect x="40" y="40" width="432" height="432" fill="#0b0b0e"/>
+    <rect x="88" y="40" width="56" height="432" fill="url(#redGrad)"/>
+    <rect x="228" y="40" width="56" height="432" fill="url(#redGrad)"/>
+    <rect x="368" y="40" width="56" height="432" fill="url(#redGrad)"/>
+    <!-- Subtle diagonal gloss -->
+    <polygon points="0,0 512,0 0,340" fill="#ffffff" opacity="0.06"/>
+  </g>
+
+  <!-- Outer Crisp Double Ring (Black/White/Red) -->
+  <circle cx="256" cy="256" r="218" fill="none" stroke="#ffffff" stroke-width="14"/>
+  <circle cx="256" cy="256" r="203" fill="none" stroke="#09090b" stroke-width="8"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#e1000f" stroke-width="4"/>
+
+  <!-- Center Shield Backdrop -->
+  <path d="M256 102 L378 148 L364 282 C354 348 308 394 256 418 C204 394 158 348 148 282 L134 148 Z"
+        fill="#0b0b0e" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- Stylized Fierce Eagle (Adler) Silhouette in Crimson & White -->
+  <!-- Wings spread -->
+  <path d="M158 192 C188 182 218 196 238 216 L256 172 L274 216 C294 196 324 182 354 192
+           L332 216 L352 224 L322 240 L338 252 L294 262 L256 306 L218 262 L174 252 L190 240 L160 224 L180 216 Z"
+        fill="url(#redGrad)" stroke="#ffffff" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Eagle Crown & Beak highlight -->
+  <path d="M242 184 L256 160 L270 184 L263 196 L249 196 Z" fill="#ffffff"/>
+  <polygon points="256,196 266,207 256,214 246,207" fill="#fbbf24"/>
+
+  <!-- Football Emblem at Base of Shield -->
+  <circle cx="256" cy="346" r="34" fill="#ffffff" stroke="#0b0b0e" stroke-width="6"/>
+  <polygon points="256,326 273,338 267,358 245,358 239,338" fill="#0b0b0e"/>
+  <line x1="256" y1="326" x2="256" y2="312" stroke="#0b0b0e" stroke-width="4"/>
+  <line x1="273" y1="338" x2="288" y2="333" stroke="#0b0b0e" stroke-width="4"/>
+  <line x1="267" y1="358" x2="278" y2="372" stroke="#0b0b0e" stroke-width="4"/>
+  <line x1="245" y1="358" x2="234" y2="372" stroke="#0b0b0e" stroke-width="4"/>
+  <line x1="239" y1="338" x2="224" y2="333" stroke="#0b0b0e" stroke-width="4"/>
+
+  <!-- CONNOR FC Banner -->
+  <rect x="140" y="270" width="232" height="42" rx="10" fill="#ffffff" stroke="#0b0b0e" stroke-width="6"/>
+  <text x="256" y="299" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Arial Black', sans-serif"
+        font-weight="900" font-size="27" letter-spacing="2" fill="#0b0b0e">CONNOR FC</text>
+</svg>

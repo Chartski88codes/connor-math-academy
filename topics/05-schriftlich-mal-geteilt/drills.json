@@ -1,0 +1,46 @@
+{
+  "topic": "05-schriftlich-mal-geteilt",
+  "title": "Schriftliche Multiplikation & Division (Aufgabe 4d, 4e, 4f)",
+  "position": "Striker (#9)",
+  "trap": "In `317 · 250`, multiplied straight down each column like addition (`3·2=6, 1·5=5, 7·0=0 -> 650`). In `1206 : 3`, split `12 | 0 | 6` properly and got `0` and `2`, but multiplied the first chunk `12 · 3 = 36` instead of dividing `12 : 3 = 4` (`3602`).",
+  "drills": [
+    {
+      "problem": "317 · 250",
+      "partials": [
+        "63400",
+        "15850"
+      ],
+      "answer": "79250",
+      "trap": "650"
+    },
+    {
+      "problem": "1206 : 3",
+      "chunks": [
+        "12:3=4",
+        "0:3=0",
+        "6:3=2"
+      ],
+      "answer": "402",
+      "trap": "3602"
+    },
+    {
+      "problem": "214 · 130",
+      "partials": [
+        "21400",
+        "6420"
+      ],
+      "answer": "27820",
+      "trap": "230"
+    },
+    {
+      "problem": "1509 : 3",
+      "chunks": [
+        "15:3=5",
+        "0:3=0",
+        "9:3=3"
+      ],
+      "answer": "503",
+      "trap": "4503"
+    }
+  ]
+}
