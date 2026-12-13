@@ -1,4 +1,4 @@
-const CACHE_NAME = 'connor-fc-v2-2';
+const CACHE_NAME = 'connor-fc-v3-alpine-switch';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -7,8 +7,7 @@ const CORE_ASSETS = [
   './assets/connor-fc-crest.svg',
   './assets/apple-touch-icon.png',
   './assets/icon-192.png',
-  './assets/icon-512.png',
-  './assets/stadium-banner.jpg'
+  './assets/icon-512.png'
 ];
 
 self.addEventListener('install', (event) => {

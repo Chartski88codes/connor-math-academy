@@ -1,13 +1,13 @@
 {
-  "name": "Connor FC — Mathe-Akademie & Torjäger",
+  "name": "Connor FC — Höhenlager & Mathe-Akademie",
   "short_name": "Connor FC",
-  "description": "Interaktives Klasse-5-Gymnasium Mathe-Training & Fußball-Arcade-Saison für Connor FC",
+  "description": "Interaktives Klasse-5-Gymnasium Mathe-Training & Alpine Switch-Arcade für Connor FC",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#09090b",
-  "theme_color": "#09090b",
+  "background_color": "#13181b",
+  "theme_color": "#13181b",
   "icons": [
     {
       "src": "assets/icon-192.png",

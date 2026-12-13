@@ -1,21 +1,22 @@
 /* ==========================================================================
-   CONNOR FC — ADLER-ARCADE ENGINE (60fps HTML5 Canvas 2D Touch Game)
-   Stage 1: Waldstadion-Sprint (Side-scrolling hurdle & tackle runner)
-   Stage 2: Torjäger-Finale (3D-perspective swipe-flick goalkeeper shootout)
+   CONNOR FC — ADLER-HÖHENLAGER ARCADE ENGINE (60fps HTML5 Canvas 2D)
+   Theme: Alpine Dusk Mountain Pitch (2.962m Floodlit High-Altitude Camp)
+   Stage 1: Gipfel-Sprint (Alpine ridge hurdle & slide-tackle runner)
+   Stage 2: Torjäger-Finale (3D-perspective swipe-curve mountain pass shootout)
    ========================================================================== */
 (function () {
   'use strict';
 
   const KIT_PALETTES = {
-    'sge-home': { primary: '#111115', stripe: '#e1000f', shorts: '#0b0b0e', socks: '#e1000f', num: '#ffffff' },
-    'sge-away': { primary: '#f8fafc', stripe: '#e1000f', shorts: '#f8fafc', socks: '#111115', num: '#111115' },
-    'sge-euro': { primary: '#0a0a0d', stripe: '#f59e0b', shorts: '#0a0a0d', socks: '#f59e0b', num: '#f59e0b' },
-    'sge-keeper': { primary: '#059669', stripe: '#10b981', shorts: '#064e3b', socks: '#10b981', num: '#ffffff' },
-    'sge-retro': { primary: '#e1000f', stripe: '#111115', shorts: '#ffffff', socks: '#111115', num: '#ffffff' }
+    'sge-home': { primary: '#121518', stripe: '#e1000f', shorts: '#0c0e10', socks: '#e1000f', num: '#ffffff' },
+    'sge-away': { primary: '#f5f5f0', stripe: '#e1000f', shorts: '#f5f5f0', socks: '#121518', num: '#121518' },
+    'sge-euro': { primary: '#101316', stripe: '#f59e0b', shorts: '#101316', socks: '#f59e0b', num: '#f59e0b' },
+    'sge-keeper': { primary: '#146c43', stripe: '#22c55e', shorts: '#0d3b26', socks: '#22c55e', num: '#ffffff' },
+    'sge-retro': { primary: '#e1000f', stripe: '#121518', shorts: '#f5f5f0', socks: '#121518', num: '#ffffff' }
   };
 
   const BALL_PALETTES = {
-    'classic': { base: '#ffffff', patch: '#111115', glow: 'rgba(255,255,255,0.25)' },
+    'classic': { base: '#faf7f0', patch: '#13181b', glow: 'rgba(250,247,240,0.25)' },
     'crimson': { base: '#fff1f2', patch: '#e1000f', glow: 'rgba(225,0,15,0.45)' },
     'gold': { base: '#fef3c7', patch: '#d97706', glow: 'rgba(245,158,11,0.55)' }
   };
@@ -28,18 +29,17 @@
       this.width = 860;
       this.height = 480;
       this.dpr = Math.min(window.devicePixelRatio || 1, 2);
+      this.scale = 1;
 
       this.lang = 'de';
       this.kitId = 'sge-home';
       this.ballId = 'classic';
-      this.difficulty = 1; // scales slightly with league rank
+      this.difficulty = 1;
 
-      // Game states: 'idle' | 'runner' | 'transition' | 'shootout' | 'summary'
       this.phase = 'idle';
       this.rafId = null;
       this.lastTs = 0;
 
-      // Session stats
       this.runCoins = 0;
       this.runGoals = 0;
       this.runScore = 0;
@@ -47,27 +47,25 @@
       this.shotsTotal = 3;
       this.hearts = 3;
 
-      // Stage 1: Runner state
       this.runnerDist = 0;
-      this.runnerTarget = 1000; // 100m sprint
-      this.runnerSpeed = 350;
-      this.groundY = 392;
-      this.player = { x: 145, y: 392, vy: 0, jumps: 0, invuln: 0, anim: 0 };
+      this.runnerTarget = 1000;
+      this.runnerSpeed = 355;
+      this.groundY = 394;
+      this.player = { x: 148, y: 394, vy: 0, jumps: 0, invuln: 0, anim: 0 };
       this.obstacles = [];
       this.pickups = [];
       this.particles = [];
       this.nextObstacleAt = 420;
-      this.nextPickupAt = 300;
+      this.nextPickupAt = 280;
       this.bannerText = '';
       this.bannerTimer = 0;
 
-      // Stage 2: Shootout state
-      this.goalRect = { x: 200, y: 108, w: 460, h: 196 };
+      this.goalRect = { x: 200, y: 110, w: 460, h: 194 };
       this.keeper = {
         x: 430, y: 230, targetX: 430, targetY: 230,
-        diving: false, diveDir: 0, reachW: 74, reachH: 96, swayPhase: 0
+        diving: false, diveDir: 0, swayPhase: 0
       };
-      this.targetRing = { x: 265, y: 152, r: 34, side: 1 };
+      this.targetRing = { x: 258, y: 154, r: 34, side: 1 };
       this.shotBall = this.makeFreshShotBall();
       this.swipe = { active: false, sx: 0, sy: 0, cx: 0, cy: 0, t0: 0, midX: 0 };
       this.netRipple = 0;
@@ -80,7 +78,7 @@
 
     makeFreshShotBall() {
       return {
-        x: 430, y: 422, z: 0, // z: 0 at spot -> 1 at goal line
+        x: 430, y: 422, z: 0,
         vx: 0, vy: 0, vz: 0, curveX: 0,
         moving: false, resolved: false, outcome: '', spin: 0, resolveTimer: 0
       };
@@ -142,8 +140,7 @@
             this.swipe.t0 = performance.now();
           }
         } else if (this.phase === 'idle' || this.phase === 'summary') {
-          // Check center play button hit area
-          if (pt.x >= 260 && pt.x <= 600 && pt.y >= 280 && pt.y <= 375) {
+          if (pt.x >= 250 && pt.x <= 610 && pt.y >= 274 && pt.y <= 360) {
             if (ev) ev.preventDefault();
             if (this.cb.onRequestStart) this.cb.onRequestStart();
           }
@@ -154,7 +151,6 @@
         if (!this.swipe.active) return;
         if (ev) ev.preventDefault();
         const pt = this.toLogicalCoords(clientX, clientY);
-        // Track mid-swipe lateral offset for curve spin!
         this.swipe.midX = this.swipe.midX * 0.75 + pt.x * 0.25;
         this.swipe.cx = pt.x;
         this.swipe.cy = pt.y;
@@ -168,18 +164,14 @@
       };
 
       this.canvas.addEventListener('pointerdown', (e) => {
-        this.canvas.setPointerCapture && this.canvas.setPointerCapture(e.pointerId);
+        if (this.canvas.setPointerCapture) this.canvas.setPointerCapture(e.pointerId);
         onDown(e.clientX, e.clientY, e);
       }, { passive: false });
 
-      this.canvas.addEventListener('pointermove', (e) => {
-        onMove(e.clientX, e.clientY, e);
-      }, { passive: false });
-
+      this.canvas.addEventListener('pointermove', (e) => onMove(e.clientX, e.clientY, e), { passive: false });
       this.canvas.addEventListener('pointerup', (e) => onUp(e), { passive: false });
       this.canvas.addEventListener('pointercancel', (e) => onUp(e), { passive: false });
 
-      // Space / Up arrow support for hardware keyboard
       window.addEventListener('keydown', (e) => {
         if (this.phase === 'runner' && (e.code === 'Space' || e.code === 'ArrowUp')) {
           e.preventDefault();
@@ -198,7 +190,7 @@
 
       this.runnerDist = 0;
       this.runnerSpeed = 355;
-      this.player = { x: 145, y: this.groundY, vy: 0, jumps: 0, invuln: 0, anim: 0 };
+      this.player = { x: 148, y: this.groundY, vy: 0, jumps: 0, invuln: 0, anim: 0 };
       this.obstacles = [];
       this.pickups = [];
       this.particles = [];
@@ -206,7 +198,7 @@
       this.nextPickupAt = 270;
 
       this.phase = 'runner';
-      this.showBanner(this.t('ETAPPE 1: SPRINT ZUM STRAFRAUM!', 'STAGE 1: SPRINT TO THE BOX!'), 1.7);
+      this.showBanner(this.t('Etappe 1 · Gipfel-Sprint zum Strafraum', 'Stage 1 · Alpine Sprint to the Box'), 1.7);
       this.emitHud();
 
       if (!this.rafId) {
@@ -226,15 +218,6 @@
       }
     }
 
-    stop() {
-      if (this.rafId) {
-        cancelAnimationFrame(this.rafId);
-        this.rafId = null;
-      }
-      this.phase = 'idle';
-      this.drawFrame(0);
-    }
-
     showBanner(txt, sec) {
       this.bannerText = txt;
       this.bannerTimer = sec || 1.4;
@@ -244,7 +227,7 @@
       if (this.player.jumps < 2) {
         this.player.vy = this.player.jumps === 0 ? -620 : -540;
         this.player.jumps += 1;
-        this.spawnSparks(this.player.x, this.player.y, this.player.jumps === 2 ? '#f59e0b' : '#ffffff', 9);
+        this.spawnSparks(this.player.x, this.player.y, this.player.jumps === 2 ? '#f59e0b' : '#faf7f0', 9);
         if (this.cb.onSfx) this.cb.onSfx('jump');
       }
     }
@@ -254,16 +237,13 @@
       const dy = this.swipe.cy - this.swipe.sy;
       const dist = Math.hypot(dx, dy);
       if (dist < 28 || dy > -18) {
-        // Ignore tiny accidental tap; prompt swipe upward
-        this.showBanner(this.t('Wische vom Ball nach oben aufs Tor!', 'Swipe upward from the ball toward the goal!'), 1.1);
+        this.showBanner(this.t('Vom Ball nach oben Richtung Tor wischen', 'Swipe upward from the ball toward the goal'), 1.1);
         return;
       }
 
       const elapsed = Math.max(60, Math.min(450, performance.now() - this.swipe.t0));
       const speedFactor = Math.min(1.35, Math.max(0.8, (dist / elapsed) * 0.9));
 
-      // Natural iPad aiming: if finger releases up in the goal zone, aim directly where finger ended;
-      // if it's a shorter flick near the penalty spot, project the flick vector smoothly into the goal!
       let rawAimX, rawAimY;
       if (this.swipe.cy <= this.goalRect.y + this.goalRect.h + 10) {
         rawAimX = this.swipe.cx;
@@ -276,10 +256,7 @@
       const aimX = Math.max(135, Math.min(725, rawAimX));
       const aimY = Math.max(82, Math.min(302, rawAimY));
 
-      // Mid-point lateral deviation creates banana curve spin (Magnus bend)
-      const straightMidX = (this.swipe.sx + this.swipe.cx) * 0.5;
       const curveDelta = (this.swipe.cx - this.swipe.midX) * 1.35;
-
       const flightDuration = 0.64 / speedFactor;
       this.shotBall.moving = true;
       this.shotBall.vz = 1 / flightDuration;
@@ -288,7 +265,6 @@
       this.shotBall.curveX = Math.max(-110, Math.min(110, curveDelta));
       this.shotBall.spin = this.shotBall.curveX * 0.12;
 
-      // Keeper AI reaction: realistic dive — vulnerable to top corners & curved shots!
       const guessWrongWay = Math.random() < 0.35;
       const keeperSpread = 190 - this.difficulty * 14;
       const baseGuessX = guessWrongWay ? (860 - aimX) : (aimX + (Math.random() - 0.5) * keeperSpread - this.shotBall.curveX * 0.55);
@@ -311,7 +287,7 @@
           life: 0.45 + Math.random() * 0.35,
           maxLife: 0.8,
           color,
-          size: 3 + Math.random() * 4
+          size: 3 + Math.random() * 3.5
         });
       }
     }
@@ -319,7 +295,6 @@
     update(dt) {
       if (this.bannerTimer > 0) this.bannerTimer = Math.max(0, this.bannerTimer - dt);
 
-      // Particles
       for (let i = this.particles.length - 1; i >= 0; i--) {
         const p = this.particles[i];
         p.x += p.vx * dt;
@@ -333,9 +308,7 @@
         this.updateRunner(dt);
       } else if (this.phase === 'transition') {
         this.transitionTimer -= dt;
-        if (this.transitionTimer <= 0) {
-          this.enterShootout();
-        }
+        if (this.transitionTimer <= 0) this.enterShootout();
       } else if (this.phase === 'shootout') {
         this.updateShootout(dt);
       }
@@ -343,12 +316,11 @@
 
     updateRunner(dt) {
       const spd = this.runnerSpeed;
-      this.runnerDist += spd * dt * 0.115; // reaches 1000 in ~24 seconds
+      this.runnerDist += spd * dt * 0.115;
       this.runnerSpeed = Math.min(460, this.runnerSpeed + dt * 4.5);
       this.player.anim += dt * 11;
       if (this.player.invuln > 0) this.player.invuln = Math.max(0, this.player.invuln - dt);
 
-      // Gravity & landing
       this.player.vy += 1550 * dt;
       this.player.y += this.player.vy * dt;
       if (this.player.y >= this.groundY) {
@@ -357,7 +329,6 @@
         this.player.jumps = 0;
       }
 
-      // Spawn obstacles
       this.nextObstacleAt -= spd * dt;
       if (this.nextObstacleAt <= 0 && this.runnerDist < this.runnerTarget - 90) {
         const roll = Math.random();
@@ -373,7 +344,6 @@
         this.nextObstacleAt = 250 + Math.random() * 185;
       }
 
-      // Spawn coin / extra-shot pickups
       this.nextPickupAt -= spd * dt;
       if (this.nextPickupAt <= 0 && this.runnerDist < this.runnerTarget - 60) {
         const isBonusShot = Math.random() < 0.24 && this.shotsTotal < 6;
@@ -387,7 +357,6 @@
         this.nextPickupAt = 175 + Math.random() * 140;
       }
 
-      // Move & collide obstacles
       for (let i = this.obstacles.length - 1; i >= 0; i--) {
         const ob = this.obstacles[i];
         ob.x -= spd * dt;
@@ -397,7 +366,6 @@
           this.runScore += 25;
         }
 
-        // Hitbox check (forgiving iPad feel)
         const px1 = this.player.x - 16, px2 = this.player.x + 16;
         const py1 = this.player.y - 54, py2 = this.player.y - 4;
         const ox1 = ob.x - ob.w * 0.45, ox2 = ob.x + ob.w * 0.45;
@@ -408,7 +376,7 @@
           this.hearts = Math.max(0, this.hearts - 1);
           this.runnerSpeed = Math.max(300, this.runnerSpeed - 45);
           this.spawnSparks(this.player.x, this.player.y - 25, '#e1000f', 16);
-          this.showBanner(this.t('Grätsche! Weiterlaufen!', 'Slide tackle! Keep sprinting!'), 0.9);
+          this.showBanner(this.t('Grätsche — weiter auf Kurs!', 'Slide tackle — keep climbing!'), 0.9);
           if (this.cb.onSfx) this.cb.onSfx('whistle');
           this.emitHud();
         }
@@ -416,7 +384,6 @@
         if (ob.x < -80) this.obstacles.splice(i, 1);
       }
 
-      // Move & collect pickups
       for (let i = this.pickups.length - 1; i >= 0; i--) {
         const pk = this.pickups[i];
         pk.x -= spd * dt;
@@ -429,7 +396,7 @@
             this.shotsRemaining = this.shotsTotal;
             this.runScore += 100;
             this.spawnSparks(pk.x, py, '#38bdf8', 16);
-            this.showBanner(this.t('+1 BONUS-SCHUSS!', '+1 BONUS SHOT!'), 1.0);
+            this.showBanner(this.t('+1 Bonus-Schuss gesichert', '+1 Bonus Shot banked'), 1.0);
           } else {
             this.runCoins += 5;
             this.runScore += 40;
@@ -443,17 +410,15 @@
         if (pk.x < -50) this.pickups.splice(i, 1);
       }
 
-      // Reached the 16m Penalty Box!
       if (this.runnerDist >= this.runnerTarget) {
         if (this.hearts === 3) {
-          // Flawless sprint bonus!
           this.shotsTotal = Math.min(6, this.shotsTotal + 1);
           this.shotsRemaining = this.shotsTotal;
           this.runCoins += 15;
         }
         this.phase = 'transition';
         this.transitionTimer = 1.35;
-        this.showBanner(this.t('STRAFRAUM ERREICHT! TORJÄGER-FINALE!', 'PENALTY BOX REACHED! SHOOTOUT FINALE!'), 1.35);
+        this.showBanner(this.t('Gipfel-Strafraum erreicht · Finale!', 'Summit Box Reached · Shootout!'), 1.35);
         if (this.cb.onSfx) this.cb.onSfx('goal');
         this.emitHud();
       }
@@ -463,7 +428,7 @@
       this.phase = 'shootout';
       this.shotsRemaining = this.shotsTotal;
       this.resetNextShot();
-      this.showBanner(this.t('WISCHE VOM BALL AUFS TOR!', 'SWIPE FROM THE BALL TOWARD GOAL!'), 1.8);
+      this.showBanner(this.t('Wische vom Ball in den Torwinkel', 'Swipe from the ball into the corner'), 1.8);
       this.emitHud();
     }
 
@@ -472,7 +437,6 @@
       this.keeper.diving = false;
       this.keeper.x = 430;
       this.keeper.y = 228;
-      // Place Top-Bins x2 target ring in left or right upper corner
       this.targetRing.side = this.targetRing.side * -1;
       this.targetRing.x = this.targetRing.side < 0 ? (this.goalRect.x + 56) : (this.goalRect.x + this.goalRect.w - 56);
       this.targetRing.y = this.goalRect.y + 46;
@@ -481,7 +445,6 @@
     updateShootout(dt) {
       if (this.netRipple > 0) this.netRipple = Math.max(0, this.netRipple - dt * 1.8);
 
-      // Keeper idle sway vs active dive
       if (!this.keeper.diving) {
         this.keeper.swayPhase += dt * (2.6 + this.difficulty * 0.25);
         this.keeper.x = 430 + Math.sin(this.keeper.swayPhase) * 68;
@@ -495,7 +458,6 @@
       if (this.shotBall.moving) {
         this.shotBall.z = Math.min(1, this.shotBall.z + this.shotBall.vz * dt);
         const z = this.shotBall.z;
-        // Smooth perspective interpolation + parabolic arc & curve
         const curveOffset = Math.sin(z * Math.PI) * this.shotBall.curveX;
         const loftOffset = -Math.sin(z * Math.PI) * 58;
         this.shotBall.x = 430 + (this.shotBall.targetX - 430) * z + curveOffset * z;
@@ -527,15 +489,14 @@
       const by = this.shotBall.y;
       const g = this.goalRect;
 
-      // Post / Crossbar check
       const nearLeftPost = Math.abs(bx - g.x) < 13 && by >= g.y - 10 && by <= g.y + g.h;
       const nearRightPost = Math.abs(bx - (g.x + g.w)) < 13 && by >= g.y - 10 && by <= g.y + g.h;
       const nearCrossbar = Math.abs(by - g.y) < 13 && bx >= g.x - 10 && bx <= g.x + g.w + 10;
 
       if (nearLeftPost || nearRightPost || nearCrossbar) {
         this.shotBall.outcome = 'post';
-        this.spawnSparks(bx, by, '#f8fafc', 20);
-        this.showBanner(this.t('ALUMINIUM! LATTE / PFOSTEN!', 'CROSSBAR / POST CLANG!'), 1.2);
+        this.spawnSparks(bx, by, '#faf7f0', 20);
+        this.showBanner(this.t('Aluminium! Pfosten / Latte!', 'Crossbar / Post Clang!'), 1.2);
         if (this.cb.onSfx) this.cb.onSfx('whistle');
         return;
       }
@@ -543,24 +504,22 @@
       const insideGoal = bx > g.x + 8 && bx < g.x + g.w - 8 && by > g.y + 8 && by < g.y + g.h + 6;
       if (!insideGoal) {
         this.shotBall.outcome = 'miss';
-        this.showBanner(this.t('Knapp vorbei! Flachere Wischbewegung!', 'Just wide! Aim inside the frame!'), 1.2);
+        this.showBanner(this.t('Knapp am Gebirgstor vorbei', 'Just wide of the frame'), 1.2);
         if (this.cb.onSfx) this.cb.onSfx('whistle');
         return;
       }
 
-      // Keeper save check (realistic glove reach so top-bins & corner shots reward accuracy)
       const kx = this.keeper.x;
       const ky = this.keeper.y;
       const hitKeeper = Math.abs(bx - kx) < 36 && Math.abs(by - ky) < 44;
       if (hitKeeper) {
         this.shotBall.outcome = 'saved';
-        this.spawnSparks(bx, by, '#fbbf24', 14);
-        this.showBanner(this.t('Parade vom Torwart! Zieh in den Winkel!', 'Keeper save! Curve it into the corners!'), 1.2);
+        this.spawnSparks(bx, by, '#f59e0b', 14);
+        this.showBanner(this.t('Glanzparade! Zieh höher in den Winkel', 'Keeper save! Aim higher into the corner'), 1.2);
         if (this.cb.onSfx) this.cb.onSfx('whistle');
         return;
       }
 
-      // GOAL!! Check Top-Bins x2 ring!
       const hitTopBins = Math.hypot(bx - this.targetRing.x, by - this.targetRing.y) <= this.targetRing.r + 14;
       this.shotBall.outcome = hitTopBins ? 'topbins' : 'goal';
       this.netRipple = 1.0;
@@ -571,12 +530,12 @@
       this.runScore += scoreAward;
 
       this.spawnSparks(bx, by, '#e1000f', 24);
-      this.spawnSparks(bx, by, '#ffffff', 18);
+      this.spawnSparks(bx, by, '#faf7f0', 18);
       if (hitTopBins) {
         this.spawnSparks(bx, by, '#f59e0b', 22);
-        this.showBanner(this.t('TRAUMTOR IN DEN WINKEL! ×2 BONUS!', 'TOP-BINS SCREAMER! ×2 BONUS!'), 1.25);
+        this.showBanner(this.t('Gipfel-Traumtor in den Winkel · ×2 Bonus!', 'Alpine Top-Bins Screamer · ×2 Bonus!'), 1.25);
       } else {
-        this.showBanner(this.t('TOOOOR FÜR CONNOR FC!', 'GOOOAL FOR CONNOR FC!'), 1.25);
+        this.showBanner(this.t('Tor für Connor FC!', 'Goal for Connor FC!'), 1.25);
       }
       if (this.cb.onSfx) this.cb.onSfx('goal');
       this.emitHud();
@@ -610,7 +569,77 @@
       }
     }
 
-    /* ==================== RENDERING ==================== */
+    /* ==================== ALPINE DUSK RENDERING ==================== */
+    drawAlpineBackdrop(ctx, parallaxX, horizonY) {
+      // Crisp Alpine Dusk Sky (No purple blobs — clean slate-pine twilight)
+      const sky = ctx.createLinearGradient(0, 0, 0, horizonY);
+      sky.addColorStop(0, '#0c1114');
+      sky.addColorStop(0.62, '#162026');
+      sky.addColorStop(1, '#202e35');
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, 860, horizonY);
+
+      // Subtle topographic elevation arcs in sky
+      ctx.strokeStyle = 'rgba(250, 247, 240, 0.04)';
+      ctx.lineWidth = 1;
+      for (let r = 140; r <= 500; r += 60) {
+        ctx.beginPath();
+        ctx.arc(680, 70, r, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Far Snow-Capped Alpine Peaks (Zugspitze / Ridge silhouette)
+      const farShift = (parallaxX * 0.18) % 860;
+      for (let pass = -1; pass <= 1; pass++) {
+        const ox = pass * 860 - farShift;
+        ctx.fillStyle = '#1b272e';
+        ctx.beginPath();
+        ctx.moveTo(ox, horizonY);
+        ctx.lineTo(ox + 110, horizonY - 128);
+        ctx.lineTo(ox + 225, horizonY - 72);
+        ctx.lineTo(ox + 370, horizonY - 168);
+        ctx.lineTo(ox + 510, horizonY - 88);
+        ctx.lineTo(ox + 665, horizonY - 152);
+        ctx.lineTo(ox + 790, horizonY - 94);
+        ctx.lineTo(ox + 860, horizonY);
+        ctx.closePath();
+        ctx.fill();
+
+        // Crisp snow ridges on sunlit left slopes
+        ctx.fillStyle = 'rgba(242, 239, 233, 0.22)';
+        ctx.beginPath();
+        ctx.moveTo(ox + 370, horizonY - 168);
+        ctx.lineTo(ox + 328, horizonY - 126);
+        ctx.lineTo(ox + 358, horizonY - 122);
+        ctx.lineTo(ox + 382, horizonY - 140);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.moveTo(ox + 665, horizonY - 152);
+        ctx.lineTo(ox + 626, horizonY - 114);
+        ctx.lineTo(ox + 655, horizonY - 110);
+        ctx.lineTo(ox + 678, horizonY - 128);
+        ctx.closePath();
+        ctx.fill();
+      }
+
+      // Near Pine Forest Treeline Silhouette
+      const treeShift = (parallaxX * 0.55) % 360;
+      ctx.fillStyle = '#0f1c18';
+      ctx.fillRect(0, horizonY - 22, 860, 24);
+      for (let x = -360; x < 1220; x += 28) {
+        const tx = x - treeShift;
+        const th = 26 + ((Math.abs(x) * 13) % 22);
+        ctx.beginPath();
+        ctx.moveTo(tx, horizonY - 14);
+        ctx.lineTo(tx + 11, horizonY - 14 - th);
+        ctx.lineTo(tx + 22, horizonY - 14);
+        ctx.closePath();
+        ctx.fill();
+      }
+    }
+
     drawFrame() {
       const ctx = this.ctx;
       ctx.save();
@@ -622,7 +651,6 @@
         this.drawRunnerScene(ctx);
       }
 
-      // Particles overlay
       for (const p of this.particles) {
         ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
         ctx.fillStyle = p.color;
@@ -632,38 +660,38 @@
       }
       ctx.globalAlpha = 1;
 
-      // Stadium Scoreboard Banner
+      // Switch-style Cartridge HUD Toast Banner
       if (this.bannerTimer > 0 && this.bannerText) {
         ctx.save();
-        ctx.fillStyle = 'rgba(9, 9, 11, 0.88)';
-        this.roundRect(ctx, 170, 22, 520, 44, 12);
+        ctx.fillStyle = '#13181b';
+        this.roundRect(ctx, 190, 20, 480, 42, 10);
         ctx.fill();
         ctx.strokeStyle = '#e1000f';
-        ctx.lineWidth = 2.5;
+        ctx.lineWidth = 2;
         ctx.stroke();
-        ctx.fillStyle = '#ffffff';
-        ctx.font = '800 18px -apple-system, BlinkMacSystemFont, "Inter", sans-serif';
+        ctx.fillStyle = '#faf7f0';
+        ctx.font = '700 16px "Chakra Petch", sans-serif';
         ctx.textAlign = 'center';
-        ctx.fillText(this.bannerText, 430, 50);
+        ctx.fillText(this.bannerText, 430, 46);
         ctx.restore();
       }
 
       if (this.phase === 'idle') {
         this.drawOverlayCard(
           ctx,
-          this.t('ADLER-SPRINT & TORJÄGER', 'EAGLE SPRINT & STRIKER'),
-          this.t('Etappe 1: Hürden-Sprint zum Strafraum · Etappe 2: Wisch-Schüsse gegen den Torwart!', 'Stage 1: Sprint & jump to the box · Stage 2: Swipe-curve shots past the keeper!'),
-          this.t('▶ SPIEL STARTEN (1 ⚡ TOKEN)', '▶ START MATCH RUN (1 ⚡ TOKEN)')
+          this.t('Gipfel-Sprint & Torjäger', 'Alpine Sprint & Striker'),
+          this.t('Etappe 1: Höhen-Sprint zum 16er  ·  Etappe 2: Wisch-Abschluss ins Gebirgstor', 'Stage 1: Ridge Sprint to the Box  ·  Stage 2: Swipe-Curve Striker Finale'),
+          this.t('[A]  Lauf starten  (1 Token)', '[A]  Start Match Run  (1 Token)')
         );
       } else if (this.phase === 'summary') {
         this.drawOverlayCard(
           ctx,
-          this.t('ABPFIFF! STARKER LAUF!', 'FULL TIME! GREAT RUN!'),
+          this.t('Abpfiff auf 2.962 m!', 'Full Time at 2,962 m!'),
           this.t(
-            `Tore: ${this.runGoals} / ${this.shotsTotal}  ·  Münzen: +${this.runCoins} 🪙  ·  Punkte: ${this.runScore}`,
-            `Goals: ${this.runGoals} / ${this.shotsTotal}  ·  Coins: +${this.runCoins} 🪙  ·  Score: ${this.runScore}`
+            `Tore: ${this.runGoals}/${this.shotsTotal}   ·   Münzen: +${this.runCoins}   ·   Score: ${this.runScore}`,
+            `Goals: ${this.runGoals}/${this.shotsTotal}   ·   Coins: +${this.runCoins}   ·   Score: ${this.runScore}`
           ),
-          this.t('▶ NOCHMAL SPIELEN (1 ⚡ TOKEN)', '▶ PLAY AGAIN (1 ⚡ TOKEN)')
+          this.t('[A]  Neuer Lauf  (1 Token)', '[A]  Run Again  (1 Token)')
         );
       }
 
@@ -671,139 +699,112 @@
     }
 
     drawRunnerScene(ctx) {
-      // Night Floodlit Sky
-      const sky = ctx.createLinearGradient(0, 0, 0, 275);
-      sky.addColorStop(0, '#07070a');
-      sky.addColorStop(1, '#181822');
-      ctx.fillStyle = sky;
-      ctx.fillRect(0, 0, 860, 275);
+      this.drawAlpineBackdrop(ctx, this.runnerDist * 3.2, 260);
 
-      // Floodlight beams
-      ctx.save();
-      const beam1 = ctx.createLinearGradient(120, 0, 260, 280);
-      beam1.addColorStop(0, 'rgba(255,255,255,0.16)');
-      beam1.addColorStop(1, 'rgba(255,255,255,0)');
-      ctx.fillStyle = beam1;
-      ctx.beginPath();
-      ctx.moveTo(90, 0); ctx.lineTo(165, 0); ctx.lineTo(350, 275); ctx.lineTo(20, 275);
-      ctx.fill();
-
-      const beam2 = ctx.createLinearGradient(740, 0, 580, 280);
-      beam2.addColorStop(0, 'rgba(225,0,15,0.14)');
-      beam2.addColorStop(1, 'rgba(225,0,15,0)');
-      ctx.fillStyle = beam2;
-      ctx.beginPath();
-      ctx.moveTo(695, 0); ctx.lineTo(775, 0); ctx.lineTo(840, 275); ctx.lineTo(500, 275);
-      ctx.fill();
-      ctx.restore();
-
-      // Waldstadion Stands & Eintracht Red-Black Fan Banners
-      ctx.fillStyle = '#101015';
-      ctx.fillRect(0, 145, 860, 125);
-      const scrollStand = (this.runnerDist * 2.2) % 80;
-      for (let x = -80; x < 920; x += 40) {
-        ctx.fillStyle = ((Math.floor((x + 80) / 40)) % 2 === 0) ? '#b8000c' : '#18181f';
-        ctx.fillRect(x - scrollStand, 232, 40, 24);
-      }
-      // LED Perimeter Board
-      ctx.fillStyle = '#09090b';
-      ctx.fillRect(0, 254, 860, 24);
-      ctx.fillStyle = '#ffffff';
-      ctx.font = '800 12px "Inter", sans-serif';
+      // Timber & Eintracht Perimeter Barrier
+      ctx.fillStyle = '#13181b';
+      ctx.fillRect(0, 256, 860, 22);
+      ctx.fillStyle = '#e1000f';
+      ctx.fillRect(0, 256, 860, 3);
+      ctx.font = '700 11px "JetBrains Mono", monospace';
       ctx.textAlign = 'left';
-      const boardOffset = (this.runnerDist * 4.5) % 290;
-      for (let x = -290; x < 1150; x += 290) {
+      const boardOffset = (this.runnerDist * 4.5) % 310;
+      for (let x = -310; x < 1170; x += 310) {
         ctx.fillStyle = '#e1000f';
-        ctx.fillRect(x - boardOffset, 256, 10, 20);
-        ctx.fillStyle = '#ffffff';
-        ctx.fillText('CONNOR FC  ·  ADLER-AKADEMIE  ·  VORWÄRTS!', x - boardOffset + 20, 270);
+        ctx.fillRect(x - boardOffset, 261, 8, 13);
+        ctx.fillStyle = '#d6d3cb';
+        ctx.fillText('CONNOR FC  //  HÖHENLAGER 2.962 M', x - boardOffset + 18, 271);
       }
 
-      // Mown Turf Pitch Stripes
+      // Crisp Alpine Pitch Turf
       const turfScroll = (this.runnerDist * 8.5) % 120;
       for (let x = -120; x < 980; x += 60) {
         const even = Math.floor((x + 120) / 60) % 2 === 0;
-        ctx.fillStyle = even ? '#15803d' : '#166534';
+        ctx.fillStyle = even ? '#185a37' : '#144d2f';
         ctx.fillRect(x - turfScroll, 278, 60, 202);
       }
-      // Chalk touchline
-      ctx.fillStyle = 'rgba(255,255,255,0.75)';
-      ctx.fillRect(0, 394, 860, 4);
+      ctx.fillStyle = 'rgba(250, 247, 240, 0.78)';
+      ctx.fillRect(0, 396, 860, 3);
 
-      // Sprint Progress Bar (Top-Left/Right when running)
+      // Elevation Distance Gauge
       if (this.phase === 'runner') {
         const pct = Math.min(1, this.runnerDist / this.runnerTarget);
-        ctx.fillStyle = 'rgba(9,9,11,0.78)';
-        this.roundRect(ctx, 24, 18, 220, 30, 9);
+        ctx.fillStyle = '#13181b';
+        this.roundRect(ctx, 22, 18, 216, 30, 8);
         ctx.fill();
-        ctx.fillStyle = '#e1000f';
-        this.roundRect(ctx, 28, 22, Math.max(12, 212 * pct), 22, 7);
-        ctx.fill();
-        ctx.fillStyle = '#ffffff';
-        ctx.font = '700 12px "Inter", sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillText(this.t(`Sprint zum 16er: ${Math.round(pct * 100)}%`, `Box Sprint: ${Math.round(pct * 100)}%`), 134, 37);
+        ctx.strokeStyle = '#2e3940';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
 
-        // Tap hint bottom right
-        ctx.fillStyle = 'rgba(9,9,11,0.7)';
-        this.roundRect(ctx, 646, 434, 194, 32, 9);
+        ctx.fillStyle = '#e1000f';
+        this.roundRect(ctx, 26, 22, Math.max(12, 208 * pct), 22, 5);
         ctx.fill();
-        ctx.fillStyle = '#f8fafc';
-        ctx.font = '700 12px "Inter", sans-serif';
-        ctx.fillText(this.t('Tippen = Sprung (2× Doppelsprung)', 'Tap = Jump (2× Double Jump)'), 743, 454);
+        ctx.fillStyle = '#faf7f0';
+        ctx.font = '700 12px "JetBrains Mono", monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(`${Math.round(pct * 100)} m / 100 m`, 130, 37);
+
+        ctx.fillStyle = 'rgba(19, 24, 27, 0.85)';
+        this.roundRect(ctx, 636, 434, 204, 30, 8);
+        ctx.fill();
+        ctx.fillStyle = '#faf7f0';
+        ctx.font = '600 12px "Chakra Petch", sans-serif';
+        ctx.fillText(this.t('Tippen = Sprung · 2× = Doppelsprung', 'Tap = Jump · 2× = Double Jump'), 738, 453);
       }
 
-      // Draw Pickups
+      // Vector Pickups (Zero Raw Emojis!)
       for (const pk of this.pickups) {
         const py = pk.y + Math.sin(pk.bob) * 6;
         ctx.save();
         if (pk.kind === 'shot') {
-          ctx.fillStyle = '#0284c7';
-          ctx.beginPath(); ctx.arc(pk.x, py, 17, 0, Math.PI * 2); ctx.fill();
-          ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2.5; ctx.stroke();
-          ctx.fillStyle = '#ffffff';
-          ctx.font = '900 12px "Inter", sans-serif';
+          ctx.fillStyle = '#e1000f';
+          ctx.beginPath(); ctx.arc(pk.x, py, 16, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#faf7f0'; ctx.lineWidth = 2; ctx.stroke();
+          ctx.fillStyle = '#faf7f0';
+          ctx.font = '800 11px "JetBrains Mono", monospace';
           ctx.textAlign = 'center';
-          ctx.fillText('+1⚽', pk.x, py + 4);
+          ctx.fillText('+1S', pk.x, py + 4);
         } else {
           ctx.fillStyle = '#f59e0b';
-          ctx.beginPath(); ctx.arc(pk.x, py, 14, 0, Math.PI * 2); ctx.fill();
-          ctx.strokeStyle = '#fef3c7'; ctx.lineWidth = 2.5; ctx.stroke();
+          ctx.beginPath(); ctx.arc(pk.x, py, 13, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#fef3c7'; ctx.lineWidth = 2; ctx.stroke();
+          // Crisp geometric diamond mark inside coin
           ctx.fillStyle = '#78350f';
-          ctx.font = '900 13px "Inter", sans-serif';
-          ctx.textAlign = 'center';
-          ctx.fillText('★', pk.x, py + 5);
+          ctx.beginPath();
+          ctx.moveTo(pk.x, py - 6);
+          ctx.lineTo(pk.x + 6, py);
+          ctx.lineTo(pk.x, py + 6);
+          ctx.lineTo(pk.x - 6, py);
+          ctx.closePath();
+          ctx.fill();
         }
         ctx.restore();
       }
 
-      // Draw Obstacles
+      // Obstacles
       for (const ob of this.obstacles) {
         ctx.save();
         if (ob.kind === 'tackle') {
-          // Rival defender sliding tackle
           ctx.fillStyle = '#1e3a8a';
-          this.roundRect(ctx, ob.x - 24, ob.y - 24, 48, 20, 8);
+          this.roundRect(ctx, ob.x - 24, ob.y - 24, 48, 20, 7);
           ctx.fill();
-          ctx.fillStyle = '#fde68a';
+          ctx.fillStyle = '#fed7aa';
           ctx.beginPath(); ctx.arc(ob.x + 18, ob.y - 26, 9, 0, Math.PI * 2); ctx.fill();
-          // Boot studs extended left
-          ctx.fillStyle = '#f43f5e';
+          ctx.fillStyle = '#e1000f';
           ctx.fillRect(ob.x - 32, ob.y - 14, 14, 10);
         } else {
-          // Hurdle / High Training Gate
-          ctx.fillStyle = '#facc15';
-          ctx.fillRect(ob.x - 14, ob.y - ob.h, 6, ob.h);
-          ctx.fillRect(ob.x + 8, ob.y - ob.h, 6, ob.h);
+          // Alpine Slalom / Timber Gate Hurdle
+          ctx.fillStyle = '#d6d3cb';
+          ctx.fillRect(ob.x - 14, ob.y - ob.h, 5, ob.h);
+          ctx.fillRect(ob.x + 9, ob.y - ob.h, 5, ob.h);
           ctx.fillStyle = '#e1000f';
-          ctx.fillRect(ob.x - 16, ob.y - ob.h, 32, 12);
-          ctx.fillStyle = '#ffffff';
-          ctx.fillRect(ob.x - 6, ob.y - ob.h, 12, 12);
+          ctx.fillRect(ob.x - 16, ob.y - ob.h, 32, 11);
+          ctx.fillStyle = '#faf7f0';
+          ctx.fillRect(ob.x - 5, ob.y - ob.h, 10, 11);
         }
         ctx.restore();
       }
 
-      // Draw Connor Player Character + Dribbling Ball
       this.drawRunnerPlayer(ctx);
     }
 
@@ -816,13 +817,11 @@
       const stride = p.y < this.groundY - 2 ? 0.9 : Math.sin(p.anim) * 11;
 
       ctx.save();
-      // Shadow on grass
-      ctx.fillStyle = 'rgba(0,0,0,0.28)';
+      ctx.fillStyle = 'rgba(0,0,0,0.3)';
       ctx.beginPath();
       ctx.ellipse(p.x, this.groundY + 3, Math.max(10, 22 - (this.groundY - p.y) * 0.08), 5, 0, 0, Math.PI * 2);
       ctx.fill();
 
-      // Legs & Socks
       ctx.strokeStyle = kit.socks;
       ctx.lineWidth = 7;
       ctx.lineCap = 'round';
@@ -833,12 +832,10 @@
       ctx.lineTo(p.x + 5 + stride, p.y - 4);
       ctx.stroke();
 
-      // Shorts
       ctx.fillStyle = kit.shorts;
       this.roundRect(ctx, p.x - 13, p.y - 33, 26, 13, 4);
       ctx.fill();
 
-      // Striped Eintracht Jersey Torso
       ctx.fillStyle = kit.primary;
       this.roundRect(ctx, p.x - 14, p.y - 58, 28, 27, 6);
       ctx.fill();
@@ -846,67 +843,46 @@
       ctx.fillRect(p.x - 9, p.y - 57, 6, 25);
       ctx.fillRect(p.x + 3, p.y - 57, 6, 25);
 
-      // Head & Hair
       ctx.fillStyle = '#fed7aa';
       ctx.beginPath();
       ctx.arc(p.x + 2, p.y - 69, 11, 0, Math.PI * 2);
       ctx.fill();
-      ctx.fillStyle = '#451a03';
+      ctx.fillStyle = '#3b1d0a';
       ctx.beginPath();
       ctx.arc(p.x, p.y - 73, 10.5, Math.PI * 0.95, Math.PI * 2.05);
       ctx.fill();
 
-      // Football at Connor's feet
       const bx = p.x + 28 + Math.cos(p.anim) * 4;
       const by = Math.min(this.groundY - 9, p.y - 9);
       ctx.fillStyle = ballPal.base;
       ctx.beginPath(); ctx.arc(bx, by, 10, 0, Math.PI * 2); ctx.fill();
-      ctx.strokeStyle = '#09090b'; ctx.lineWidth = 1.6; ctx.stroke();
+      ctx.strokeStyle = '#13181b'; ctx.lineWidth = 1.8; ctx.stroke();
       ctx.fillStyle = ballPal.patch;
       ctx.beginPath(); ctx.arc(bx + 2, by - 2, 3.5, 0, Math.PI * 2); ctx.fill();
       ctx.restore();
     }
 
     drawShootoutScene(ctx) {
-      // Floodlit night stadium behind goal
-      const sky = ctx.createLinearGradient(0, 0, 0, 260);
-      sky.addColorStop(0, '#050508');
-      sky.addColorStop(1, '#181822');
-      ctx.fillStyle = sky;
-      ctx.fillRect(0, 0, 860, 260);
+      this.drawAlpineBackdrop(ctx, 180, 268);
 
-      // Crowd tier with Eintracht red & white flags
-      ctx.fillStyle = '#0f0f15';
-      ctx.fillRect(0, 65, 860, 195);
-      for (let i = 0; i < 64; i++) {
-        const cx = (i * 37) % 860;
-        const cy = 80 + ((i * 23) % 145);
-        ctx.fillStyle = i % 3 === 0 ? '#e1000f' : (i % 3 === 1 ? '#ffffff' : '#27272a');
-        ctx.globalAlpha = 0.35;
-        ctx.fillRect(cx, cy, 8, 5);
-      }
-      ctx.globalAlpha = 1;
-
-      // Advertising hoarding
-      ctx.fillStyle = '#09090b';
-      ctx.fillRect(0, 258, 860, 32);
-      ctx.strokeStyle = '#e1000f';
-      ctx.lineWidth = 2;
-      ctx.beginPath(); ctx.moveTo(0, 258); ctx.lineTo(860, 258); ctx.stroke();
-      ctx.fillStyle = '#ffffff';
-      ctx.font = '800 13px "Inter", sans-serif';
+      // Perimeter Board
+      ctx.fillStyle = '#13181b';
+      ctx.fillRect(0, 262, 860, 28);
+      ctx.fillStyle = '#e1000f';
+      ctx.fillRect(0, 262, 860, 3);
+      ctx.fillStyle = '#faf7f0';
+      ctx.font = '700 12px "JetBrains Mono", monospace';
       ctx.textAlign = 'center';
-      ctx.fillText('CONNOR FC  ·  TORJÄGER-FINALE  ·  ZIEL IN DEN WINKEL!', 430, 279);
+      ctx.fillText('CONNOR FC  //  ADLER-GIPFEL 2.962 M  //  TORJÄGER-FINALE', 430, 281);
 
-      // Perspective Penalty Box Pitch
+      // Alpine Turf Penalty Box
       const grass = ctx.createLinearGradient(0, 290, 0, 480);
-      grass.addColorStop(0, '#166534');
-      grass.addColorStop(1, '#15803d');
+      grass.addColorStop(0, '#144d2f');
+      grass.addColorStop(1, '#185a37');
       ctx.fillStyle = grass;
       ctx.fillRect(0, 290, 860, 190);
 
-      // Penalty area chalk lines
-      ctx.strokeStyle = 'rgba(255,255,255,0.68)';
+      ctx.strokeStyle = 'rgba(250, 247, 240, 0.72)';
       ctx.lineWidth = 3;
       ctx.beginPath();
       ctx.moveTo(0, 304); ctx.lineTo(860, 304);
@@ -914,12 +890,12 @@
       ctx.moveTo(675, 304); ctx.lineTo(770, 480);
       ctx.stroke();
 
-      // Goal Net + Ripple
+      // Goal Net
       const g = this.goalRect;
       ctx.save();
-      ctx.fillStyle = 'rgba(255,255,255,0.06)';
+      ctx.fillStyle = 'rgba(250, 247, 240, 0.06)';
       ctx.fillRect(g.x, g.y, g.w, g.h);
-      ctx.strokeStyle = 'rgba(255,255,255,0.22)';
+      ctx.strokeStyle = 'rgba(250, 247, 240, 0.22)';
       ctx.lineWidth = 1;
       const ripple = Math.sin(this.netRipple * 18) * this.netRipple * 8;
       for (let x = g.x; x <= g.x + g.w; x += 20) {
@@ -935,23 +911,23 @@
         ctx.stroke();
       }
 
-      // Top-Bins x2 Golden Target Ring
+      // Top-Bins Target Ring
       ctx.strokeStyle = '#f59e0b';
-      ctx.lineWidth = 4;
+      ctx.lineWidth = 3.5;
       ctx.setLineDash([7, 5]);
       ctx.beginPath();
       ctx.arc(this.targetRing.x, this.targetRing.y, this.targetRing.r, 0, Math.PI * 2);
       ctx.stroke();
       ctx.setLineDash([]);
-      ctx.fillStyle = 'rgba(245, 158, 11, 0.2)';
+      ctx.fillStyle = 'rgba(245, 158, 11, 0.18)';
       ctx.fill();
       ctx.fillStyle = '#fef3c7';
-      ctx.font = '800 11px "Inter", sans-serif';
+      ctx.font = '700 11px "JetBrains Mono", monospace';
       ctx.textAlign = 'center';
-      ctx.fillText('×2 BONUS', this.targetRing.x, this.targetRing.y + 4);
+      ctx.fillText('×2', this.targetRing.x, this.targetRing.y + 4);
 
-      // Goal Posts & Crossbar
-      ctx.strokeStyle = '#ffffff';
+      // Goal Frame
+      ctx.strokeStyle = '#faf7f0';
       ctx.lineWidth = 10;
       ctx.lineJoin = 'round';
       ctx.beginPath();
@@ -962,13 +938,11 @@
       ctx.stroke();
       ctx.restore();
 
-      // Animated Goalkeeper
       this.drawGoalkeeper(ctx);
 
-      // Active Swipe Aim Guide (before release)
       if (this.swipe.active) {
         ctx.save();
-        ctx.strokeStyle = 'rgba(245, 158, 11, 0.85)';
+        ctx.strokeStyle = 'rgba(225, 0, 15, 0.9)';
         ctx.lineWidth = 4;
         ctx.setLineDash([8, 6]);
         ctx.beginPath();
@@ -978,22 +952,19 @@
         ctx.restore();
       }
 
-      // Penalty Spot & 3D Flying Ball
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = '#faf7f0';
       ctx.beginPath(); ctx.ellipse(430, 428, 7, 3, 0, 0, Math.PI * 2); ctx.fill();
 
       const b = this.shotBall;
       const ballPal = BALL_PALETTES[this.ballId] || BALL_PALETTES['classic'];
       const r = 21 * (1 - b.z * 0.48);
-
-      // Ball ground shadow
       const shadowY = 428 + (304 - 428) * b.z;
+
       ctx.fillStyle = 'rgba(0,0,0,0.32)';
       ctx.beginPath();
       ctx.ellipse(b.x, shadowY, r * 0.9, r * 0.32, 0, 0, Math.PI * 2);
       ctx.fill();
 
-      // Ball body
       ctx.save();
       ctx.shadowColor = ballPal.glow;
       ctx.shadowBlur = 12;
@@ -1002,11 +973,10 @@
       ctx.arc(b.x, b.y, r, 0, Math.PI * 2);
       ctx.fill();
       ctx.shadowBlur = 0;
-      ctx.strokeStyle = '#09090b';
+      ctx.strokeStyle = '#13181b';
       ctx.lineWidth = 2;
       ctx.stroke();
 
-      // Spinning pentagon patches
       const rot = b.z * 10 + b.spin;
       ctx.fillStyle = ballPal.patch;
       for (let i = 0; i < 3; i++) {
@@ -1017,15 +987,17 @@
       }
       ctx.restore();
 
-      // Shots remaining badges bottom-left
       ctx.save();
-      ctx.fillStyle = 'rgba(9,9,11,0.8)';
-      this.roundRect(ctx, 22, 428, 220, 36, 10);
+      ctx.fillStyle = '#13181b';
+      this.roundRect(ctx, 22, 428, 196, 34, 8);
       ctx.fill();
-      ctx.fillStyle = '#ffffff';
-      ctx.font = '700 13px "Inter", sans-serif';
+      ctx.strokeStyle = '#2e3940';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.fillStyle = '#faf7f0';
+      ctx.font = '700 12px "JetBrains Mono", monospace';
       ctx.textAlign = 'left';
-      ctx.fillText(this.t(`Schüsse: ${this.shotsRemaining} / ${this.shotsTotal}`, `Shots: ${this.shotsRemaining} / ${this.shotsTotal}`), 36, 451);
+      ctx.fillText(this.t(`SCHÜSSE: ${this.shotsRemaining}/${this.shotsTotal}`, `SHOTS: ${this.shotsRemaining}/${this.shotsTotal}`), 36, 449);
       ctx.restore();
     }
 
@@ -1033,14 +1005,11 @@
       const k = this.keeper;
       ctx.save();
       ctx.translate(k.x, k.y);
-      if (k.diving) {
-        ctx.rotate(k.diveDir * 0.52);
-      }
-      // Shadow
+      if (k.diving) ctx.rotate(k.diveDir * 0.52);
+
       ctx.fillStyle = 'rgba(0,0,0,0.28)';
       ctx.beginPath(); ctx.ellipse(0, 62, 28, 6, 0, 0, Math.PI * 2); ctx.fill();
 
-      // Legs
       ctx.strokeStyle = '#1e293b';
       ctx.lineWidth = 8;
       ctx.lineCap = 'round';
@@ -1049,26 +1018,23 @@
       ctx.moveTo(10, 20); ctx.lineTo(14, 56);
       ctx.stroke();
 
-      // Rival Keeper Neon Cyan/Blue Jersey
-      ctx.fillStyle = '#0284c7';
+      ctx.fillStyle = '#f59e0b';
       this.roundRect(ctx, -18, -22, 36, 44, 8);
       ctx.fill();
 
-      // Outstretched arms + White Keeper Gloves
-      ctx.strokeStyle = '#0284c7';
+      ctx.strokeStyle = '#f59e0b';
       ctx.lineWidth = 7;
       ctx.beginPath();
       ctx.moveTo(-16, -12); ctx.lineTo(-42, k.diving ? -28 : -4);
       ctx.moveTo(16, -12); ctx.lineTo(42, k.diving ? -28 : -4);
       ctx.stroke();
 
-      ctx.fillStyle = '#ffffff';
+      ctx.fillStyle = '#faf7f0';
       ctx.beginPath();
       ctx.arc(-44, k.diving ? -30 : -4, 9, 0, Math.PI * 2);
       ctx.arc(44, k.diving ? -30 : -4, 9, 0, Math.PI * 2);
       ctx.fill();
 
-      // Head
       ctx.fillStyle = '#fed7aa';
       ctx.beginPath(); ctx.arc(0, -34, 12, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = '#1e293b';
@@ -1078,33 +1044,37 @@
 
     drawOverlayCard(ctx, title, sub, btnLabel) {
       ctx.save();
-      ctx.fillStyle = 'rgba(9, 9, 11, 0.78)';
+      ctx.fillStyle = 'rgba(13, 18, 21, 0.82)';
       ctx.fillRect(0, 0, 860, 480);
 
-      // Card container
-      ctx.fillStyle = '#12131a';
-      this.roundRect(ctx, 150, 105, 560, 275, 22);
+      // Cartridge Modal: Outer R=20, Pad=16 -> Inner Button R=10
+      ctx.fillStyle = '#1a2125';
+      this.roundRect(ctx, 155, 108, 550, 266, 20);
       ctx.fill();
-      ctx.strokeStyle = '#e1000f';
-      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#2e3940';
+      ctx.lineWidth = 2;
       ctx.stroke();
 
-      ctx.fillStyle = '#ffffff';
-      ctx.font = '900 28px -apple-system, BlinkMacSystemFont, "Inter", sans-serif';
+      ctx.fillStyle = '#faf7f0';
+      ctx.font = '700 28px "Chakra Petch", sans-serif';
       ctx.textAlign = 'center';
-      ctx.fillText(title, 430, 172);
+      ctx.fillText(title, 430, 174);
 
-      ctx.fillStyle = '#cbd5e1';
-      ctx.font = '600 15px -apple-system, BlinkMacSystemFont, "Inter", sans-serif';
-      ctx.fillText(sub, 430, 218);
+      ctx.fillStyle = '#9fb0b9';
+      ctx.font = '500 14px "Chakra Petch", sans-serif';
+      ctx.fillText(sub, 430, 216);
 
-      // Action CTA Button
-      ctx.fillStyle = '#e1000f';
-      this.roundRect(ctx, 265, 278, 330, 58, 14);
+      // Physical Switch [A] Button with 4px dark bottom bezel
+      ctx.fillStyle = '#99000a';
+      this.roundRect(ctx, 255, 282, 350, 56, 12);
       ctx.fill();
+      ctx.fillStyle = '#e1000f';
+      this.roundRect(ctx, 255, 278, 350, 54, 12);
+      ctx.fill();
+
       ctx.fillStyle = '#ffffff';
-      ctx.font = '800 17px -apple-system, BlinkMacSystemFont, "Inter", sans-serif';
-      ctx.fillText(btnLabel, 430, 313);
+      ctx.font = '700 17px "Chakra Petch", sans-serif';
+      ctx.fillText(btnLabel, 430, 311);
       ctx.restore();
     }
 
