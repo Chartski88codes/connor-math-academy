@@ -1,10 +1,13 @@
-const CACHE_NAME = 'connor-fc-v5-alpine-strikers-3d';
+const CACHE_NAME = 'connor-fc-v6-cel-glb-bloom';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './play.html',
   './js/three.min.js',
+  './js/three-addons.js',
   './js/arcade-game.js',
   './manifest.webmanifest',
+  './assets/models/athlete.glb',
   './assets/connor-fc-crest.svg',
   './assets/alpine-trail-map.jpg',
   './assets/alpine-arcade-backdrop.jpg',

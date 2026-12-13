@@ -741,6 +741,7 @@
   </main>
 
   <script src="js/three.min.js"></script>
+  <script src="js/three-addons.js"></script>
   <script src="js/arcade-game.js"></script>
 
   <script>
@@ -1936,6 +1937,61 @@
         renderDrillsView();
       }
 
+      function parseUnitToyModel(drill) {
+        // Parse e.g. "315,28 m", "17,05 km", "1,5 h"
+        const m = String(drill.given || '').trim().match(/^(\d+),(\d+)\s+([a-zA-Z]+)$/);
+        if (!m) return null;
+        const intPart = m[1];
+        const decPart = m[2];
+        const unit = m[3];
+        if (unit === 'h' || unit === 'min') {
+          const targetUnit = unit === 'h' ? 'min' : 's';
+          return { kind: 'clock60', intPart, decPart, oldUnit: unit, targetUnit };
+        }
+        const ladders = {
+          km: ['km', '(100 m)', '(10 m)', 'm', 'dm', 'cm'],
+          m: ['m', 'dm', 'cm', 'mm'],
+          cm: ['cm', 'mm'],
+          kg: ['kg', '(100 g)', '(10 g)', 'g'],
+          g: ['g', '(100 mg)', '(10 mg)', 'mg']
+        };
+        const ladder = ladders[unit];
+        if (!ladder) return null;
+        return {
+          kind: 'decimalGear',
+          digits: (intPart + decPart).split(''),
+          initCommaPos: intPart.length,
+          maxShift: ladder.length - 1,
+          ladder
+        };
+      }
+
+      function parseOrderCableToy(expr) {
+        const s = String(expr || '').trim();
+        // Pattern A: L − (A + B · C)
+        let m = s.match(/^(\d+)\s*[−-]\s*\(\s*(\d+)\s*\+\s*(\d+)\s*·\s*(\d+)\s*\)$/);
+        if (m) {
+          const L = Number(m[1]), A = Number(m[2]), B = Number(m[3]), C = Number(m[4]);
+          return {
+            pattern: 'A', L, A, B, C,
+            step1Line: `= ${L} − (${A} + ${B * C})`,
+            step2Line: `= ${L} − ${A + B * C}`
+          };
+        }
+        // Pattern B: (A − B : C) · D
+        m = s.match(/^\(\s*(\d+)\s*[−-]\s*(\d+)\s*:\s*(\d+)\s*\)\s*·\s*(\d+)$/);
+        if (m) {
+          const A = Number(m[1]), B = Number(m[2]), C = Number(m[3]), D = Number(m[4]);
+          const q = Math.round(B / C);
+          return {
+            pattern: 'B', A, B, C, D, q,
+            step1Line: `= (${A} − ${q}) · ${D}`,
+            step2Line: `= ${A - q} · ${D}`
+          };
+        }
+        return null;
+      }
+
       function prepareDrillRuntime(drill) {
         runtime.currentDrill = drill;
         runtime.drillSolvedLocked = false;
@@ -1945,6 +2001,11 @@
         runtime.selectedChoiceId = '';
         runtime.slotValues = {};
         runtime.carries = {};
+        runtime.commaShift = 0;
+        runtime.clockAccum = 0;
+        runtime.borrowedInto = {};
+        runtime.cableStage = 0; // 0 = initial, 1 = mult/div collapsed, 2 = bracket collapsed
+        runtime.cableWarn = '';
 
         if (drill.type === 'unit') {
           runtime.activeSlotId = 'unitNum';
@@ -2105,14 +2166,86 @@
         const drill = runtime.currentDrill;
         const promptTxt = bi(drill.prompt, drill.promptEn || drill.prompt);
         const ulClass = runtime.underlined ? 'double-underline' : '';
+        const showToys = state.drillMode === 'training';
 
         if (drill.type === 'unit') {
           const val = runtime.slotValues.unitNum || '';
           const unitDisp = runtime.selectedUnit || bi('Einheit', 'Unit');
+          let toyHtml = '';
+          const toyModel = showToys ? parseUnitToyModel(drill) : null;
+
+          if (toyModel && toyModel.kind === 'decimalGear') {
+            const shift = runtime.commaShift || 0;
+            const commaIdx = toyModel.initCommaPos + shift;
+            const totalLen = Math.max(toyModel.digits.length, commaIdx);
+            const padded = toyModel.digits.slice();
+            while (padded.length < totalLen) padded.push('0');
+
+            let tilesHtml = '';
+            for (let i = 0; i < padded.length; i++) {
+              const isAddedZero = i >= toyModel.digits.length;
+              tilesHtml += `<span class="w-8 h-10 rounded-[6px] border-2 ${isAddedZero ? 'bg-[#fef3c7] border-[#d97706] text-[#92400e]' : 'bg-white border-[#162e26] text-[#162e26]'} font-extrabold mono-math text-lg inline-flex items-center justify-center">${padded[i]}</span>`;
+              if (i + 1 === commaIdx && commaIdx < padded.length) {
+                tilesHtml += `<span class="px-1.5 h-10 rounded-[6px] bg-[#d90429] text-white font-black mono-math text-xl inline-flex items-center justify-center">,</span>`;
+              }
+            }
+            const curUnitLabel = toyModel.ladder[shift];
+            const isCleanValidUnit = commaIdx >= padded.length && !curUnitLabel.startsWith('(') && shift > 0;
+            const shiftedNumberStr = padded.join('').replace(/^0+(?=\d)/, '');
+
+            toyHtml = `
+              <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#162e26] space-y-2.5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs font-black text-[#1b4332]">${bi('Komma-Zahnrad (Schiebe das Komma nach rechts!)', 'Comma-Gear Slider (Slide the comma right!)')}</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-[#162e26] text-[#fef3c7] text-xs font-extrabold mono-math">· ${Math.pow(10, shift)}</span>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-1.5 py-1">
+                  ${tilesHtml}
+                  <span class="ml-1.5 px-3 h-10 rounded-[8px] ${curUnitLabel.startsWith('(') ? 'bg-[#cfc3ab] text-[#496359]' : 'bg-[#1b4332] text-[#faf5e8]'} font-extrabold mono-math text-sm inline-flex items-center">${escapeHtml(curUnitLabel)}</span>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-2 flex-1 min-w-[180px]">
+                    <button type="button" id="gearLeftBtn" class="min-h-[36px] px-2.5 rounded-[8px] bg-white border-2 border-[#162e26] text-xs font-extrabold mono-math">:10</button>
+                    <input id="gearRangeSlider" type="range" min="0" max="${toyModel.maxShift}" value="${shift}" aria-label="Komma verschieben" class="flex-1 accent-[#d90429]" />
+                    <button type="button" id="gearRightBtn" class="min-h-[36px] px-2.5 rounded-[8px] bg-white border-2 border-[#162e26] text-xs font-extrabold mono-math">·10</button>
+                  </div>
+                  ${isCleanValidUnit ? `
+                    <button type="button" id="gearApplyBtn" data-num="${escapeHtml(shiftedNumberStr)}" data-unit="${escapeHtml(curUnitLabel)}" class="min-h-[36px] px-3 rounded-[8px] bg-[#15803d] text-white border-2 border-[#162e26] text-xs font-extrabold">
+                      ${bi('Ins Heft übernehmen', 'Copy to Notebook')}
+                    </button>
+                  ` : ''}
+                </div>
+              </div>
+            `;
+          } else if (toyModel && toyModel.kind === 'clock60') {
+            const acc = runtime.clockAccum || 0;
+            const sweepDeg = Math.min(360, (acc / 60) * 360);
+            toyHtml = `
+              <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#162e26] flex flex-wrap items-center justify-between gap-3">
+                <div class="space-y-1">
+                  <div class="text-xs font-black text-[#d90429]">${bi('60er-Zeit-Uhrwerk (Achtung: 1 Einheit = 60, nicht 1000!)', '60-Unit Pocket Watch (1 unit = 60, never 1000!)')}</div>
+                  <div class="text-sm font-extrabold mono-math text-[#162e26]">${bi('Gesammelt:', 'Total:')} ${acc} ${escapeHtml(toyModel.targetUnit)}</div>
+                </div>
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <button type="button" id="clockAdd60Btn" class="min-h-[36px] px-3 rounded-[8px] bg-white border-2 border-[#162e26] text-xs font-extrabold mono-math">+1 ${escapeHtml(toyModel.oldUnit)} (+60)</button>
+                  <button type="button" id="clockAdd30Btn" class="min-h-[36px] px-3 rounded-[8px] bg-white border-2 border-[#162e26] text-xs font-extrabold mono-math">+0,5 ${escapeHtml(toyModel.oldUnit)} (+30)</button>
+                  <button type="button" id="clockResetBtn" class="min-h-[36px] px-2.5 rounded-[8px] bg-[#e6dcc8] border-2 border-[#162e26] text-xs font-bold">0</button>
+                  ${acc > 0 ? `
+                    <button type="button" id="clockApplyBtn" data-num="${acc}" data-unit="${escapeHtml(toyModel.targetUnit)}" class="min-h-[36px] px-3 rounded-[8px] bg-[#15803d] text-white border-2 border-[#162e26] text-xs font-extrabold">
+                      ${bi('Übernehmen', 'Apply')} (${sweepDeg >= 360 ? '60+' : acc})
+                    </button>` : ''}
+                </div>
+              </div>
+            `;
+          }
+
           ws.innerHTML = `
-            <div class="space-y-5">
+            <div class="space-y-4">
               <p class="text-sm sm:text-base font-extrabold text-[#162e26] max-w-prose">${escapeHtml(promptTxt)}</p>
-              <div class="p-5 rounded-[12px] bg-[#faf5e8] border-2 border-[#cfc3ab] flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+              ${toyHtml}
+              <div class="p-4 rounded-[12px] bg-[#faf5e8] border-2 border-[#cfc3ab] flex flex-wrap items-center justify-center gap-3 sm:gap-4">
                 <span class="text-2xl sm:text-3xl font-extrabold mono-math text-[#162e26]">${escapeHtml(drill.given)}</span>
                 <span class="text-2xl font-bold mono-math text-[#496359]">=</span>
                 <div class="inline-flex items-center gap-2 ${ulClass}">
@@ -2126,40 +2259,101 @@
               </div>
             </div>
           `;
+
+          if (toyModel && toyModel.kind === 'decimalGear') {
+            const setShift = (nextS) => {
+              playSound('tap');
+              runtime.commaShift = Math.max(0, Math.min(toyModel.maxShift, nextS));
+              renderActiveDrillWorkspace();
+            };
+            const lBtn = document.getElementById('gearLeftBtn');
+            const rBtn = document.getElementById('gearRightBtn');
+            const slider = document.getElementById('gearRangeSlider');
+            const applyB = document.getElementById('gearApplyBtn');
+            if (lBtn) lBtn.addEventListener('click', () => setShift((runtime.commaShift || 0) - 1));
+            if (rBtn) rBtn.addEventListener('click', () => setShift((runtime.commaShift || 0) + 1));
+            if (slider) slider.addEventListener('input', (e) => setShift(Number(e.target.value)));
+            if (applyB) {
+              applyB.addEventListener('click', () => {
+                playSound('ruler');
+                runtime.slotValues.unitNum = applyB.getAttribute('data-num');
+                runtime.selectedUnit = applyB.getAttribute('data-unit');
+                renderActiveDrillWorkspace();
+                renderKeypadContext();
+              });
+            }
+          } else if (toyModel && toyModel.kind === 'clock60') {
+            const b60 = document.getElementById('clockAdd60Btn');
+            const b30 = document.getElementById('clockAdd30Btn');
+            const b0 = document.getElementById('clockResetBtn');
+            const app = document.getElementById('clockApplyBtn');
+            if (b60) b60.addEventListener('click', () => { playSound('tap'); runtime.clockAccum = (runtime.clockAccum || 0) + 60; renderActiveDrillWorkspace(); });
+            if (b30) b30.addEventListener('click', () => { playSound('tap'); runtime.clockAccum = (runtime.clockAccum || 0) + 30; renderActiveDrillWorkspace(); });
+            if (b0) b0.addEventListener('click', () => { playSound('tap'); runtime.clockAccum = 0; renderActiveDrillWorkspace(); });
+            if (app) {
+              app.addEventListener('click', () => {
+                playSound('ruler');
+                runtime.slotValues.unitNum = app.getAttribute('data-num');
+                runtime.selectedUnit = app.getAttribute('data-unit');
+                renderActiveDrillWorkspace();
+                renderKeypadContext();
+              });
+            }
+          }
         } else if (drill.type === 'subtraction') {
           const len = drill.topDigits.length;
-          let topRow = '<div class="w-11 h-11"></div>';
-          let botRow = '<div class="w-11 h-11 flex items-center justify-center font-extrabold text-xl text-[#d90429] mono-math">−</div>';
+          let crateRow = `<div class="w-11 h-8 flex items-center justify-center text-[10px] font-extrabold text-[#1b4332]">${showToys ? '10er' : ''}</div>`;
+          let topRow = '<div class="w-11 h-12"></div>';
+          let botRow = '<div class="w-11 h-12 flex items-center justify-center font-extrabold text-xl text-[#d90429] mono-math">−</div>';
           let carryRow = `<div class="w-11 h-9 flex items-center justify-center text-[11px] font-extrabold text-[#92400e]">${bi('Üb.', 'Car.')}</div>`;
           let ansRow = '<div class="w-11 h-12 flex items-center justify-center font-bold text-lg text-[#496359] mono-math">=</div>';
 
           for (let i = 0; i < len; i++) {
-            topRow += `<div class="w-12 h-12 rounded-[7px] bg-[#faf5e8] border border-[#cfc3ab] flex items-center justify-center text-2xl font-extrabold mono-math">${drill.topDigits[i]}</div>`;
-            botRow += `<div class="w-12 h-12 rounded-[7px] bg-[#faf5e8] border border-[#cfc3ab] flex items-center justify-center text-2xl font-extrabold mono-math">${drill.botDigits[i]}</div>`;
+            // Toy 2: +10 Supply Crate Unpacker for columns 1..len-1 (Ones & Tens)!
+            if (showToys && i > 0) {
+              const unpacked = !!runtime.borrowedInto[i];
+              crateRow += `
+                <button type="button" data-crate="${i}" class="w-13 px-1.5 min-h-[32px] rounded-[6px] border-2 text-[10px] font-extrabold mono-math transition ${unpacked ? 'bg-[#d90429] border-[#162e26] text-white' : 'bg-[#efe7d6] border-[#162e26] text-[#162e26] hover:bg-[#fef3c7]'}" title="10er-Kiste borgen">
+                  ${unpacked ? '+10 OK' : '+10?'}
+                </button>`;
+            } else {
+              crateRow += '<div class="w-13 h-8"></div>';
+            }
+
+            const boostedTop = runtime.borrowedInto[i] ? (drill.topDigits[i] + 10) : drill.topDigits[i];
+            topRow += `
+              <div class="w-13 min-w-[52px] h-12 rounded-[7px] border-2 ${runtime.borrowedInto[i] ? 'bg-[#fff1f2] border-[#d90429] text-[#d90429]' : 'bg-[#faf5e8] border-[#cfc3ab] text-[#162e26]'} flex items-center justify-center text-xl sm:text-2xl font-extrabold mono-math">
+                ${boostedTop}
+              </div>`;
+
+            const carryAdded = (showToys && i < len - 1 && runtime.carries[i]) ? `<span class="text-[11px] text-[#92400e] ml-0.5">+1</span>` : '';
+            botRow += `<div class="w-13 min-w-[52px] h-12 rounded-[7px] bg-[#faf5e8] border border-[#cfc3ab] flex items-center justify-center text-2xl font-extrabold mono-math">${drill.botDigits[i]}${carryAdded}</div>`;
 
             if (i < len - 1) {
               const cOn = !!runtime.carries[i];
               carryRow += `
-                <button type="button" data-carry="${i}" class="w-12 min-h-[38px] rounded-[7px] border-2 text-xs font-extrabold mono-math transition ${cOn ? 'bg-[#f59e0b] border-[#162e26] text-[#162e26]' : 'bg-[#faf5e8] border-dashed border-[#b5a88e] text-[#7a6f5a] hover:border-[#162e26]'}">
+                <button type="button" data-carry="${i}" class="w-13 min-w-[52px] min-h-[38px] rounded-[7px] border-2 text-xs font-extrabold mono-math transition ${cOn ? 'bg-[#f59e0b] border-[#162e26] text-[#162e26]' : 'bg-[#faf5e8] border-dashed border-[#b5a88e] text-[#7a6f5a] hover:border-[#162e26]'}">
                   ${cOn ? '1' : '+1'}
                 </button>`;
             } else {
-              carryRow += '<div class="w-12 h-9"></div>';
+              carryRow += '<div class="w-13 min-w-[52px] h-9"></div>';
             }
 
             const slotId = 'sub_' + i;
             const dVal = runtime.slotValues[slotId] || '';
             ansRow += `
-              <button type="button" data-slot="${slotId}" class="math-slot w-12 min-h-[50px] text-2xl font-extrabold mono-math flex items-center justify-center ${runtime.activeSlotId === slotId ? 'math-slot-active' : ''}">
+              <button type="button" data-slot="${slotId}" class="math-slot w-13 min-w-[52px] min-h-[50px] text-2xl font-extrabold mono-math flex items-center justify-center ${runtime.activeSlotId === slotId ? 'math-slot-active' : ''}">
                 ${dVal ? escapeHtml(dVal) : '<span class="text-[#c5beb0]">·</span>'}
               </button>`;
           }
 
           ws.innerHTML = `
-            <div class="space-y-4">
+            <div class="space-y-3.5">
               <p class="text-sm sm:text-base font-extrabold text-[#162e26] max-w-prose">${escapeHtml(promptTxt)}</p>
+              ${showToys ? `<div class="text-xs font-bold text-[#496359]">${bi('10er-Kiste: Wenn oben die kleinere Zahl steht, tippe +10? über der Spalte — sie borgt 10 und setzt automatisch den Übertrag (+1) links!', '10-Crate Splitter: Whenever top < bottom, tap +10? above that column to unpack +10 and auto-stamp the +1 carry on the left!')}</div>` : ''}
               <div class="flex justify-center">
                 <div class="inline-block p-4 rounded-[12px] bg-white border-2 border-[#cfc3ab] space-y-1.5">
+                  ${showToys ? `<div class="flex items-center gap-2">${crateRow}</div>` : ''}
                   <div class="flex items-center gap-2">${topRow}</div>
                   <div class="flex items-center gap-2">${botRow}</div>
                   <div class="flex items-center gap-2">${carryRow}</div>
@@ -2169,6 +2363,18 @@
               </div>
             </div>
           `;
+
+          ws.querySelectorAll('[data-crate]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              playSound('ruler');
+              const colIdx = Number(btn.getAttribute('data-crate'));
+              const nextState = !runtime.borrowedInto[colIdx];
+              runtime.borrowedInto[colIdx] = nextState;
+              // Unpacking 10 into colIdx automatically stamps/clears the +1 Übertrag in colIdx - 1!
+              if (colIdx - 1 >= 0) runtime.carries[colIdx - 1] = nextState;
+              renderActiveDrillWorkspace();
+            });
+          });
 
           ws.querySelectorAll('[data-carry]').forEach((btn) => {
             btn.addEventListener('click', () => {
@@ -2204,6 +2410,63 @@
           });
         } else if (drill.type === 'order') {
           const hasFinalInput = typeof drill.finalAnswer === 'string' && drill.finalAnswer.length > 0;
+          const cableToy = showToys ? parseOrderCableToy(drill.expression) : null;
+          let cableHtml = '';
+
+          if (cableToy) {
+            const stg = runtime.cableStage || 0;
+            let liveExprRow = '';
+            if (cableToy.pattern === 'A') {
+              if (stg === 0) {
+                liveExprRow = `
+                  <span>${cableToy.L} − ( ${cableToy.A}</span>
+                  <button type="button" data-cable-op="wrong_strich" class="px-2.5 py-1 rounded-[7px] bg-[#faf5e8] hover:bg-[#fee2e2] text-[#162e26] border-2 border-[#162e26] font-black">+</button>
+                  <span>${cableToy.B}</span>
+                  <button type="button" data-cable-op="punkt" class="px-2.5 py-1 rounded-[7px] bg-[#f59e0b] hover:brightness-105 text-[#162e26] border-2 border-[#162e26] font-black">·</button>
+                  <span>${cableToy.C} )</span>
+                `;
+              } else if (stg === 1) {
+                liveExprRow = `
+                  <span>= ${cableToy.L} − ( ${cableToy.A}</span>
+                  <button type="button" data-cable-op="klammer_done" class="px-2.5 py-1 rounded-[7px] bg-[#f59e0b] hover:brightness-105 text-[#162e26] border-2 border-[#162e26] font-black">+</button>
+                  <span class="px-2 py-0.5 rounded bg-[#dcfce7] text-[#15803d]">${cableToy.B * cableToy.C}</span>
+                  <span>)</span>
+                `;
+              } else {
+                liveExprRow = `<span class="text-[#15803d]">${escapeHtml(cableToy.step1Line)}  ${escapeHtml(cableToy.step2Line)}</span>`;
+              }
+            } else {
+              if (stg === 0) {
+                liveExprRow = `
+                  <span>( ${cableToy.A}</span>
+                  <button type="button" data-cable-op="wrong_strich" class="px-2.5 py-1 rounded-[7px] bg-[#faf5e8] hover:bg-[#fee2e2] text-[#162e26] border-2 border-[#162e26] font-black">−</button>
+                  <span>${cableToy.B}</span>
+                  <button type="button" data-cable-op="punkt" class="px-2.5 py-1 rounded-[7px] bg-[#f59e0b] hover:brightness-105 text-[#162e26] border-2 border-[#162e26] font-black">:</button>
+                  <span>${cableToy.C} ) · ${cableToy.D}</span>
+                `;
+              } else if (stg === 1) {
+                liveExprRow = `
+                  <span>= ( ${cableToy.A}</span>
+                  <button type="button" data-cable-op="klammer_done" class="px-2.5 py-1 rounded-[7px] bg-[#f59e0b] hover:brightness-105 text-[#162e26] border-2 border-[#162e26] font-black">−</button>
+                  <span class="px-2 py-0.5 rounded bg-[#dcfce7] text-[#15803d]">${cableToy.q}</span>
+                  <span>) · ${cableToy.D}</span>
+                `;
+              } else {
+                liveExprRow = `<span class="text-[#15803d]">${escapeHtml(cableToy.step1Line)}  ${escapeHtml(cableToy.step2Line)}</span>`;
+              }
+            }
+
+            cableHtml = `
+              <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#162e26] space-y-2">
+                <div class="text-xs font-black text-[#1b4332]">${bi('Seilbahn-Schalter: Tippe das Rechenzeichen an, das ZUERST gelöst werden muss (ganze Zeile bleibt dran — kein FS!):', 'Cable-Car Switch: Tap the operator that MUST execute first (carries the whole line — zero FS!):')}</div>
+                <div class="flex flex-wrap items-center justify-center gap-2 mono-math text-lg font-extrabold text-[#162e26] py-1">
+                  ${liveExprRow}
+                </div>
+                ${runtime.cableWarn ? `<div class="text-xs font-extrabold text-[#d90429] text-center">${escapeHtml(runtime.cableWarn)}</div>` : ''}
+              </div>
+            `;
+          }
+
           let optsHtml = '';
           drill.options.forEach((opt) => {
             const picked = runtime.selectedChoiceId === opt.id;
@@ -2217,11 +2480,9 @@
 
           const finVal = runtime.slotValues.orderFinal || '';
           ws.innerHTML = `
-            <div class="space-y-4">
+            <div class="space-y-3.5">
               <p class="text-sm sm:text-base font-extrabold text-[#162e26] max-w-prose">${escapeHtml(promptTxt)}</p>
-              <div class="p-3.5 rounded-[10px] bg-[#162e26] text-[#fef3c7] mono-math text-xl sm:text-2xl font-extrabold text-center">
-                ${escapeHtml(drill.expression || '')}
-              </div>
+              ${cableHtml || `<div class="p-3.5 rounded-[10px] bg-[#162e26] text-[#fef3c7] mono-math text-xl sm:text-2xl font-extrabold text-center">${escapeHtml(drill.expression || '')}</div>`}
               <div class="space-y-2">${optsHtml}</div>
               ${hasFinalInput ? `
                 <div class="p-3.5 rounded-[10px] bg-[#faf5e8] border-2 border-[#cfc3ab] flex flex-wrap items-center justify-between gap-3">
@@ -2236,6 +2497,29 @@
               ` : ''}
             </div>
           `;
+
+          ws.querySelectorAll('[data-cable-op]').forEach((opBtn) => {
+            opBtn.addEventListener('click', () => {
+              const op = opBtn.getAttribute('data-cable-op');
+              if (op === 'wrong_strich') {
+                playSound('whistle');
+                runtime.cableWarn = bi('Stopp! Auch IN der Klammer gilt Punkt vor Strich (· und : zuerst)!', 'Hold on! Inside brackets, · and : come BEFORE + and −!');
+              } else if (op === 'punkt') {
+                playSound('ruler');
+                runtime.cableWarn = '';
+                runtime.cableStage = 1;
+                // Automatically select the matching valid complete Step 1 option!
+                const correctOpt = drill.options.find((o) => o.correct);
+                if (correctOpt) runtime.selectedChoiceId = correctOpt.id;
+              } else if (op === 'klammer_done') {
+                playSound('coin');
+                runtime.cableWarn = '';
+                runtime.cableStage = 2;
+              }
+              renderActiveDrillWorkspace();
+            });
+          });
+
           ws.querySelectorAll('[data-choice]').forEach((btn) => {
             btn.addEventListener('click', () => {
               playSound('tap');
