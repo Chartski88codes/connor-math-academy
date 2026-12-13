@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connor FC — Interactive Design System Board</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Chakra+Petch:wght@600;700&family=Fredoka:wght@600;700&family=JetBrains+Mono:wght@700;800&display=swap');
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body { background: #111315; color: #f4f4f5; font-family: 'Archivo', -apple-system, sans-serif; }
+    .font-pop { font-family: 'Fredoka', sans-serif; }
+    .font-alpine { font-family: 'Archivo', sans-serif; }
+    .font-hud { font-family: 'Chakra Petch', sans-serif; }
+    .font-math { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+
+    .pop-btn {
+      border: 3px solid #141416;
+      box-shadow: 0 5px 0 #141416;
+      transition: transform 70ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 70ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .pop-btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #141416; }
+
+    .alpine-btn {
+      border: 2.5px solid #162e26;
+      box-shadow: 0 4px 0 #162e26;
+      transition: transform 80ms cubic-bezier(0.23, 1, 0.32, 1), box-shadow 80ms cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .alpine-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 #162e26; }
+
+    .hud-btn { transition: transform 80ms cubic-bezier(0.23, 1, 0.32, 1); }
+    .hud-btn:active { transform: scale(0.96); }
+
+    .heft-mini {
+      background-image:
+        linear-gradient(to right, rgba(20, 20, 22, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(20, 20, 22, 0.08) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+  </style>
+</head>
+<body class="p-3 sm:p-6 min-h-screen">
+  <div class="max-w-5xl mx-auto space-y-5">
+
+    <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 sm:p-5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h1 class="text-lg sm:text-xl font-black tracking-tight text-white">Connor FC — Visual Design System Explorer</h1>
+          <p class="text-xs sm:text-sm text-zinc-400">Tap each direction below to test its palette, typography, physical buttons, and iPad screen architecture.</p>
+        </div>
+        <img src="assets/connor-fc-crest.svg" alt="Connor FC" class="w-10 h-10 rounded-xl" />
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" id="dirTabs">
+        <button type="button" data-dir="pop" class="dir-tab text-left p-3.5 rounded-xl border-2 transition">
+          <div class="text-sm font-black">1 · Switch Joy-Con Pop</div>
+          <div class="text-xs opacity-75 mt-0.5">Bright chalk stage, chunky 3px ink borders, Left Red / Right Charcoal Joy-Con rails</div>
+        </button>
+        <button type="button" data-dir="alpine" class="dir-tab text-left p-3.5 rounded-xl border-2 transition">
+          <div class="text-sm font-black">2 · Alpine Expedition</div>
+          <div class="text-xs opacity-75 mt-0.5">Warm Alpenglow sunset mountains, forest spruce, tactile field-journal &amp; trail stamps</div>
+        </button>
+        <button type="button" data-dir="hud" class="dir-tab text-left p-3.5 rounded-xl border-2 transition">
+          <div class="text-sm font-black">3 · Full-Screen Game HUD</div>
+          <div class="text-xs opacity-75 mt-0.5">Zero webpage chrome — 100% full-bleed mountain pitch + floating Switch HUD</div>
+        </button>
+      </div>
+    </div>
+
+    <div id="specimenMount"></div>
+  </div>
+
+  <script>
+    (function () {
+      const DIRECTIONS = {
+        pop: {
+          name: 'Direction 1 — "Switch Joy-Con Pop" (Nintendo First-Party × Eintracht Kit)',
+          fonts: 'Fredoka (Playful First-Party Nintendo Display) + JetBrains Mono (Tabular Math)',
+          rationale: 'Zero dark-mode SaaS gray! Framed like an actual docked Nintendo Switch: Left Neon-Crimson Joy-Con navigation rail, bright warm-chalk center playfield with thick 3px black ink borders and 5px hard comic/console drop-shadows, and a tactile Right Charcoal Joy-Con physical number pad.',
+          tokens: [
+            { name: 'Stage Chalk', hex: '#F3F0E8', fg: '#141416', role: 'Bright daylight play canvas' },
+            { name: 'Cartridge White', hex: '#FFFFFF', fg: '#141416', role: 'Cards with 3px ink outline' },
+            { name: 'Joy-Con / SGE Red', hex: '#E60012', fg: '#FFFFFF', role: 'Left Joy-Con rail & [A] CTA' },
+            { name: 'Grip Charcoal', hex: '#18191C', fg: '#FFFFFF', role: 'Right Joy-Con pad & 5px shadow' },
+            { name: 'Alpine Pine', hex: '#15803D', fg: '#FFFFFF', role: 'Summit flags & cleared badges' },
+            { name: 'Star Gold', hex: '#F59E0B', fg: '#141416', role: 'Play tokens & reward coins' }
+          ],
+          renderMockup: function () {
+            return `
+              <div class="font-pop rounded-[28px] p-3.5 sm:p-5 border-[3.5px] border-[#141416]" style="background:#F3F0E8; color:#141416; box-shadow: 0 8px 0 #141416;">
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-3.5 items-stretch">
+
+                  <!-- Left Joy-Con Crimson Rail -->
+                  <div class="md:col-span-2 rounded-[22px] p-3 flex md:flex-col justify-between gap-2 border-[3px] border-[#141416]" style="background:#E60012; color:#FFFFFF; box-shadow: 0 5px 0 #141416;">
+                    <div class="flex items-center gap-2">
+                      <img src="assets/connor-fc-crest.svg" class="w-8 h-8 rounded-lg border-2 border-white" alt="" />
+                      <span class="font-bold text-sm">CFC</span>
+                    </div>
+                    <div class="flex md:flex-col gap-1.5 flex-1 justify-center">
+                      <button type="button" class="pop-btn px-3 py-2 rounded-xl bg-white text-[#141416] font-bold text-xs text-left">Bergpfad</button>
+                      <button type="button" class="px-3 py-2 rounded-xl bg-[#b8000e] text-white font-semibold text-xs text-left">Training</button>
+                      <button type="button" class="px-3 py-2 rounded-xl bg-[#b8000e] text-white font-semibold text-xs text-left">Arcade</button>
+                      <button type="button" class="px-3 py-2 rounded-xl bg-[#b8000e] text-white font-semibold text-xs text-left">Kabine</button>
+                    </div>
+                    <div class="font-math text-xs font-extrabold bg-[#141416] text-[#F59E0B] px-2.5 py-1.5 rounded-xl text-center">3 TOK</div>
+                  </div>
+
+                  <!-- Center Bright Play Stage -->
+                  <div class="md:col-span-6 rounded-[22px] bg-white border-[3px] border-[#141416] p-4 sm:p-5 flex flex-col justify-between gap-4" style="box-shadow: 0 5px 0 #141416;">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="px-3 py-1 rounded-xl bg-[#141416] text-white font-math text-xs font-extrabold">CAMP 01 · 780 M</span>
+                      <span class="px-3 py-1 rounded-xl bg-[#dcfce7] text-[#15803d] border-2 border-[#15803d] text-xs font-bold">TORWART #1</span>
+                    </div>
+
+                    <div class="heft-mini rounded-2xl border-[2.5px] border-[#141416] p-4 space-y-3" style="background-color:#FAF8F2;">
+                      <div class="text-sm font-bold text-[#3f3f46]">Schreibe die Berg-Distanz ohne Komma:</div>
+                      <div class="flex flex-wrap items-center gap-2.5 font-math font-extrabold text-xl sm:text-2xl">
+                        <span>17,05 km =</span>
+                        <span class="px-3.5 py-1.5 rounded-xl bg-[#fff1f2] border-2 border-[#E60012]" style="border-bottom: 4px double #E60012;">17050</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-[#141416] text-white text-lg">m</span>
+                      </div>
+                    </div>
+
+                    <div class="flex items-center gap-2.5">
+                      <button type="button" class="pop-btn px-3.5 py-3 rounded-2xl bg-[#FEF3C7] text-[#141416] text-xs font-bold">Lineal 〓</button>
+                      <button type="button" class="pop-btn flex-1 py-3 px-4 rounded-2xl bg-[#E60012] text-white text-base font-bold flex items-center justify-center gap-2">
+                        <span class="w-6 h-6 rounded-full bg-white text-[#E60012] text-xs font-math font-extrabold inline-flex items-center justify-center">A</span>
+                        Abschluss prüfen!
+                      </button>
+                    </div>
+                  </div>
+
+                  <!-- Right Charcoal Joy-Con Pad -->
+                  <div class="md:col-span-4 rounded-[22px] p-4 border-[3px] border-[#141416] flex flex-col justify-between gap-3" style="background:#1D1E22; color:#FFFFFF; box-shadow: 0 5px 0 #141416;">
+                    <div class="flex gap-1.5">
+                      <button type="button" class="pop-btn flex-1 py-2 rounded-xl bg-white text-[#141416] font-math text-xs font-extrabold">cm</button>
+                      <button type="button" class="pop-btn flex-1 py-2 rounded-xl bg-[#E60012] text-white font-math text-xs font-extrabold">m</button>
+                      <button type="button" class="pop-btn flex-1 py-2 rounded-xl bg-[#2E3036] text-white font-math text-xs font-bold">km</button>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 font-math font-extrabold text-lg">
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">7</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">8</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">9</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">4</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">5</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">6</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">1</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">2</button>
+                      <button type="button" class="pop-btn py-3 rounded-xl bg-[#F3F0E8] text-[#141416]">3</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            `;
+          }
+        },
+
+        alpine: {
+          name: 'Direction 2 — "Alpine Expedition" (Lonely Mountains × Zelda Field Logbook)',
+          fonts: 'Archivo Black/Bold (German Alpine Trail Signage) + JetBrains Mono (Tabular Math)',
+          rationale: 'Warm outdoor adventure world: rich Alpenglow sunset sky over deep Bavarian spruce-pine peaks, warm cream field-journal pages, stamped elevation medallions, and Eintracht Crimson trail blazes.',
+          tokens: [
+            { name: 'Field Parchment', hex: '#FAF5E8', fg: '#162E26', role: 'Warm outdoor field logbook' },
+            { name: 'Contour Sand', hex: '#E6DCC8', fg: '#162E26', role: 'Topo map & secondary pills' },
+            { name: 'Alpine Spruce', hex: '#1B4332', fg: '#FAF5E8', role: 'Pine ridges & timber frames' },
+            { name: 'Alpenglow Sunset', hex: '#E76F51', fg: '#FFFFFF', role: 'Mountain horizon warmth' },
+            { name: 'SGE Trail Blaze', hex: '#D90429', fg: '#FFFFFF', role: 'Primary trail-marker CTA' },
+            { name: 'Summit Brass', hex: '#D97706', fg: '#FFFFFF', role: 'Altitude & coin stamps' }
+          ],
+          renderMockup: function () {
+            return `
+              <div class="font-alpine rounded-[28px] overflow-hidden border-[3.5px] border-[#162E26]" style="background:#FAF5E8; color:#162E26; box-shadow: 0 8px 0 #162E26;">
+                <div class="relative p-4 sm:p-6" style="background: linear-gradient(180deg, #F4A261 0%, #E76F51 52%, #1B4332 100%); color:#FAF5E8;">
+                  <svg viewBox="0 0 800 140" class="w-full h-28 sm:h-36 block rounded-2xl overflow-hidden" preserveAspectRatio="none">
+                    <circle cx="620" cy="44" r="30" fill="#FEF3C7" opacity="0.9"/>
+                    <polygon points="0,140 0,82 125,28 245,88 395,16 520,82 665,22 800,76 800,140" fill="#2D6A4F" opacity="0.88"/>
+                    <polygon points="0,140 90,66 215,112 355,46 495,104 635,50 800,115 800,140" fill="#1B4332"/>
+                    <path d="M 85 124 Q 210 98, 355 62 T 635 54" fill="none" stroke="#FAF5E8" stroke-width="3.5" stroke-dasharray="8 6"/>
+                    <circle cx="85" cy="124" r="9" fill="#22C55E" stroke="#FAF5E8" stroke-width="2.5"/>
+                    <circle cx="355" cy="62" r="11" fill="#D90429" stroke="#FAF5E8" stroke-width="3"/>
+                    <circle cx="635" cy="54" r="9" fill="#FAF5E8" opacity="0.7"/>
+                  </svg>
+                  <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs font-extrabold tracking-wide">
+                    <span>CONNOR FC · EXPEDITION ZUGSPITZE (2.962 M)</span>
+                    <span class="px-3 py-1 rounded-full bg-[#162E26] text-[#FEF3C7] font-math">CAMP 03 / 05 · 1.890 M</span>
+                  </div>
+                </div>
+
+                <div class="p-4 sm:p-5 grid grid-cols-1 md:grid-cols-12 gap-4 items-center" style="background:#FAF5E8;">
+                  <div class="md:col-span-7 p-4 rounded-2xl border-[2.5px] border-[#162E26] bg-white heft-mini space-y-2.5">
+                    <div class="flex items-center justify-between text-xs font-extrabold text-[#1B4332]">
+                      <span>ETAPPE 03 · STEILWAND (1.890 M)</span>
+                      <span class="px-2.5 py-0.5 rounded-lg bg-[#E6DCC8] text-[#162E26] font-math">ZEHNER #10</span>
+                    </div>
+                    <div class="font-math font-extrabold text-lg sm:text-xl text-[#162E26]">
+                      80 − (12 + 4 · 6) = 80 − (12 + 24) = <span style="border-bottom: 4px double #D90429;">44</span>
+                    </div>
+                  </div>
+                  <div class="md:col-span-5 flex flex-col gap-2.5">
+                    <button type="button" class="alpine-btn py-3.5 px-4 rounded-2xl bg-[#D90429] text-white font-black text-sm">
+                      [A] Etappe klettern (+1 Token)
+                    </button>
+                    <button type="button" class="alpine-btn py-3 px-4 rounded-2xl bg-[#1B4332] text-[#FAF5E8] font-extrabold text-xs">
+                      [X] Gipfel-Prüfung (5 Aufgaben ohne Hilfe)
+                    </button>
+                  </div>
+                </div>
+              </div>
+            `;
+          }
+        },
+
+        hud: {
+          name: 'Direction 3 — "Full-Screen Console HUD" (Zero Web Chrome · 100% Live Pitch)',
+          fonts: 'Chakra Petch (Console Broadcast HUD) + JetBrains Mono (Tabular Math)',
+          rationale: 'Eliminates the "website with header and cards" completely. The entire iPad screen (100dvh, zero scrolling) IS the live illustrated Mountain Stadium Pitch, with floating translucent Switch corner HUD pills and a slide-up Matchday Tactics Clipboard.',
+          tokens: [
+            { name: 'Alpine Pitch Turf', hex: '#186A3B', fg: '#FFFFFF', role: 'Full-screen live pitch stage' },
+            { name: 'Glacier Sky', hex: '#1E3A5F', fg: '#FFFFFF', role: 'Daylight mountain sky horizon' },
+            { name: 'Floating HUD Glass', hex: '#0F172A', fg: '#F8FAFC', role: 'Corner HUD pills (85% opacity)' },
+            { name: 'SGE Laser Red', hex: '#EF1923', fg: '#FFFFFF', role: 'Primary [A] action & target ring' },
+            { name: 'Clipboard Cream', hex: '#FFFDF7', fg: '#0F172A', role: 'Slide-up math tactics sheet' },
+            { name: 'Arcade Volt Gold', hex: '#FACC15', fg: '#0F172A', role: '[ZR] Arcade launch & combo meter' }
+          ],
+          renderMockup: function () {
+            return `
+              <div class="font-hud rounded-[28px] overflow-hidden border-[3.5px] border-[#0F172A] relative p-4 sm:p-6 min-h-[340px] flex flex-col justify-between"
+                   style="background: linear-gradient(180deg, #1E3A5F 0%, #3B6998 34%, #186A3B 34.5%, #145A32 100%); color:#FFFFFF;">
+                <div class="flex items-center justify-between gap-2 z-10">
+                  <div class="px-3.5 py-2 rounded-full bg-[#0F172A]/85 border border-white/20 text-xs font-bold flex items-center gap-2">
+                    <img src="assets/connor-fc-crest.svg" class="w-5 h-5 rounded" alt="" />
+                    <span>CONNOR FC · LIGA #3</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="px-3.5 py-2 rounded-full bg-[#0F172A]/85 border border-[#FACC15]/50 text-[#FACC15] font-math text-xs font-extrabold">3 TOKENS</span>
+                    <span class="px-3.5 py-2 rounded-full bg-[#0F172A]/85 border border-white/20 text-white font-math text-xs font-bold">2.962 M</span>
+                  </div>
+                </div>
+
+                <div class="my-4 mx-auto w-full max-w-xl rounded-2xl bg-[#FFFDF7] text-[#0F172A] p-4 sm:p-5 shadow-2xl border-[3px] border-[#0F172A] flex flex-wrap items-center justify-between gap-3 z-10">
+                  <div>
+                    <div class="text-xs font-bold text-[#EF1923]">SPIELTAG-DUELL · ADLER-GIPFEL</div>
+                    <div class="font-math font-extrabold text-xl sm:text-2xl mt-1">317 · 250 = <span class="px-2.5 py-0.5 rounded-lg bg-[#fee2e2] border-2 border-[#EF1923]">79 250</span></div>
+                  </div>
+                  <button type="button" class="hud-btn px-5 py-3 rounded-xl bg-[#EF1923] text-white font-bold text-sm shadow-lg">
+                    (A) ABSCHLUSS!
+                  </button>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 z-10">
+                  <div class="flex items-center gap-2 text-xs font-bold">
+                    <span class="px-3 py-1.5 rounded-xl bg-[#0F172A]/85 border border-white/15">[L] Bergpfad</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-[#0F172A]/85 border border-white/15">[R] Kabine</span>
+                    <span class="px-3 py-1.5 rounded-xl bg-[#0F172A]/85 border border-white/15">[Y] Logbuch</span>
+                  </div>
+                  <button type="button" class="hud-btn px-4 py-2 rounded-full bg-[#FACC15] text-[#0F172A] font-extrabold text-xs">
+                    [ZR] ARCADE STARTEN
+                  </button>
+                </div>
+              </div>
+            `;
+          }
+        }
+      };
+
+      let activeDir = 'pop';
+
+      function render() {
+        const d = DIRECTIONS[activeDir];
+        document.querySelectorAll('.dir-tab').forEach((btn) => {
+          const isAct = btn.getAttribute('data-dir') === activeDir;
+          btn.className = 'dir-tab text-left p-3.5 rounded-xl border-2 transition ' +
+            (isAct ? 'border-[#E60012] bg-zinc-800 text-white' : 'border-zinc-800 bg-zinc-950 text-zinc-400 hover:text-white');
+        });
+
+        const swatches = d.tokens.map((tk) => `
+          <div class="rounded-xl overflow-hidden border border-zinc-700 bg-zinc-900">
+            <div class="h-14 px-3 flex items-end pb-1.5 font-math text-xs font-extrabold" style="background:${tk.hex}; color:${tk.fg};">
+              ${tk.hex}
+            </div>
+            <div class="p-2.5">
+              <div class="text-xs font-bold text-white">${tk.name}</div>
+              <div class="text-[11px] text-zinc-400 leading-snug mt-0.5">${tk.role}</div>
+            </div>
+          </div>
+        `).join('');
+
+        document.getElementById('specimenMount').innerHTML = `
+          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 sm:p-6 space-y-5">
+            <div class="space-y-1">
+              <h2 class="text-lg sm:text-xl font-black text-white">${d.name}</h2>
+              <div class="text-xs font-math text-amber-400">Typography: ${d.fonts}</div>
+              <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed pt-1">${d.rationale}</p>
+            </div>
+            ${d.renderMockup()}
+            <div class="space-y-2">
+              <h3 class="text-xs font-extrabold uppercase tracking-wider text-zinc-400">6-Token Palette &amp; Surface Roles</h3>
+              <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5">${swatches}</div>
+            </div>
+          </div>
+        `;
+      }
+
+      document.querySelectorAll('.dir-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeDir = btn.getAttribute('data-dir');
+          render();
+        });
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
