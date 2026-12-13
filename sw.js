@@ -1,10 +1,13 @@
-const CACHE_NAME = 'connor-fc-v3-alpine-switch';
+const CACHE_NAME = 'connor-fc-v4-alpine-expedition';
 const CORE_ASSETS = [
   './',
   './index.html',
   './js/arcade-game.js',
   './manifest.webmanifest',
   './assets/connor-fc-crest.svg',
+  './assets/alpine-trail-map.jpg',
+  './assets/alpine-arcade-backdrop.jpg',
+  './assets/alpine-clubhouse.jpg',
   './assets/apple-touch-icon.png',
   './assets/icon-192.png',
   './assets/icon-512.png'

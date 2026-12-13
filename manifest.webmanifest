@@ -1,13 +1,13 @@
 {
-  "name": "Connor FC — Höhenlager & Mathe-Akademie",
+  "name": "Connor FC — Alpine Expedition",
   "short_name": "Connor FC",
-  "description": "Interaktives Klasse-5-Gymnasium Mathe-Training & Alpine Switch-Arcade für Connor FC",
+  "description": "Klasse 5 Gymnasium Mathe-Expedition & Gebirgs-Arcade für Connor FC",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#13181b",
-  "theme_color": "#13181b",
+  "background_color": "#ebe2d0",
+  "theme_color": "#162e26",
   "icons": [
     {
       "src": "assets/icon-192.png",
