@@ -1,0 +1,1959 @@
+{
+  "chapter_number": 5,
+  "slug": "05-volumen-und-oberflaecheninhalt",
+  "title": "Volumen und Oberflächeninhalt",
+  "pages": "145-168",
+  "images": [
+    "IMG_1970.HEIC",
+    "IMG_1971.HEIC",
+    "IMG_1972.HEIC",
+    "IMG_1973.HEIC",
+    "IMG_1974.HEIC",
+    "IMG_1975.HEIC",
+    "IMG_1976.HEIC",
+    "IMG_1977.HEIC",
+    "IMG_1978.HEIC",
+    "IMG_1979.HEIC",
+    "IMG_1980.HEIC",
+    "IMG_1981.HEIC",
+    "IMG_1982.HEIC",
+    "IMG_1983.HEIC",
+    "IMG_1984.HEIC",
+    "IMG_1985.HEIC",
+    "IMG_1986.HEIC",
+    "IMG_1987.HEIC",
+    "IMG_1988.HEIC",
+    "IMG_1989.HEIC",
+    "IMG_1990.HEIC",
+    "IMG_1991.HEIC",
+    "IMG_1992.HEIC",
+    "IMG_1993.HEIC"
+  ],
+  "app_topics": [],
+  "sections": [
+    {
+      "section_id": "5-fundament",
+      "title": "Dein Fundament",
+      "pages": "146-147",
+      "images": [
+        "IMG_1971.HEIC",
+        "IMG_1972.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "5-fundament-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Alle abgebildeten Würfelbauten sind aus gleich großen Würfeln zusammengesetzt. Wie viele kleine Würfel wurden jeweils benötigt? (Hinweis: Die Rückseiten der Würfelbauten sind jeweils vollständig mit kleinen Würfeln gefüllt.)",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelbauten", "raumvorstellung"],
+          "trap_note": "Verdeckte Würfel in der hinteren Reihe/unten nicht vergessen.",
+          "subtasks": [
+            {"label": "a", "prompt": "Blauer Würfelbau", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Roter Würfelbau", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Grüner Würfelbau", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Oranger Würfelbau", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Wie viele kleine Würfel fehlen jeweils noch, damit ein großer Würfel entsteht? Der große Würfel soll insgesamt möglichst wenig kleine Würfel enthalten. (Hinweis: Die Rückseiten der Würfelbauten sind jeweils vollständig mit kleinen Würfeln gefüllt.)",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelbauten", "ergaenzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Erster grüner Würfelbau", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zweiter grüner Würfelbau", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Berechne den Flächeninhalt der Figur. Entnimm die Maße der Zeichnung.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "rechteck", "quadrat"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Rechteck a) (4 Kästchen breit, 2 Kästchen hoch)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Quadrat b) (4 Kästchen breit, 4 Kästchen hoch)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Rechteck c) (6 Kästchen breit, 4 Kästchen hoch)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Quadrat d) (2 Kästchen breit, 2 Kästchen hoch)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Berechne den Flächeninhalt",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt", "rechteck", "quadrat"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "eines Rechtecks mit Seitenlängen von 2 cm und 3 cm,", "expression": "2 cm · 3 cm", "answer": ""},
+            {"label": "b", "prompt": "eines Quadrats mit einer Seitenlänge von 4 cm.", "expression": "4 cm · 4 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Rechteck-Tabelle (1: Länge 15 cm, Breite 3 cm; 2: Länge 10 cm, Breite 1 dm; 3: Breite 10 m, Flächeninhalt 100 m²; 4: Länge 21 cm, Breite 6 cm; 5: Länge 5 dm, Flächeninhalt 25 dm²).",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt", "rechteck", "quadrat", "einheiten"],
+          "trap_note": "Bei Spalte 2 auf unterschiedliche Einheiten (10 cm und 1 dm) achten.",
+          "subtasks": [
+            {"label": "a", "prompt": "Übertrage die Tabelle in dein Heft und vervollständige sie.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welche dieser Rechtecke sind Quadrate?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Gib die Länge und die Breite zweier verschiedener Rechtecke an, deren Flächeninhalt 12 cm² beträgt.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt", "rechteck"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-fundament-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 146,
+          "image": "IMG_1971.HEIC",
+          "prompt": "Gib die Seitenlängen eines Quadrats an, dessen Flächeninhalt 4 m² beträgt.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt", "quadrat"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-fundament-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Wandle in die angegebene Längeneinheit um.",
+          "has_diagram": false,
+          "skill_tags": ["laengeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "3 cm (mm)", "expression": "3 cm", "answer": ""},
+            {"label": "b", "prompt": "50 dm (cm)", "expression": "50 dm", "answer": ""},
+            {"label": "c", "prompt": "1 m (cm)", "expression": "1 m", "answer": ""},
+            {"label": "d", "prompt": "5 km (m)", "expression": "5 km", "answer": ""},
+            {"label": "e", "prompt": "30 mm (cm)", "expression": "30 mm", "answer": ""},
+            {"label": "f", "prompt": "35 000 m (km)", "expression": "35 000 m", "answer": ""},
+            {"label": "g", "prompt": "200 cm (m)", "expression": "200 cm", "answer": ""},
+            {"label": "h", "prompt": "500 dm (m)", "expression": "500 dm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Rechne in cm² um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten", "umrechnen"],
+          "trap_note": "Umrechnungszahl bei Flächeneinheiten ist 100.",
+          "subtasks": [
+            {"label": "a", "prompt": "300 mm²", "expression": "300 mm²", "answer": ""},
+            {"label": "b", "prompt": "2 m²", "expression": "2 m²", "answer": ""},
+            {"label": "c", "prompt": "5 dm²", "expression": "5 dm²", "answer": ""},
+            {"label": "d", "prompt": "500 mm²", "expression": "500 mm²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-10",
+          "number": "10",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Wandle in die angegebene Flächeneinheit um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "67 cm² (mm²)", "expression": "67 cm²", "answer": ""},
+            {"label": "b", "prompt": "9 dm² (cm²)", "expression": "9 dm²", "answer": ""},
+            {"label": "c", "prompt": "1 m² (cm²)", "expression": "1 m²", "answer": ""},
+            {"label": "d", "prompt": "11 m² (cm²)", "expression": "11 m²", "answer": ""},
+            {"label": "e", "prompt": "500 mm² (cm²)", "expression": "500 mm²", "answer": ""},
+            {"label": "f", "prompt": "37 000 dm² (m²)", "expression": "37 000 dm²", "answer": ""},
+            {"label": "g", "prompt": "500 cm² (dm²)", "expression": "500 cm²", "answer": ""},
+            {"label": "h", "prompt": "1 km² (m²)", "expression": "1 km²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-11",
+          "number": "11",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Suche aus den Angaben m², mm, dm, a, dm², min, ha, h, km², €, cm",
+          "has_diagram": false,
+          "skill_tags": ["laengeneinheiten", "flaecheneinheiten"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "alle Längeneinheiten,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "alle Flächeneinheiten heraus.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-12",
+          "number": "12",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Übertrage in dein Heft und ersetze ■ durch die richtige Einheit.",
+          "has_diagram": false,
+          "skill_tags": ["laengeneinheiten", "flaecheneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "13 cm = 130 ■", "expression": "13 cm = 130 ■", "answer": ""},
+            {"label": "b", "prompt": "2 ■ = 20 dm", "expression": "2 ■ = 20 dm", "answer": ""},
+            {"label": "c", "prompt": "1200 cm = 12 ■", "expression": "1200 cm = 12 ■", "answer": ""},
+            {"label": "d", "prompt": "17 dm = 1700 ■", "expression": "17 dm = 1700 ■", "answer": ""},
+            {"label": "e", "prompt": "1 m² = 100 ■", "expression": "1 m² = 100 ■", "answer": ""},
+            {"label": "f", "prompt": "2 cm² = 200 ■", "expression": "2 cm² = 200 ■", "answer": ""},
+            {"label": "g", "prompt": "2200 cm² = 22 ■", "expression": "2200 cm² = 22 ■", "answer": ""},
+            {"label": "h", "prompt": "20 000 mm² = 2 ■", "expression": "20 000 mm² = 2 ■", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-13",
+          "number": "13",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Gib an, wie viele ... ein Quader hat.",
+          "has_diagram": false,
+          "skill_tags": ["quader", "eigenschaften"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Flächen,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Kanten,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Ecken ein Quader hat.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-14",
+          "number": "14",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Gib an, welche der Netze keine Würfelnetze sind. Begründe deine Entscheidung.",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelnetz", "koerpernetze"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Netz a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Netz b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Netz c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Netz d)", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Netz e)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-15",
+          "number": "15",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Welche Figuren sind Quadernetze? Korrigiere die Zeichnung, falls nötig.",
+          "has_diagram": true,
+          "skill_tags": ["quadernetz", "koerpernetze"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Figur a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Figur b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Figur c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Figur d)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-16",
+          "number": "16",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Gegeben ist ein Quader mit den Kantenlängen a = 3 cm, b = 4 cm und c = 2 cm.",
+          "has_diagram": false,
+          "skill_tags": ["quadernetz", "schraegbild"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne ein Netz dieses Quaders.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zeichne ein Schrägbild dieses Quaders.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-fundament-basis-17",
+          "number": "17",
+          "tier": "basis",
+          "page": 147,
+          "image": "IMG_1972.HEIC",
+          "prompt": "Berechne.",
+          "has_diagram": false,
+          "skill_tags": ["rechnen", "klammern", "punkt-vor-strich"],
+          "trap_note": "Bei d) und e) Punkt vor Strich in den Klammern beachten.",
+          "subtasks": [
+            {"label": "a", "prompt": "9 · 9", "expression": "9 · 9", "answer": ""},
+            {"label": "b", "prompt": "2 · 2 · 2", "expression": "2 · 2 · 2", "answer": ""},
+            {"label": "c", "prompt": "2 · 3 · 7", "expression": "2 · 3 · 7", "answer": ""},
+            {"label": "d", "prompt": "2 · (2 · 3 + 2 · 4 + 3 · 4)", "expression": "2 · (2 · 3 + 2 · 4 + 3 · 4)", "answer": ""},
+            {"label": "e", "prompt": "2 · (3 · 5 + 3 · 4 + 4 · 5)", "expression": "2 · (3 · 5 + 3 · 4 + 4 · 5)", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "5.1",
+      "title": "Körper vergleichen",
+      "pages": "148-150",
+      "images": [
+        "IMG_1973.HEIC",
+        "IMG_1974.HEIC",
+        "IMG_1975.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Grundbegriffe: Länge, Breite, Höhe, Oberfläche, Volumen",
+          "summary": "Wenn man Quader vergleicht, kann man verschiedene Größen vergleichen: die Länge, Breite und Höhe der Quader, die Oberfläche der Quader (Größe der Netze) und das Volumen der Quader (wenn man sie füllt). Das Volumen (Rauminhalt) gibt an, welches Fassungsvermögen ein Körper hat oder welchen Raum ein Körper ausfüllt.",
+          "terms": ["Länge", "Breite", "Höhe", "Oberfläche", "Volumen", "Rauminhalt", "Fassungsvermögen"]
+        },
+        {
+          "title": "Volumen in cm³ angeben",
+          "summary": "Um das Volumen von Körpern einfach vergleichen zu können, hat man Volumeneinheiten eingeführt. Ein Würfel mit der Kantenlänge 1 cm hat ein Volumen von 1 cm³ (1 Kubikzentimeter).",
+          "terms": ["Volumeneinheit", "1 cm³", "Kubikzentimeter"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Volumen durch Zerlegen in Prismen vergleichen",
+          "prompt": "Begründe, dass die beiden Körper das gleiche Volumen haben.",
+          "solution": "Du zerlegst dazu beide Körper in zwei kleinere Körper (Prismen). Beide Körper bestehen aus den gleichen zwei gleich großen Prismen. Also haben sie das gleiche Volumen."
+        },
+        {
+          "title": "Beispiel 2: Volumen durch Zählen von 1-cm³-Würfeln bestimmen",
+          "prompt": "Ein Würfel ist 1 cm³ groß. Bestimme das Volumen des Körpers in cm³. a) T-förmiger Körper aus Würfeln, b) Treppenpyramide aus Würfeln.",
+          "solution": "a) Der Körper besteht aus 9 gleich großen Würfeln. Jeder Würfel hat ein Volumen von 1 cm³. Der ganze Körper hat daher ein Volumen von 9 cm³. b) Der Körper besteht aus 18 gleich großen Würfeln, 9 in der vorderen Ebene und nochmals so viele dahinter. Jeder Würfel hat ein Volumen von 1 cm³. Der ganze Körper hat daher ein Volumen von 18 cm³."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "5.1-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 148,
+          "image": "IMG_1973.HEIC",
+          "prompt": "Die Körper sind aus dem blauen Prisma zusammengesetzt. Ordne sie der Größe nach.",
+          "has_diagram": true,
+          "skill_tags": ["volumen-vergleichen", "zerlegen", "prisma"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Körper a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Körper b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Körper c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Körper d)", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Körper e)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 148,
+          "image": "IMG_1973.HEIC",
+          "prompt": "Welche der Körper haben das gleiche Volumen? Begründe durch Zerlegen in Prismen.",
+          "has_diagram": true,
+          "skill_tags": ["volumen-vergleichen", "zerlegen", "prisma"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Körper a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Körper b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Körper c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Körper d)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 149,
+          "image": "IMG_1974.HEIC",
+          "prompt": "Die folgenden Körper sind alle aus gleich großen Würfeln zusammengesetzt. Ordne die Körper nach ihrem Volumen. Beginne mit dem kleinsten.",
+          "has_diagram": true,
+          "skill_tags": ["volumen-vergleichen", "wuerfelzaehlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Oranger Körper a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Grüner Körper b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Lila Körper c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Blauer Körper d)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 149,
+          "image": "IMG_1974.HEIC",
+          "prompt": "Ein Würfel ist 1 cm³ groß. Bestimme das Volumen des Körpers in cm³.",
+          "has_diagram": true,
+          "skill_tags": ["volumen", "kubikzentimeter", "wuerfelzaehlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "E-förmiger Körper", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "L-förmiger Körper", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "U-förmiger Körper", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 149,
+          "image": "IMG_1974.HEIC",
+          "prompt": "Bestimme das Volumen der Figur, wenn ein Würfel 1 cm³ groß ist.",
+          "has_diagram": true,
+          "skill_tags": ["volumen", "kubikzentimeter", "wuerfelzaehlen"],
+          "trap_note": "Inline-Lösungspool im Apfel: 39 cm³, 21 cm³, 15 cm³.",
+          "subtasks": [
+            {"label": "a", "prompt": "Figur a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Figur b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Figur c)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 150,
+          "image": "IMG_1975.HEIC",
+          "prompt": "Zeichne das Schrägbild ins Heft. Zerlege den Körper in 1-cm³-Würfel und bestimme das Volumen.",
+          "has_diagram": true,
+          "skill_tags": ["schraegbild", "volumen", "kubikzentimeter"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Körper a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Körper b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Körper c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Körper d)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 150,
+          "image": "IMG_1975.HEIC",
+          "prompt": "Bestimme das Volumen des Körpers in cm³. Zerlege den Körper, falls nötig. (1 Kästchen = 1 cm)",
+          "has_diagram": true,
+          "skill_tags": ["volumen", "zerlegen", "kubikzentimeter"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Körper a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Körper b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Körper c)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Körper d)", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Körper e)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-stolper-8",
+          "number": "8",
+          "tier": "stolperstelle",
+          "page": 150,
+          "image": "IMG_1975.HEIC",
+          "prompt": "Stolperstelle: Aus wie vielen Würfeln besteht der Quader? Kai: „Er besteht aus 12 Würfeln.“ Nora: „Ich sehe nur 10.“ Wer liegt richtig?",
+          "has_diagram": true,
+          "skill_tags": ["raumvorstellung", "wuerfelzaehlen"],
+          "trap_note": "Nora zählt nur die sichtbaren Würfel an den Außenflächen; verdeckte Würfel hinten unten mitzählen.",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.1-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 150,
+          "image": "IMG_1975.HEIC",
+          "prompt": "Wie viele Würfel passen noch in den großen Würfel?",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelbauten", "ergaenzen", "volumen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Würfel a)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Würfel b)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Würfel c)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.1-ausblick-10",
+          "number": "10",
+          "tier": "ausblick",
+          "page": 150,
+          "image": "IMG_1975.HEIC",
+          "prompt": "Ausblick: Im Spiel Tetris muss man Bausteine möglichst dicht und lückenlos packen. Ist eine Reihe Steine gefüllt, verschwindet sie. Das Spiel gibt es auch in 3D – die Spielsteine siehst du hier (Steine 1 bis 14). Marga und Elias überlegen, ob man mit den Bausteinen Würfel bauen kann.",
+          "has_diagram": true,
+          "skill_tags": ["raumvorstellung", "volumen", "kombinatorik"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Marga sagt: „Man kann die Steine 3, 5, 6, 10, 11, 12 zu einem kompakten Würfel zusammenbauen.“ Begründe, warum Margas Lösung falsch sein muss.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Aus den Steinen 1, 5 und 9 kann man einen Würfel mit dem Volumen 8 bauen. Überlege, wie die beiden nächstgrößeren Würfel aussehen. Welches Volumen haben sie?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Tatsächlich kann man einen Würfel mit der Kantenlänge 3 so aus den Steinen bauen, dass man keinen Stein doppelt verwenden muss. Beschreibe eine mögliche Lösung.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Elias sagt: „Wenn man viele Steine vom Typ 6 hat, kann man daraus einen Würfel bauen.“ Welches Volumen muss dieser Würfel mindestens haben?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "5.2",
+      "title": "Volumeneinheiten",
+      "pages": "151-153",
+      "images": [
+        "IMG_1976.HEIC",
+        "IMG_1977.HEIC",
+        "IMG_1978.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Volumeneinheiten",
+          "summary": "Zu jeder Längeneinheit gehört eine Volumeneinheit: m³ (Kubikmeter, Kantenlänge 1 m, z. B. Müllcontainer), dm³ oder 1 l (Kubikdezimeter oder Liter, Kantenlänge 1 dm, z. B. Milchkarton), cm³ oder 1 ml (Kubikzentimeter oder Milliliter, Kantenlänge 1 cm, z. B. kleiner Spielwürfel), mm³ (Kubikmillimeter, Kantenlänge 1 mm, z. B. Salzkorn). Es gilt: 1 dm³ = 1 l und 1 cm³ = 1 ml.",
+          "terms": ["m³", "dm³", "cm³", "mm³", "Liter (l)", "Milliliter (ml)", "Kubikmeter", "Kubikdezimeter", "Kubikzentimeter", "Kubikmillimeter"]
+        },
+        {
+          "title": "Volumeneinheiten umrechnen",
+          "summary": "Die Umrechnungszahl zwischen benachbarten Volumeneinheiten ist 1000: 1 m³ = 1000 dm³, 1 dm³ = 1000 cm³, 1 cm³ = 1000 mm³. Außerdem gilt 1 l = 1000 ml, da 1 l = 1 dm³ und 1 ml = 1 cm³.",
+          "terms": ["Umrechnungszahl 1000", "1 m³ = 1000 dm³", "1 dm³ = 1000 cm³", "1 cm³ = 1000 mm³", "1 l = 1000 ml"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Volumeneinheiten umrechnen",
+          "prompt": "Rechne in die in Klammern angegebene Volumeneinheit um. a) 10 cm³ (mm³), b) 2000 dm³ (m³), c) 3 l (cm³)",
+          "solution": "a) 1 cm³ hat 1000 mm³. 10 cm³ sind also 10 mal 1000 mm³. 10 cm³ = 10 · 1000 mm³ = 10 000 mm³. b) 1 m³ hat 1000 dm³. 2 mal 1000 dm³ sind also 2 m³. 2000 dm³ = 2 · 1000 dm³ = 2 m³. c) 1 l ist dasselbe wie 1 dm³. 1 dm³ hat 1000 cm³. 3 dm³ sind also 3 mal 1000 cm³. 3 l = 3 dm³ = 3 · 1000 cm³ = 3000 cm³."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "5.2-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 151,
+          "image": "IMG_1976.HEIC",
+          "prompt": "Ordne jeweils ein passendes Volumen zu. Gegenstände: Mineralwasserflasche, Schokoladentafel, Wassereimer, Kinderzimmer, Schultasche, Wohnung. Kärtchen: 20 dm³, 10 l, 240 m³, 750 ml, 45 m³, 80 cm³.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "schaetzen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.2-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 152,
+          "image": "IMG_1977.HEIC",
+          "prompt": "Rechne in die in Klammern stehende Volumeneinheit um.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "3 m³ (dm³)", "expression": "3 m³", "answer": ""},
+            {"label": "b", "prompt": "12 dm³ (cm³)", "expression": "12 dm³", "answer": ""},
+            {"label": "c", "prompt": "4000 cm³ (dm³)", "expression": "4000 cm³", "answer": ""},
+            {"label": "d", "prompt": "11 l (cm³)", "expression": "11 l", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 152,
+          "image": "IMG_1977.HEIC",
+          "prompt": "Wandle in die nächstkleinere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "4 m³", "expression": "4 m³", "answer": ""},
+            {"label": "b", "prompt": "11 dm³", "expression": "11 dm³", "answer": ""},
+            {"label": "c", "prompt": "70 cm³", "expression": "70 cm³", "answer": ""},
+            {"label": "d", "prompt": "800 m³", "expression": "800 m³", "answer": ""},
+            {"label": "e", "prompt": "650 l", "expression": "650 l", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 152,
+          "image": "IMG_1977.HEIC",
+          "prompt": "Wandle in die nächstgrößere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "8000 mm³", "expression": "8000 mm³", "answer": ""},
+            {"label": "b", "prompt": "19 000 dm³", "expression": "19 000 dm³", "answer": ""},
+            {"label": "c", "prompt": "5000 cm³", "expression": "5000 cm³", "answer": ""},
+            {"label": "d", "prompt": "90 000 cm³", "expression": "90 000 cm³", "answer": ""},
+            {"label": "e", "prompt": "4000 ml", "expression": "4000 ml", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 152,
+          "image": "IMG_1977.HEIC",
+          "prompt": "Übertrage in dein Heft und ergänze die richtigen Maßzahlen oder Maßeinheiten. Bei welchen Aufgaben gibt es mehrere Möglichkeiten?",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "1 dm³ = 1 l und 1 cm³ = 1 ml ermöglichen teils mehrere richtige Einheiten.",
+          "subtasks": [
+            {"label": "a", "prompt": "6000 cm³ = 6 ■", "expression": "6000 cm³ = 6 ■", "answer": ""},
+            {"label": "b", "prompt": "9 l = 9000 ■", "expression": "9 l = 9000 ■", "answer": ""},
+            {"label": "c", "prompt": "32 cm³ = ■ ml", "expression": "32 cm³ = ■ ml", "answer": ""},
+            {"label": "d", "prompt": "990 000 mm³ = ■ cm³", "expression": "990 000 mm³ = ■ cm³", "answer": ""},
+            {"label": "e", "prompt": "70 m³ = ■ dm³", "expression": "70 m³ = ■ dm³", "answer": ""},
+            {"label": "f", "prompt": "8 l = 8 ■", "expression": "8 l = 8 ■", "answer": ""},
+            {"label": "g", "prompt": "7 dm³ = ■ ml", "expression": "7 dm³ = ■ ml", "answer": ""},
+            {"label": "h", "prompt": "5000 l = ■ m³", "expression": "5000 l = ■ m³", "answer": ""},
+            {"label": "i", "prompt": "■ l = 15 000 cm³", "expression": "■ l = 15 000 cm³", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 152,
+          "image": "IMG_1977.HEIC",
+          "prompt": "Rechne schrittweise in die gegebene Einheit um. Beispiel: 7 m³ = 7000 dm³ = 7 000 000 cm³",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "23 dm³ (in mm³)", "expression": "23 dm³", "answer": ""},
+            {"label": "b", "prompt": "9 000 000 cm³ (in m³)", "expression": "9 000 000 cm³", "answer": ""},
+            {"label": "c", "prompt": "40 m³ (in cm³)", "expression": "40 m³", "answer": ""},
+            {"label": "d", "prompt": "80 ml (in mm³)", "expression": "80 ml", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 152,
+          "image": "IMG_1977.HEIC",
+          "prompt": "Rechne in die angegebene Volumeneinheit um. Kannst du auf verschiedene Weisen vorgehen?",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "In cm³: 4 dm³; 32 000 mm³", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "In mm³: 345 cm³; 94 dm³", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "In m³: 389 000 dm³; 21 000 000 cm³", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "In ml: 209 l; 69 000 mm³", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Ordne der Größe nach: 8 m³; 80 000 dm³; 8000 ml; 8 000 000 cm³; 800 l",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "vergleichen"],
+          "trap_note": "Zuerst alle Angaben in dieselbe Einheit (z. B. dm³ bzw. l) umrechnen.",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.2-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Schreibe 1 Liter auf möglichst viele Arten durch Umrechnen in verschiedene Maßeinheiten. Wer findet die meisten Möglichkeiten?",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.2-stolper-10",
+          "number": "10",
+          "tier": "stolperstelle",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Stolperstelle: Einige von Jörgs Umrechnungen sind nicht richtig. Finde alle Fehler und beschreibe sie. Berichtige anschließend die Umrechnungen.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "fehleranalyse"],
+          "trap_note": "Typische Fehler: Umrechnungszahl 100 statt 1000 (a), falsche Richtung/Einheit (b, c), 1 m³ = 1000 l statt 1 l (d).",
+          "subtasks": [
+            {"label": "a", "prompt": "25 dm³ = 25 · 100 cm³ = 2500 cm³", "expression": "25 dm³ = 25 · 100 cm³ = 2500 cm³", "answer": ""},
+            {"label": "b", "prompt": "74 000 cm³ = 74 000 : 1000 mm³ = 74 mm³", "expression": "74 000 cm³ = 74 000 : 1000 mm³ = 74 mm³", "answer": ""},
+            {"label": "c", "prompt": "31 m³ = 31 · 1000 cm³ = 31 000 cm³", "expression": "31 m³ = 31 · 1000 cm³ = 31 000 cm³", "answer": ""},
+            {"label": "d", "prompt": "6 m³ = 6 l = 6 · 1000 ml = 6000 ml", "expression": "6 m³ = 6 l = 6 · 1000 ml = 6000 ml", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Rechne in die nächstkleinere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["laengeneinheiten", "flaecheneinheiten", "volumeneinheiten", "umrechnen"],
+          "trap_note": "Auf die unterschiedlichen Umrechnungszahlen achten: Länge 10, Fläche 100, Volumen 1000.",
+          "subtasks": [
+            {"label": "a", "prompt": "42 m = 42 · 10 dm = ■ dm", "expression": "42 m = 42 · 10 dm = ■ dm", "answer": ""},
+            {"label": "b", "prompt": "23 m² = 23 · ■ = ■ dm²", "expression": "23 m² = 23 · ■ = ■ dm²", "answer": ""},
+            {"label": "c", "prompt": "11 m³ = ■ = ■ dm³", "expression": "11 m³ = ■ = ■ dm³", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Jetzt musst du aufpassen: Hier sind Längen-, Flächen- und Volumeneinheiten vermischt. Ordne zuerst und rechne dann in die angegebene Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["laengeneinheiten", "flaecheneinheiten", "volumeneinheiten", "umrechnen"],
+          "trap_note": "Erst prüfen, ob Länge (×10), Fläche (×100) oder Volumen (×1000) vorliegt.",
+          "subtasks": [
+            {"label": "a", "prompt": "5 m (in dm)", "expression": "5 m", "answer": ""},
+            {"label": "b", "prompt": "5 m² (in dm²)", "expression": "5 m²", "answer": ""},
+            {"label": "c", "prompt": "5 m³ (in dm³)", "expression": "5 m³", "answer": ""},
+            {"label": "d", "prompt": "11 m² (in dm²)", "expression": "11 m²", "answer": ""},
+            {"label": "e", "prompt": "60 m³ (in dm³)", "expression": "60 m³", "answer": ""},
+            {"label": "f", "prompt": "2 l (in ml)", "expression": "2 l", "answer": ""},
+            {"label": "g", "prompt": "9 km² (in ha)", "expression": "9 km²", "answer": ""},
+            {"label": "h", "prompt": "7 l (in cm³)", "expression": "7 l", "answer": ""},
+            {"label": "i", "prompt": "18 cm (in mm)", "expression": "18 cm", "answer": ""},
+            {"label": "j", "prompt": "5 ha (in a)", "expression": "5 ha", "answer": ""},
+            {"label": "k", "prompt": "3 dm³ (in mm³)", "expression": "3 dm³", "answer": ""},
+            {"label": "l", "prompt": "450 cm (in m)", "expression": "450 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Berechne das Gesamtvolumen. Beachte dabei die Einheiten.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "rechnen"],
+          "trap_note": "Inline-Lösungspool im Ballon: 33, 50, 239, 10995700, 1930, 1024, 90080, 2000300, 618.",
+          "subtasks": [
+            {"label": "a", "prompt": "30 m³ + 3 m³", "expression": "30 m³ + 3 m³", "answer": ""},
+            {"label": "b", "prompt": "40 cm³ + 10 cm³", "expression": "40 cm³ + 10 cm³", "answer": ""},
+            {"label": "c", "prompt": "39 dm³ + 200 dm³", "expression": "39 dm³ + 200 dm³", "answer": ""},
+            {"label": "d", "prompt": "90 cm³ + 80 mm³", "expression": "90 cm³ + 80 mm³", "answer": ""},
+            {"label": "e", "prompt": "24 dm³ + 1 m³", "expression": "24 dm³ + 1 m³", "answer": ""},
+            {"label": "f", "prompt": "620 000 mm³ - 2 cm³", "expression": "620 000 mm³ - 2 cm³", "answer": ""},
+            {"label": "g", "prompt": "2 m³ + 300 cm³", "expression": "2 m³ + 300 cm³", "answer": ""},
+            {"label": "h", "prompt": "11 dm³ - 4300 mm³", "expression": "11 dm³ - 4300 mm³", "answer": ""},
+            {"label": "i", "prompt": "5 930 000 cm³ - 4 m³", "expression": "5 930 000 cm³ - 4 m³", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Welche Volumeneinheiten müssen die Maßzahlen haben, damit die Rechnung stimmt? Achtung, es gibt nicht nur eine richtige Lösung.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "382 ■ + 98 ■ = 382 098 ■", "expression": "382 ■ + 98 ■ = 382 098 ■", "answer": ""},
+            {"label": "b", "prompt": "71 ■ - 71 ■ = 70 999 929 ■", "expression": "71 ■ - 71 ■ = 70 999 929 ■", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Prüfe, ob Lisas Behauptungen stimmen können.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "sachaufgabe", "schaetzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Ein Mensch trinkt ungefähr 200 000 ml am Tag.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Ein Elefant trinkt ungefähr 140 000 cm³ Wasser am Tag.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Der Kofferraum eines Autos hat etwa 350 000 000 mm³ Inhalt.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "In eine Badewanne passen ungefähr 20 m³ Wasser.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Ein Kind atmet bei einem Atemzug etwa 300 ml Luft ein.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne, wie viele m³ Luft du an einem Tag einatmest.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Ein Luftballon fasst etwa 2500 cm³ Luft. Wie viele Ballons könntest du ungefähr mit deiner Atemluft von einem Tag (1 Woche) theoretisch, wie viel tatsächlich aufblasen?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.2-ausblick-17",
+          "number": "17",
+          "tier": "ausblick",
+          "page": 153,
+          "image": "IMG_1978.HEIC",
+          "prompt": "Ausblick: Svenja hat alles versucht, doch der Wasserhahn im Badezimmer hört nicht auf zu tropfen. Sie liegt nun in ihrem Bett und kann wegen des Geräusches aus dem Badezimmer nicht einschlafen. Daher zählt sie die Wassertropfen. Es sind in einer Minute 100 Tropfen.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Svenja möchte wissen, welches Volumen ein Wassertropfen hat. Darum stellt sie einen Eimer unter den Hahn (um 22:00 Uhr). Am nächsten Morgen (8:00 Uhr) sind etwa 9 l Wasser im Eimer. Welches Volumen hat ein Wassertropfen aus Svenjas Hahn?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viel cm³ Wasser würde der Wasserhahn an einem Tag verlieren? Wie viel Liter wären es etwa in einer Woche?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "5.3",
+      "title": "Volumen eines Quaders",
+      "pages": "154-156",
+      "images": [
+        "IMG_1979.HEIC",
+        "IMG_1980.HEIC",
+        "IMG_1981.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Volumen eines Quaders",
+          "summary": "Das Volumen eines Quaders ist das Produkt aus Länge, Breite und Höhe. Volumen = Länge mal Breite mal Höhe, V = a · b · c. (Hinweis: Die Mehrzahl des Wortes Volumen heißt Volumina.)",
+          "terms": ["Volumen", "Quader", "V = a · b · c", "Volumina"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Volumen berechnen",
+          "prompt": "Wie groß ist das Volumen eines Quaders mit den Kantenlängen 12 cm, 10 cm und 7 cm?",
+          "solution": "V = 12 cm · 10 cm · 7 cm = (12 · 10 · 7) cm³ = 840 cm³. Der Quader hat ein Volumen von 840 cm³."
+        },
+        {
+          "title": "Beispiel 2: Kantenlänge berechnen",
+          "prompt": "Von einem Quader sind die Kantenlängen a = 20 cm und b = 7 cm bekannt. Das Volumen des Quaders beträgt 1400 cm³. Wie groß ist die Kantenlänge c?",
+          "solution": "V = 20 cm · 7 cm · c = 1400 cm³. Also: (140 · ■) cm³ = 1400 cm³. Da 1400 : 140 = 10, hat die fehlende Kante c die Länge 10 cm."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "5.3-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 155,
+          "image": "IMG_1980.HEIC",
+          "prompt": "Bestimme das Volumen des Quaders mit den Kantenlängen a, b und c.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "rechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 5 cm, b = 1 cm, c = 6 cm", "expression": "5 cm · 1 cm · 6 cm", "answer": ""},
+            {"label": "b", "prompt": "a = 10 cm, b = 6 cm, c = 5 cm", "expression": "10 cm · 6 cm · 5 cm", "answer": ""},
+            {"label": "c", "prompt": "a = 8 cm, b = 7 cm, c = 3 cm", "expression": "8 cm · 7 cm · 3 cm", "answer": ""},
+            {"label": "d", "prompt": "a = 15 cm, b = 12 cm, c = 11 cm", "expression": "15 cm · 12 cm · 11 cm", "answer": ""},
+            {"label": "e", "prompt": "a = 2 m, b = 6 m, c = 20 m", "expression": "2 m · 6 m · 20 m", "answer": ""},
+            {"label": "f", "prompt": "a = 11 mm, b = 7 mm, c = 9 mm", "expression": "11 mm · 7 mm · 9 mm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 155,
+          "image": "IMG_1980.HEIC",
+          "prompt": "Berechne das Volumen des Quaders.",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "rechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Quader mit 30 cm, 8 cm, 10 cm", "expression": "30 cm · 8 cm · 10 cm", "answer": ""},
+            {"label": "b", "prompt": "Quader mit 20 cm, 11 cm, 30 cm", "expression": "20 cm · 11 cm · 30 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 155,
+          "image": "IMG_1980.HEIC",
+          "prompt": "Berechne das Volumen des Quaders. Achte auf die Einheiten.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "einheiten"],
+          "trap_note": "Inline-Lösungspool im Ballon: 384, 30, 1800, 12, 6000, 2500. Vor dem Multiplizieren alle Kantenlängen in dieselbe Einheit umrechnen!",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 5 cm, b = 2 cm, c = 3 cm", "expression": "5 cm · 2 cm · 3 cm", "answer": ""},
+            {"label": "b", "prompt": "a = 10 cm, b = 20 cm, c = 9 cm", "expression": "10 cm · 20 cm · 9 cm", "answer": ""},
+            {"label": "c", "prompt": "a = 12 dm, b = 4 dm, c = 8 dm", "expression": "12 dm · 4 dm · 8 dm", "answer": ""},
+            {"label": "d", "prompt": "a = 5 cm, b = 30 cm, c = 400 mm", "expression": "5 cm · 30 cm · 400 mm", "answer": ""},
+            {"label": "e", "prompt": "a = 4 cm, b = 3 mm, c = 1 dm", "expression": "4 cm · 3 mm · 1 dm", "answer": ""},
+            {"label": "f", "prompt": "a = 1 m, b = 2,5 cm, c = 1 dm", "expression": "1 m · 2,5 cm · 1 dm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 155,
+          "image": "IMG_1980.HEIC",
+          "prompt": "Volumen eines Würfels berechnen:",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelvolumen", "formel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne das Volumen des Würfels mit der Kantenlänge a = 6 cm (a = 50 mm; a = 10 m).", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie kann man das Würfel-Volumen bestimmen, wenn die Kantenlänge a gegeben ist? Stelle eine Formel auf. Orientiere dich an dem Wissenskasten auf Seite 154.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 155,
+          "image": "IMG_1980.HEIC",
+          "prompt": "Bestimme die Kantenlänge c des Quaders.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "umkehraufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 2 cm, b = 5 cm, V = 30 cm³", "expression": "30 : (2 · 5)", "answer": ""},
+            {"label": "b", "prompt": "a = 10 cm, b = 17 cm, V = 340 cm³", "expression": "340 : (10 · 17)", "answer": ""},
+            {"label": "c", "prompt": "a = 4 cm, b = 3 cm, V = 72 cm³", "expression": "72 : (4 · 3)", "answer": ""},
+            {"label": "d", "prompt": "a = 5 cm, b = 1 cm, V = 65 cm³", "expression": "65 : (5 · 1)", "answer": ""},
+            {"label": "e", "prompt": "a = 6 m, b = 5 m, V = 30 m³", "expression": "30 : (6 · 5)", "answer": ""},
+            {"label": "f", "prompt": "a = 7 mm, b = 6 mm, V = 168 mm³", "expression": "168 : (7 · 6)", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Ergänze die fehlende Größe des Quaders im Heft.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "umkehraufgabe", "einheiten"],
+          "trap_note": "Unterschiedliche Einheiten in jeder Zeile erst angleichen!",
+          "subtasks": [
+            {"label": "a", "prompt": "Länge 120 cm, Breite 40 cm, Höhe 5 dm, Volumen = ?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Länge = ?, Breite 5 cm, Höhe 7 cm, Volumen 105 cm³", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Länge 32 cm, Breite = ?, Höhe 120 mm, Volumen 3840 cm³", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Länge 2 dm, Breite 500 mm, Höhe = ?, Volumen 14 000 cm³", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-stolper-7",
+          "number": "7",
+          "tier": "stolperstelle",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Stolperstelle: Mark und Christoph haben das Volumen eines Quaders mit den Kantenlängen 2 dm, 15 cm und 40 mm berechnet. Prüfe die Lösungen auf Richtigkeit und erkläre mögliche Fehler. Marks Lösung: V = 2 dm · 15 cm · 40 mm = 1200 mm³. Christophs Lösung: V = 20 · 15 · 4 cm = 1200 cm³.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "einheiten", "fehleranalyse"],
+          "trap_note": "Mark rechnet Maßzahlen trotz unterschiedlicher Einheiten zusammen und schreibt mm³; Christoph vergisst Einheiten bei den ersten beiden Faktoren bzw. schreibt cm statt cm · cm · cm.",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.3-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Ein Quader hat ein Volumen von 60 cm³.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "kombinatorik"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib drei Möglichkeiten für die drei Kantenlängen eines solchen Quaders an. Erläutere deine Vorgehensweise.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viele Möglichkeiten gibt es, so einen Quader aus 1-cm³-Würfeln zu bauen?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Ein quaderförmiger Kreidekarton hat die Innenmaße a = 20 cm, b = 10 cm und c = 8 cm. Die Kreidestücke, die darin verpackt werden sollen, sind quaderförmig und haben ein Volumen von 8 cm³. Bestimme die Anzahl der Kreidestücke, die höchstens in den Karton passen.",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.3-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Welche Kantenlänge hat ein Würfel mit dem angegebenen Volumen?",
+          "has_diagram": false,
+          "skill_tags": ["wuerfelvolumen", "umkehraufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "27 cm³", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "125 dm³", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "1000 m³", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Die neue Mensa einer Schule soll 30 m lang, 15 m breit und 6 m hoch werden. Der Architekt rechnet mit Kosten von 500 € pro Kubikmeter umbauten Raumes. Wie teuer wird die Mensa?",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.3-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Eine Zuckerwürfelpackung ist 16 cm lang, 8 cm breit und 10 cm hoch. Der Behälter wird bis zu einer Höhe von 9 cm mit Zucker befüllt.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viel Luft enthält der Behälter?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welche Maße hat ein Stückchen Würfelzucker (in ganzen Millimetern), wenn die Grundfläche quadratisch ist und 450 Stücke in dem Behälter sind?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.3-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Das größte Becken im Sea Life in Speyer fasst 320 000 l Wasser. Die Wassertiefe beträgt maximal 5 m. Welche Maße kann das Becken haben, wenn es quaderförmig ist?",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.3-ausblick-14",
+          "number": "14",
+          "tier": "ausblick",
+          "page": 156,
+          "image": "IMG_1981.HEIC",
+          "prompt": "Ausblick: Wie verändert sich das Volumen eines Quaders, wenn man alle Kantenlängen verdoppelt (verdreifacht, vervierfacht, ...)?",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "veraenderung"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "5.4",
+      "title": "Oberflächeninhalt eines Quaders",
+      "pages": "157-159",
+      "images": [
+        "IMG_1982.HEIC",
+        "IMG_1983.HEIC",
+        "IMG_1984.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Oberflächeninhalt eines Quaders",
+          "summary": "Mit der Oberfläche eines Körpers bezeichnet man alle Flächen, die den Körper begrenzen. Ein Quader wird durch sechs Rechtecke begrenzt, von denen je zwei gleich sind (Grundfläche und Deckfläche, vordere und hintere Seitenfläche, rechte und linke Seitenfläche). Der Oberflächeninhalt O eines Quaders ist die Summe der Flächeninhalte aller sechs Rechteckflächen: O = 2 · Grundfläche + 2 · Vorderfläche + 2 · Seitenfläche = 2 · Länge · Breite + 2 · Länge · Höhe + 2 · Breite · Höhe = 2 · a · b + 2 · a · c + 2 · b · c.",
+          "terms": ["Oberfläche", "Oberflächeninhalt", "O = 2 · a · b + 2 · a · c + 2 · b · c", "Grundfläche", "Deckfläche", "Seitenfläche"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Oberflächeninhalt eines Quaders bestimmen",
+          "prompt": "Bestimme den Oberflächeninhalt eines Quaders mit der Länge 3 cm, der Breite 2 cm und der Höhe 1 cm. (Abbildung: 3 cm, 1 cm, 2 cm)",
+          "solution": "O = 2 · Grundfläche + 2 · Vorderfläche + 2 · Seitenfläche. Die Grundfläche ist 3 cm lang und 1 cm breit, sie hat den Flächeninhalt 3 cm². Die Vorderfläche hat den Flächeninhalt 3 cm · 2 cm = 6 cm². Die rechte Seitenfläche hat den Flächeninhalt 1 cm · 2 cm = 2 cm². Der Oberflächeninhalt beträgt somit O = 2 · 3 cm² + 2 · 6 cm² + 2 · 2 cm² = 6 cm² + 12 cm² + 4 cm² = 22 cm²."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "5.4-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Berechne den Oberflächeninhalt des Quaders mit den angegebenen Kantenlängen.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "quader"],
+          "trap_note": "Inline-Lösungspool in der Glühbirne: 52, 34, 102, 108.",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 4 cm, b = 2 cm, c = 3 cm", "expression": "2 · 4 · 2 + 2 · 4 · 3 + 2 · 2 · 3", "answer": ""},
+            {"label": "b", "prompt": "a = 2 dm, b = 1 dm, c = 5 dm", "expression": "2 · 2 · 1 + 2 · 2 · 5 + 2 · 1 · 5", "answer": ""},
+            {"label": "c", "prompt": "a = 6 cm, b = 3 cm, c = 4 cm", "expression": "2 · 6 · 3 + 2 · 6 · 4 + 2 · 3 · 4", "answer": ""},
+            {"label": "d", "prompt": "a = 12 mm, b = 3 mm, c = 1 mm", "expression": "2 · 12 · 3 + 2 · 12 · 1 + 2 · 3 · 1", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.4-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Berechne den Oberflächeninhalt des Quaders. Achte auf die Einheiten.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "quader", "einheiten"],
+          "trap_note": "Vor der Berechnung alle Kantenlängen in dieselbe Einheit umwandeln.",
+          "subtasks": [
+            {"label": "a", "prompt": "3 cm, 1 cm, 20 mm", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "20 mm, 5 cm, 5 cm", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "1,5 cm, 2 cm, 1 mm", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "120 cm, 1 dm, 1 m", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.4-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Berechne den Oberflächeninhalt aus den Maßen in der Tabelle.",
+          "has_diagram": false,
+          "skill_tags": ["oberflaecheninhalt", "quader", "einheiten"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Länge 7 cm, Breite 4 cm, Höhe 3 cm", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Länge 5 cm, Breite 9 cm, Höhe 8 cm", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Länge 25 mm, Breite 10 mm, Höhe 5 mm", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Länge 25 dm, Breite 2 m, Höhe 32 dm", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Länge 4 dm, Breite 6 cm, Höhe 20 mm", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.4-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Berechne den Oberflächeninhalt. Entnimm die benötigten Maße aus dem Quadernetz.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "quadernetz"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Quadernetz a) (Maße: 3 cm, 2 cm, 3 cm)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Quadernetz b) (Maße: 5 cm, 2 cm, 1 cm)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.4-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Oberflächeninhalt eines Würfels:",
+          "has_diagram": false,
+          "skill_tags": ["oberflaecheninhalt", "wuerfel", "formel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Die Kantenlänge eines Würfels beträgt 2 cm (3 cm; 15 cm; 0,5 dm). Berechne, wie groß sein Oberflächeninhalt ist.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Gib eine Formel für den Oberflächeninhalt O eines Würfels mit der Kantenlänge a an.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.4-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Der Oberflächeninhalt eines Würfels beträgt 6 dm² (54 cm²; 150 mm², 24 dm²). Berechne den Flächeninhalt einer Seitenfläche und die Länge einer Würfelkante.",
+          "has_diagram": false,
+          "skill_tags": ["oberflaecheninhalt", "wuerfel", "umkehraufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.4-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 158,
+          "image": "IMG_1983.HEIC",
+          "prompt": "Zeichne zum Schrägbild des Quaders (10 cm, 4 cm, 6 cm) ein mögliches Netz und bestimme anschließend den Oberflächeninhalt.",
+          "has_diagram": true,
+          "skill_tags": ["quadernetz", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.4-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 159,
+          "image": "IMG_1984.HEIC",
+          "prompt": "Ben und Frida berechnen den Oberflächeninhalt einer Schachtel mit der Länge 5 cm, Breite 3 cm und Höhe 2 cm auf zwei unterschiedlichen Wegen. Erkläre in eigenen Worten, wie die beiden vorgehen. Überprüfe ihre Ergebnisse und vergleiche ihre Lösungswege. (Bens Berechnung: 2 · (5 cm · 3 cm + 5 cm · 2 cm + 3 cm · 2 cm) = 2 · (15 cm² + 10 cm² + 6 cm²) = 2 · 31 cm² = 62 cm². Fridas Berechnung: 2 · 5 cm · 3 cm + 2 cm · (2 · 5 cm + 2 · 3 cm) = 2 · 15 cm² + 2 cm · 16 cm = 30 cm² + 32 cm² = 62 cm².)",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "quadernetz", "rechengesetze"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.4-stolper-9",
+          "number": "9",
+          "tier": "stolperstelle",
+          "page": 159,
+          "image": "IMG_1984.HEIC",
+          "prompt": "Stolperstelle: In der Klassenarbeit haben Kai und Lisa sich bei der Berechnung des Oberflächeninhalts eines Quaders (Länge 3 cm, Breite 40 mm, Höhe 1 cm) vertan. Beschreibe die Fehler und korrigiere die Rechnung.",
+          "has_diagram": false,
+          "skill_tags": ["oberflaecheninhalt", "einheiten", "fehleranalyse"],
+          "trap_note": "Kai rechnet mit 40 mm statt 4 cm; Lisa vergisst jeweils den Faktor 2 für die gegenüberliegenden Flächen.",
+          "subtasks": [
+            {"label": "a", "prompt": "Kais Rechnung: 2 · 3 · 40 + 2 · 3 · 1 + 2 · 40 · 1 = 240 + 6 + 80 = 326 cm²", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Lisas Rechnung: 3 cm · 4 cm + 3 · 1 cm + 4 cm · 1 cm = 12 cm² + 3 cm² + 4 cm² = 19 cm²", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.4-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 159,
+          "image": "IMG_1984.HEIC",
+          "prompt": "Eine Kiste ohne Deckel mit den Maßen a = 20 cm, b = 10 cm und der Höhe c = 5 cm soll von außen beklebt werden. Berechne, wie viel Material dafür mindestens benötigt wird.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "sachaufgabe"],
+          "trap_note": "Ohne Deckel: Grundfläche nur 1-mal zählen!",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.4-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 159,
+          "image": "IMG_1984.HEIC",
+          "prompt": "Für einen Schreibwarenhändler werden 100 quaderförmige Etuis aus Metall hergestellt (Länge 21 cm, Breite 6 cm, Höhe 3 cm). Wie viel Quadratmeter Metall werden für diese Etuis mindestens benötigt?",
+          "has_diagram": false,
+          "skill_tags": ["oberflaecheninhalt", "flaecheneinheiten", "sachaufgabe"],
+          "trap_note": "Am Ende von cm² in m² umrechnen (Umrechnungszahl 10 000).",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.4-ausblick-12",
+          "number": "12",
+          "tier": "ausblick",
+          "page": 159,
+          "image": "IMG_1984.HEIC",
+          "prompt": "Ausblick: Die Kantenlänge eines Würfels beträgt 2 cm.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "wuerfel", "veraenderung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie groß ist sein Oberflächeninhalt?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie groß wird der Oberflächeninhalt, wenn die Länge der Würfelkanten verdoppelt wird? Gib zunächst eine Abschätzung an und führe anschließend eine Rechnung durch.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Vervierfache die Länge der Würfelkanten und bestimme dann den Oberflächeninhalt des neuen Würfels.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Vergleiche deine Ergebnisse aus a), b) und c). Was fällt dir auf?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "5.5",
+      "title": "Zusammengesetzte Körper",
+      "pages": "160-162",
+      "images": [
+        "IMG_1985.HEIC",
+        "IMG_1986.HEIC",
+        "IMG_1987.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Volumen eines zusammengesetzten Körpers (Zerlegen und Ergänzen)",
+          "prompt": "In einem Park sollen Betonstühle aufgestellt werden, die Form und Maße wie in der Abbildung haben sollen (Gesamtbreite 8 dm, Tiefe 4 dm, Gesamthöhe 8 dm, Sitzhöhe 4 dm, Sitzbreite 4 dm). Wie viel Beton wird für einen Stuhl benötigt?",
+          "solution": "1. Möglichkeit: Zerlegen – Du zerlegst den Stuhl in zwei kleinere Quader. Volumen des Würfels: 4 dm · 4 dm · 4 dm = 64 dm³. Volumen des Quaders: 4 dm · 4 dm · 8 dm = 128 dm³. Gesamtvolumen: V = 64 dm³ + 128 dm³ = 192 dm³. 2. Möglichkeit: Ergänzen – Du ergänzt den Körper durch den roten Würfel zu einem größeren Quader. Volumen des Quaders: 8 dm · 4 dm · 8 dm = 256 dm³. Volumen des Würfels: 4 dm · 4 dm · 4 dm = 64 dm³. Gesamtvolumen: V = 256 dm³ - 64 dm³ = 192 dm³. Für einen Stuhl benötigt man 192 dm³ Beton. Das sind ungefähr 200 dm³ oder 200 l Beton."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "5.5-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 161,
+          "image": "IMG_1986.HEIC",
+          "prompt": "Berechne das Volumen des Körpers (Maße in m). Zerlege den Körper dazu in mehrere Quader.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "zerlegen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "L-förmiger Körper a) (Länge 7 m, Tiefe 2 m, Höhen 2 m und 4 m, oberer Block 4 m)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "U-förmiger Körper b) (Länge 8 m, Tiefe 2 m, Gesamthöhe 6 m, oberer Ausschnitt 4 m breit, Sockelhöhe 2 m)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.5-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 161,
+          "image": "IMG_1986.HEIC",
+          "prompt": "Berechne das Volumen des Körpers (Maße in cm), indem du zu einem Quader ergänzt.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "ergaenzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Rahmenförmiger Körper a) (Außenmaße 80 cm × 80 cm × 30 cm, Loch 40 cm × 40 cm)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Körper b) mit Ausschnitt oben (Breite 60 cm, Tiefe 40 cm, Höhe 90 cm, Ausschnitt 40 cm × 30 cm)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.5-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 161,
+          "image": "IMG_1986.HEIC",
+          "prompt": "Zusätzlich zu den Stühlen aus Beispiel 1 sollen in dem Park Bänke aufgestellt werden, deren Maße der nebenstehenden Abbildung zu entnehmen sind (Breite 1 m, Tiefe 80 cm, Gesamthöhe 80 cm, Sitzhöhe 40 cm, Sitztiefe 40 cm). Wie viel Beton wird für eine Bank benötigt?",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "einheiten", "sachaufgabe"],
+          "trap_note": "1 m = 100 cm (oder 10 dm) beachten!",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.5-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 161,
+          "image": "IMG_1986.HEIC",
+          "prompt": "Berechne das Volumen. Begründe, ob dazu Zerlegen in kleinere Körper oder Ergänzen zu einem größeren Körper besser geeignet ist. (Angaben in cm)",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "zerlegen", "ergaenzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Grüner Körper a) (5 × 10 cm breit, 3 × 10 cm hoch, 10 cm tief)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Blauer Körper b) (5 × 10 cm breit, 3 × 10 cm hoch, 20 cm tief, zwei Durchbrüche)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.5-stolper-5",
+          "number": "5",
+          "tier": "stolperstelle",
+          "page": 161,
+          "image": "IMG_1986.HEIC",
+          "prompt": "Stolperstelle: Pascal hat das Volumen des abgebildeten Körpers bestimmt (Angaben in cm: Breite 30, Tiefe 10, Höhe 30, Stufe 20 hoch und 10 breit). Korrigiere seine Rechnung. Quader 1: V = 30 cm · 10 cm · 20 cm = 600 cm³. Quader 2 hat dasselbe Volumen. Gesamtvolumen: V = 2 · 600 cm = 1200 cm³.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "fehleranalyse"],
+          "trap_note": "Pascal überlappt die Quader bzw. misst die Kantenlängen falsch (30 · 10 · 20 = 6000, nicht 600) und vergisst bei 2 · 600 cm die Hochzahl ³.",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.5-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 162,
+          "image": "IMG_1987.HEIC",
+          "prompt": "Oberflächeninhalt von zusammengesetzten Körpern: Bestimme den Oberflächeninhalt des abgebildeten Körpers (Maße: 4 m breit, 4 m hoch, 2 m tief, Stufe 2 m hoch, oberer Block 2 m breit). Du kannst dabei so vorgehen: Überlege dir, welche Flächen den Körper nach oben und unten und zu den Seiten begrenzen. Überlege auch, welche Flächen gleich groß sind.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.5-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 162,
+          "image": "IMG_1987.HEIC",
+          "prompt": "Berechne den Oberflächeninhalt des Körpers.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Stufenkörper a) (Gesamtbreite 60 cm, oberer Block 30 cm breit, Gesamthöhe 30 cm, Stufe 15 cm hoch, Tiefe 30 cm)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "U-förmiger Körper b) (Breite 100 cm, Tiefe 20 cm, Gesamthöhe 30 cm, Pfosten je 10 cm breit, Sockel 10 cm hoch)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.5-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 162,
+          "image": "IMG_1987.HEIC",
+          "prompt": "Alena hat sich einen Soma-Würfel gekauft. Seine Bausteine sind aus einzelnen kleinen Würfeln mit einer Kantenlänge von 2 cm zusammengesetzt. Alena möchte die einzelnen Bausteine mit verschiedenfarbiger Folie bekleben. Wie viel cm² Folie benötigt sie für die einzelnen Bausteine mindestens?",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "oberflaecheninhalt", "wuerfelbauten"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "1", "prompt": "Baustein 1 (rot)", "expression": "", "answer": ""},
+            {"label": "2", "prompt": "Baustein 2 (blau)", "expression": "", "answer": ""},
+            {"label": "3", "prompt": "Baustein 3 (gelb)", "expression": "", "answer": ""},
+            {"label": "4", "prompt": "Baustein 4 (grün)", "expression": "", "answer": ""},
+            {"label": "5", "prompt": "Baustein 5 (orange)", "expression": "", "answer": ""},
+            {"label": "6", "prompt": "Baustein 6 (grau)", "expression": "", "answer": ""},
+            {"label": "7", "prompt": "Baustein 7 (rosa)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.5-ausblick-9",
+          "number": "9",
+          "tier": "ausblick",
+          "page": 162,
+          "image": "IMG_1987.HEIC",
+          "prompt": "Ausblick: Bestimme das Volumen der Körper. Tipp: Du kannst die Körper dazu in Prismen zerlegen und dann zu Quadern zusammensetzen oder auch zu Quadern ergänzen.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "prisma"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Körper a) (3 cm hoch, 3 cm + 3 cm breit, 20 cm lang)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Hausförmiger Körper b) (10 m breit, 5 m + 5 m hoch, 20 m lang)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Körper c) (6 cm und 3 cm hoch, 3 cm breit, 20 cm lang)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Entwirf selbst Körper aus Quadern, Würfeln und Prismen und berechne das Volumen.", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "5.6",
+      "title": "Vermischte Aufgaben",
+      "pages": "163-165",
+      "images": [
+        "IMG_1988.HEIC",
+        "IMG_1989.HEIC",
+        "IMG_1990.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "5.6-vermischte-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 163,
+          "image": "IMG_1988.HEIC",
+          "prompt": "Gib alle Quader mit gleichem Volumen an (Quader 1 bis 6). Schätze zuerst und überprüfe dann durch Rechnung. Ein kleiner Einheitswürfel hat ein Volumen von 1 cm³.",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.6-vermischte-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 163,
+          "image": "IMG_1988.HEIC",
+          "prompt": "Berechne Volumen und Oberflächeninhalt und vergleiche.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne das Volumen und den Oberflächeninhalt der Quader und vergleiche: 1) a = 5 cm, b = 4 cm, c = 4 cm; 2) a = 10 cm, b = 4 cm, c = 2 cm; 3) a = 20 cm, b = 5 cm, c = 1 cm; 4) a = 18 cm, b = 2 cm, c = 1 cm", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Gib die Maße eines Quaders mit einem Volumen von 8000 cm³ an. Der Oberflächeninhalt soll möglichst klein sein. Vergleiche mit deinem Nachbarn.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 163,
+          "image": "IMG_1988.HEIC",
+          "prompt": "Wandle in eine gemeinsame Einheit um und berechne.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "flaecheneinheiten", "laengeneinheiten", "rechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "1 cm³ + 500 mm³", "expression": "1 cm³ + 500 mm³", "answer": ""},
+            {"label": "b", "prompt": "4 l - 2400 ml", "expression": "4 l - 2400 ml", "answer": ""},
+            {"label": "c", "prompt": "8 m³ + 75 000 cm³", "expression": "8 m³ + 75 000 cm³", "answer": ""},
+            {"label": "d", "prompt": "9 m³ : 300 l", "expression": "9 m³ : 300 l", "answer": ""},
+            {"label": "e", "prompt": "320 cm² + 4 dm²", "expression": "320 cm² + 4 dm²", "answer": ""},
+            {"label": "f", "prompt": "1 m² - 60 cm²", "expression": "1 m² - 60 cm²", "answer": ""},
+            {"label": "g", "prompt": "11 mm · 7 cm", "expression": "11 mm · 7 cm", "answer": ""},
+            {"label": "h", "prompt": "48 cm² : 60 mm²", "expression": "48 cm² : 60 mm²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-4",
+          "number": "4",
+          "tier": "weiterfuehrend",
+          "page": 163,
+          "image": "IMG_1988.HEIC",
+          "prompt": "Steckwürfel kann man aneinanderstecken, es entstehen sogenannte Würfelschlangen. Ein einzelner Würfel hat die Kantenlänge 1 cm.",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelbauten", "volumen", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Bestimme das Volumen und den Oberflächeninhalt der abgebildeten Würfelschlange.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Aus acht Steckwürfeln kann man einen größeren Würfel bauen. Bestimme das Volumen und den Oberflächeninhalt dieses Würfels.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Vergleiche die Ergebnisse aus b) mit dem gesamten Volumen und dem gesamten Oberflächeninhalt von acht einzelnen Würfeln.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 163,
+          "image": "IMG_1988.HEIC",
+          "prompt": "In ein Aquarium passen 500 Liter Wasser. Das Aquarium ist 2 m breit und 0,5 m tief. Wie hoch ist das Aquarium?",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "umkehraufgabe", "volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5.6-vermischte-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 163,
+          "image": "IMG_1988.HEIC",
+          "prompt": "Eine nach oben offene Schachtel mit der Länge 16 cm, der Breite 8 cm und der Höhe 4 cm entsteht dadurch, dass aus einem rechteckigen Stück Karton an den vier Ecken jeweils ein Quadrat von 4 cm Kantenlänge ausgeschnitten wird und die Seitenflächen nach oben gebogen werden.",
+          "has_diagram": false,
+          "skill_tags": ["quadernetz", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne ein Netz der Schachtel.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Bestimme die Länge und die Breite des Kartons.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 164,
+          "image": "IMG_1989.HEIC",
+          "prompt": "Eva verpackt ein Geschenk in eine würfelförmige Schachtel (Kantenlänge 10 cm). Sie möchte alle Seiten mit buntem Papier bekleben.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "wuerfel", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viel Quadratzentimeter Papier benötigt sie?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Ein Papierbogen ist 25 cm breit und 30 cm lang. Reicht ein Bogen zum Verpacken des Geschenkes?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Für eine Schleife braucht Eva ungefähr 50 cm. Wie lang muss das Geschenkband insgesamt mindestens sein?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 164,
+          "image": "IMG_1989.HEIC",
+          "prompt": "An ein Bürogebäude soll als Fluchtweg an das erste Stockwerk in einer Höhe von 3 m eine Treppe aus Betongusselementen gebaut werden. (Stufenhöhe 20 cm, Stufentiefe 40 cm, Breite 50 cm)",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "zusammengesetzte-koerper", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viel Beton benötigt man für eine Treppenstufe?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viel Beton benötigt man für die Treppe?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "1 dm³ Beton wiegt ca. 2400 g. Wie viel Kilogramm wiegt die ganze Treppe?", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Für eine andere Treppe werden 800 dm³ Beton benötigt. Wie hoch ist diese Treppe?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 164,
+          "image": "IMG_1989.HEIC",
+          "prompt": "Rechts siehst du das Becken eines Schwimmbads von oben (Schwimmerbereich 8 m × 25 m, Nichtschwimmerbereich 8 m × 10 m). Der Nichtschwimmerbereich ist 1 m tief, der Schwimmerbereich 3 m.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viele Liter Wasser passen in das Schwimmbecken insgesamt?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Einmal im Jahr wird das komplette Wasser abgelassen, um das Becken zu reinigen. In einer Minute können 10 000 Liter abgelassen werden. Wie lange dauert es, bis das Becken leer ist?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Jeder Körper verdrängt im Wasser sein eigenes Volumen. Sobald jemand in das vollgefüllte Becken steigt, läuft ein wenig Wasser über. Schätze, wie viel Liter Wasser 100 Kinder deiner Größe verdrängen. Begründe deine Schätzung.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 164,
+          "image": "IMG_1989.HEIC",
+          "prompt": "Niklas darf sein Zimmer renovieren. Es hat eine Höhe von 3 m und eine rechteckige Grundfläche mit den Seitenlängen 4 m und 5 m.",
+          "has_diagram": false,
+          "skill_tags": ["oberflaecheninhalt", "quadervolumen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Niklas verlegt mit seinen Eltern Laminatfußboden. Eine Packung mit 3 m² kostet 11,20 €. Wie viele Pakete benötigt er mindestens? Wie viel kostet das Material?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Die Wände – außer der Decke – werden zuerst tapeziert. Eine Rolle Tapete reicht für ca. 8 m². Wie viele Rollen Tapete werden benötigt?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Seine Eltern möchten auch für sein Zimmer einen Luftbefeuchter kaufen. Es gibt zwei verschiedene Modelle. Das erste Modell ist für Räume bis 30 m³ und das zweite Modell für Räume bis 80 m³ ausgezeichnet. Welches Gerät ist für Niklas' Zimmer geeignet?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 165,
+          "image": "IMG_1990.HEIC",
+          "prompt": "Dennis und Tom spielen in der Schulband mit und möchten einen Lautsprecher (Breite 25 cm, Tiefe 20 cm, Höhe 50 cm) verschönern, indem sie ihn mit einer roten Folie bekleben. Die Vorderseite soll für eine Stoffbespannung frei bleiben. Dennis hat ausgerechnet, dass 4250 cm² Folie benötigt werden. Tom entgegnet, dass sie 2500 cm² Folie brauchen.",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "sachaufgabe", "fehleranalyse"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie erklärst du die unterschiedlichen Ergebnisse? Stelle mögliche Lösungswege auf, nach denen Dennis und Tom gerechnet haben könnten.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welches Ergebnis hältst du für sinnvoll? Begründe deine Antwort.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 165,
+          "image": "IMG_1990.HEIC",
+          "prompt": "Hier siehst du ein Trinkpäckchen mit angeklebtem Strohhalm. Das Trinkpäckchen ist 9 cm hoch und die Grundfläche ist 6 cm lang und 4 cm breit.",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "oberflaecheninhalt", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne das Volumen des Trinkpäckchens.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zeige, dass das Trinkpäckchen höher gefüllt ist als 8 cm, wenn sich 200 ml darin befinden.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Berechne den Oberflächeninhalt des Trinkpäckchens. Vergleiche mit der Fläche, die entsteht, wenn man die Verpackung auseinanderfaltet. Welche Fläche ist größer? Begründe.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Der Strohhalm ist 10 cm lang. Maren sagt: „Mir rutscht beim Trinken immer der Strohhalm ganz rein.“ Kann das sein? Begründe mithilfe einer Zeichnung.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 165,
+          "image": "IMG_1990.HEIC",
+          "prompt": "Bis zum Jahr 2011 war für ein Legehuhn bei Käfighaltung eine Fläche von 21 cm × 23,8 cm vorgeschrieben. In einem Produktionsbetrieb sind die Käfige durchschnittlich 50 cm hoch. (Hinweis: 21 cm × 23,8 cm liest man 21 cm mal 23,8 cm.)",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "flaecheninhalt", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viel Volumen steht in dem Betrieb bei dieser Käfighöhe pro Legehenne zur Verfügung, wenn die Flächenmindestmaße eingehalten werden?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Die Käfige des Betriebs stehen in einer großen Halle. Sie sind 20 m lang und 60 cm tief. Darin werden jeweils 20 000 Legehennen gehalten. Ist dies erlaubt?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Ab dem Jahr 2012 wurde gesetzlich eine Mindestfläche pro Legehenne von 750 cm² festgelegt. Wie viele Hennen dürfen in einem Käfig gehalten werden? Wie viel Volumen steht pro Legehenne nach der Gesetzesänderung in dem Betrieb zur Verfügung?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5.6-vermischte-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 165,
+          "image": "IMG_1990.HEIC",
+          "prompt": "Vom berühmten Künstler Christo inspiriert, der durch verschiedene Verhüllungsaktionen an Gebäuden, wie dem Berliner Reichstag im Jahre 1995, populär wurde, wollen Abiturienten ihre Schule verhüllen. Die Schule ist circa 15 m hoch. (Grundriss in Abbildung: Länge 80 m, Breite 20 m, Einschnitt 54 m lang und 11 m tief.) Wie viel Quadratmeter Stoff wird für die Verhüllungsaktion mindestens gebraucht?",
+          "has_diagram": true,
+          "skill_tags": ["oberflaecheninhalt", "zusammengesetzte-koerper", "sachaufgabe"],
+          "trap_note": "Die untere Standfläche auf dem Boden wird nicht mit Stoff verhüllt!",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "5-pruefe",
+      "title": "Prüfe dein neues Fundament",
+      "pages": "166-167",
+      "images": [
+        "IMG_1991.HEIC",
+        "IMG_1992.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "5-pruefe-fundament-1",
+          "number": "1",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Vergleiche das Volumen der Körper (1 bis 4). Begründe deine Entscheidung.",
+          "has_diagram": true,
+          "skill_tags": ["volumen-vergleichen", "zerlegen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Welcher Körper hat das größte Volumen?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welcher Körper hat das kleinste Volumen?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-fundament-2",
+          "number": "2",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Rechne in die in Klammern stehende Volumeneinheit um.",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "20 cm³ (mm³)", "expression": "20 cm³", "answer": ""},
+            {"label": "b", "prompt": "6 l (cm³)", "expression": "6 l", "answer": ""},
+            {"label": "c", "prompt": "15 000 dm³ (m³)", "expression": "15 000 dm³", "answer": ""},
+            {"label": "d", "prompt": "3000 ml (mm³)", "expression": "3000 ml", "answer": ""},
+            {"label": "e", "prompt": "30 dm³ (mm³)", "expression": "30 dm³", "answer": ""},
+            {"label": "f", "prompt": "6 m³ (cm³)", "expression": "6 m³", "answer": ""},
+            {"label": "g", "prompt": "15 000 dm³ (mm³)", "expression": "15 000 dm³", "answer": ""},
+            {"label": "h", "prompt": "3 000 000 mm³ (l)", "expression": "3 000 000 mm³", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-fundament-3",
+          "number": "3",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Stell dir eine Riesen-Cola-Dose mit einem Inhalt von 1000 l vor. Wie viele 200-ml-Gläser kann man mit ihr füllen?",
+          "has_diagram": false,
+          "skill_tags": ["volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-pruefe-fundament-4",
+          "number": "4",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Berechne das Volumen des Körpers.",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "zusammengesetzte-koerper"],
+          "trap_note": "Bei c) auf gemischte Einheiten (cm und dm) achten.",
+          "subtasks": [
+            {"label": "a", "prompt": "Quader a) (6 m, 2 m, 4 m)", "expression": "6 m · 2 m · 4 m", "answer": ""},
+            {"label": "b", "prompt": "L-förmiger Körper b) (6 cm breit, 8 cm hoch, 2 cm tief, Schenkel 2 cm)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Tor-förmiger Körper c) (Pfosten je 5 cm breit, Öffnung 2 dm breit, Sturz 5 cm hoch, Gesamthöhe 8 dm, Tiefe 2 dm)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-fundament-5",
+          "number": "5",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Berechne das Volumen und den Oberflächeninhalt des Quaders.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "oberflaecheninhalt", "einheiten"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 8 cm, b = 4 cm, c = 1 cm", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "a = 5 cm, b = 20 mm, c = 6 cm", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "a = 3 cm, b = 3 cm, c = 15 cm", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "a = b = c = 9 cm", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-fundament-6",
+          "number": "6",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Ein Quader ist 4 cm lang, 3 cm breit und hat ein Volumen von 132 cm³. Berechne seine Höhe.",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "umkehraufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-pruefe-fundament-7",
+          "number": "7",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Bei einem Schulversuch sammelten Schüler auf dem Schulhof auf einer Fläche von 1 m Länge und 1 m Breite Regenwasser. Am ersten Tag haben sich 3 mm Niederschlag gesammelt. Wie viel l Regen sind auf einen m² gefallen?",
+          "has_diagram": false,
+          "skill_tags": ["quadervolumen", "volumeneinheiten", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-pruefe-fundament-8",
+          "number": "8",
+          "tier": "pruefe_fundament",
+          "page": 166,
+          "image": "IMG_1991.HEIC",
+          "prompt": "Ein quaderförmiger Umzugskarton hat die Kantenlängen a = 70 cm, b = 30 cm und c = 60 cm. Josua behauptet: „In den Karton passen mehr als 100 Schulbücher.“ Stimmt das? Begründe.",
+          "has_diagram": true,
+          "skill_tags": ["quadervolumen", "sachaufgabe", "schaetzen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-pruefe-fundament-9",
+          "number": "9",
+          "tier": "pruefe_fundament",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Die beiden Körper (1 und 2) bestehen aus Würfeln mit der Kantenlänge 2 cm.",
+          "has_diagram": true,
+          "skill_tags": ["wuerfelbauten", "volumen", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Bestimme das Volumen und den Oberflächeninhalt des Körpers 1.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Überlege, ohne zu rechnen: Hat Körper 1 ein größeres Volumen und einen größeren Oberflächeninhalt als Körper 2? Begründe deine Antwort.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-fundament-10",
+          "number": "10",
+          "tier": "pruefe_fundament",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Betrachte den zusammengesetzten Körper (Breite 12 m, Tiefe 4 m, Sockelhöhe 3 m, Aufbau 3 m hoch, links und rechts je 3 m eingerückt).",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-koerper", "volumen", "oberflaecheninhalt"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne das Volumen.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Berechne den Oberflächeninhalt.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-fundament-11",
+          "number": "11",
+          "tier": "pruefe_fundament",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Ist die Aussage richtig oder falsch? Begründe.",
+          "has_diagram": false,
+          "skill_tags": ["volumen", "oberflaecheninhalt", "begriffsverstaendnis"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Das Volumen eines Körpers gibt an, welchen Raum er ausfüllt.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Die Oberfläche eines Würfels ist viermal so groß wie eine seiner Seitenflächen.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Möchte man den Oberflächeninhalt eines Quaders bestimmen, so kann man den Flächeninhalt seines Körpernetzes bestimmen.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Ist ein Quader höher als ein anderer Quader, so ist auch sein Volumen größer.", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Haben zwei Quader das gleiche Volumen, so ist auch ihr Oberflächeninhalt gleich.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-wiederholung-1",
+          "number": "1",
+          "tier": "wiederholung",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Wiederholungsaufgaben: Berechne schriftlich.",
+          "has_diagram": false,
+          "skill_tags": ["schriftlich-rechnen", "addition", "subtraktion", "multiplikation", "division"],
+          "trap_note": "Bei b) Übertrag/Borgen bei 0 - 8 und 2 - 3 beachten!",
+          "subtasks": [
+            {"label": "a", "prompt": "5188 + 17 069", "expression": "5188 + 17 069", "answer": ""},
+            {"label": "b", "prompt": "3120 - 738", "expression": "3120 - 738", "answer": ""},
+            {"label": "c", "prompt": "653 · 27", "expression": "653 · 27", "answer": ""},
+            {"label": "d", "prompt": "1368 : 6", "expression": "1368 : 6", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-wiederholung-2",
+          "number": "2",
+          "tier": "wiederholung",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Wiederholungsaufgaben: Ergänze so, dass die Rechnung stimmt: 5 6 ■ - ■ ■ 3 = 2 4 3",
+          "has_diagram": false,
+          "skill_tags": ["schriftliche-subtraktion"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "5-pruefe-wiederholung-3",
+          "number": "3",
+          "tier": "wiederholung",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Wiederholungsaufgaben: Schreibe ohne Komma in der nächstkleineren Einheit.",
+          "has_diagram": false,
+          "skill_tags": ["einheiten-ohne-komma"],
+          "trap_note": "Sowohl Zahl umrechnen als auch die neue kleinere Einheit hinschreiben!",
+          "subtasks": [
+            {"label": "a", "prompt": "7,5 m", "expression": "7,5 m", "answer": ""},
+            {"label": "b", "prompt": "1,4 kg", "expression": "1,4 kg", "answer": ""},
+            {"label": "c", "prompt": "9,25 km", "expression": "9,25 km", "answer": ""},
+            {"label": "d", "prompt": "22,5 cm", "expression": "22,5 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "5-pruefe-wiederholung-4",
+          "number": "4",
+          "tier": "wiederholung",
+          "page": 167,
+          "image": "IMG_1992.HEIC",
+          "prompt": "Wiederholungsaufgaben: Ein Quadrat hat eine Seitenlänge von 6 cm.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt", "quadrat", "rechteck"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne den Flächeninhalt des Quadrats.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Bestimme die Breite eines Rechtecks, welches 4 cm lang ist und den gleichen Flächeninhalt hat wie das Quadrat.", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "5-zusammenfassung",
+      "title": "Zusammenfassung",
+      "pages": "168",
+      "images": [
+        "IMG_1993.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Volumen und Oberflächeninhalt von Körpern",
+          "summary": "Das Volumen (der Rauminhalt) eines Körpers gibt an, welchen Raum ein Körper ausfüllt. Das Volumen kannst du messen, indem du den Körper mit gleich großen Teilkörpern (z. B. Würfel mit der Kantenlänge 1 cm) vollständig ausfüllst. Den Oberflächeninhalt eines Körpers erhältst du, indem du die Flächeninhalte aller Seitenflächen addierst.",
+          "terms": ["Volumen", "Rauminhalt", "Oberflächeninhalt"]
+        },
+        {
+          "title": "Volumeneinheiten",
+          "summary": "Volumeneinheiten: Kubikmeter (m³), Kubikdezimeter (dm³), Kubikzentimeter (cm³), Kubikmillimeter (mm³), aber auch Liter (l) und Milliliter (ml). Umrechnungszahl: 1000. 1 m³ = 1000 dm³, 1 dm³ = 1000 cm³, 1 cm³ = 1000 mm³, 1 l = 1000 ml = 1 dm³.",
+          "terms": ["m³", "dm³", "cm³", "mm³", "l", "ml", "Umrechnungszahl 1000"]
+        },
+        {
+          "title": "Volumen und Oberflächeninhalt von Quadern und Würfeln",
+          "summary": "Volumen V eines Quaders: V = a · b · c. Oberflächeninhalt O eines Quaders: O = 2 · a · b + 2 · a · c + 2 · b · c. Volumen V eines Würfels: V = a · a · a = a³. Oberflächeninhalt O eines Würfels: O = 6 · a².",
+          "terms": ["V = a · b · c", "O = 2 · a · b + 2 · a · c + 2 · b · c", "V = a³", "O = 6 · a²"]
+        },
+        {
+          "title": "Volumenberechnung bei zusammengesetzten Körpern",
+          "summary": "Zerlegungsmethode: Zerlege den Körper in kleine Quader und addiere deren Volumina. Ergänzungsmethode: Ergänze den Körper zu einem großen Quader und subtrahiere das Volumen des ergänzten Quaders vom großen Quader.",
+          "terms": ["Zerlegungsmethode", "Ergänzungsmethode"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Körper aus 1-cm³-Würfeln",
+          "prompt": "Ein grüner Würfel hat eine Kantenlänge von 1 cm, also ein Volumen von 1 cm³.",
+          "solution": "Der Körper hat ein Volumen von 10 kleinen Würfeln (also von 10 cm³) und einen Oberflächeninhalt von 34 cm²."
+        },
+        {
+          "title": "Quader und Würfel berechnen",
+          "prompt": "Quader mit a = 3 m, b = 2 m und c = 4 m; Würfel mit a = 2 cm.",
+          "solution": "Quader: V = 3 m · 2 m · 4 m = 24 m³; O = 2 · a · b + 2 · a · c + 2 · b · c = 2 · 3 m · 2 m + 2 · 3 m · 4 m + 2 · 2 m · 4 m = 12 m² + 24 m² + 16 m² = 52 m². Würfel: V = 2 cm · 2 cm · 2 cm = 8 cm³; O = 6 · 2 cm · 2 cm = 24 cm²."
+        },
+        {
+          "title": "Zusammengesetzter Körper (Zerlegungs- und Ergänzungsmethode)",
+          "prompt": "Gegeben ist eine zusammengesetzter Körper (alle Maße in m: Breite 5, Tiefe 2, Gesamthöhe 4, Stufe 2 hoch, oberer Block 2 breit). Gesucht ist das Volumen V.",
+          "solution": "Zerlegungsmethode: V = 3 m · 2 m · 2 m + 2 m · 2 m · 4 m = 12 m³ + 16 m³ = 28 m³. Ergänzungsmethode: V = 5 m · 2 m · 4 m - 3 m · 2 m · 2 m = 40 m³ - 12 m³ = 28 m³."
+        }
+      ],
+      "tasks": []
+    }
+  ]
+}

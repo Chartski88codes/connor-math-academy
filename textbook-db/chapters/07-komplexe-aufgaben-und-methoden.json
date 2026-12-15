@@ -1,0 +1,669 @@
+{
+  "chapter_number": 7,
+  "slug": "07-komplexe-aufgaben-und-methoden",
+  "title": "Komplexe Aufgaben & Methodenkarten",
+  "pages": "189-198",
+  "images": [
+    "IMG_2015.HEIC",
+    "IMG_2016.HEIC",
+    "IMG_2017.HEIC",
+    "IMG_2018.HEIC",
+    "IMG_2019.HEIC",
+    "IMG_2020.HEIC",
+    "IMG_2021.HEIC",
+    "IMG_2022.HEIC",
+    "IMG_2023.HEIC"
+  ],
+  "app_topics": [],
+  "sections": [
+    {
+      "section_id": "7.1",
+      "title": "Komplexe Aufgaben",
+      "pages": "189-194",
+      "images": [
+        "IMG_2015.HEIC",
+        "IMG_2016.HEIC",
+        "IMG_2017.HEIC",
+        "IMG_2018.HEIC",
+        "IMG_2019.HEIC",
+        "IMG_2020.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Kapitelüberblick: Komplexe Aufgaben",
+          "summary": "Die folgenden Aufgaben verbinden Kapitel dieses Buches und methodische Kompetenzen.",
+          "terms": [
+            "Komplexe Aufgaben",
+            "Sachaufgaben",
+            "Modellieren"
+          ]
+        },
+        {
+          "title": "Auf zu fernen Welten — Masse und Gewicht (Daten)",
+          "summary": "Solange man auf der Erde bleibt und sich etwas nicht bewegt, ist der Unterschied zwischen Masse und Gewicht praktisch egal. Ein Astronaut in einer Raumkapsel ist schwerelos, seine Masse bleibt, nur sein Gewicht hat sich verändert. Planetendaten (Entfernung von der Sonne in Mio. km | Gewicht von 1 kg Masse): Merkur (59 | 380 g), Venus (108 | 910 g), Erde (150 | 1000 g), Mars (228 | 380 g), Jupiter (778 | 2400 g), Saturn (1427 | 1100 g), Uranus (2870 | 900 g), Neptun (4497 | 1100 g).",
+          "terms": [
+            "Masse",
+            "Gewicht",
+            "Maßstab",
+            "Sonnensystem"
+          ]
+        },
+        {
+          "title": "Getränketransport — Ausgangsdaten",
+          "summary": "Europaletten: 80 cm breit, 120 cm lang, Masse ca. 20 kg. Sattelzug: Ladefläche 2,4 m breit, 13,6 m lang, max. Zuladung 28 450 kg. Glasflaschen mit je 75 cℓ Mineralwasser, 12 Flaschen pro Karton, 56 Kartons pro Palette. Voll gepackte Palette: 935 kg. Paletten dürfen nicht gestapelt werden.",
+          "terms": [
+            "Europalette",
+            "Zuladung",
+            "Einheitenumrechnung",
+            "Volumen"
+          ]
+        }
+      ],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "7-komplex-1",
+          "number": "1",
+          "tier": "komplex",
+          "page": 190,
+          "image": "IMG_2016.HEIC",
+          "prompt": "Zahlen bitte: Kira spielt mit ihrer kleinen Schwester Sina im Kaufladen einkaufen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "geld",
+            "kombinatorik",
+            "addition"
+          ],
+          "trap_note": "Münzwerte in Euro und Cent sauber trennen (1 € = 100 ct).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "„Das macht 1,39 €. Haben Sie es klein?“, fragt Sina. Kira überlegt, wie viele Euro- und Cent-Münzen (also 1 ct, 2 ct, 5 ct, 10 ct, 20 ct, 50 ct, 1 €, 2 €) sie mindestens benötigt, um den Betrag zu zahlen. Wie würdest du bezahlen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schreibe auf, wie viele und welche Münzen du mindestens benötigst, um alle Beträge zwischen 1,80 € und 2,00 € genau bezahlen zu können.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-2",
+          "number": "2",
+          "tier": "komplex",
+          "page": 190,
+          "image": "IMG_2016.HEIC",
+          "prompt": "Beide stellen fest, dass nicht mehr genug Scheine in der Kasse sind. Sie erfinden ihre eigene Währung, den SIRA. In dieser Währung gibt es nur folgende Scheine: 1 SIRA, 5 SIRA, 25 SIRA und 125 SIRA. Sie schneiden jeweils 4 Scheine von jeder Sorte aus.",
+          "has_diagram": false,
+          "skill_tags": [
+            "stellenwertsystem",
+            "fuenfersystem",
+            "kombinatorik"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welche SIRA-Beträge können Sie mit ihrem Spielgeld zahlen, welche nicht?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele SIRA-Scheine benötigt man mindestens, um alle Beträge zwischen 190 SIRA und 200 SIRA bezahlen zu können?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-3",
+          "number": "3",
+          "tier": "komplex",
+          "page": 190,
+          "image": "IMG_2016.HEIC",
+          "prompt": "Kira macht noch einen anderen Vorschlag und erfindet die Währung KINA. Hier gibt es folgende Scheine: 1 KINA, 2 KINA, 4 KINA, 8 KINA, 16 KINA, 32 KINA, 64 KINA und 128 KINA. Jeden Schein gibt es nur einmal.",
+          "has_diagram": false,
+          "skill_tags": [
+            "stellenwertsystem",
+            "zweiersystem",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Kann man 12 KINA, 31 KINA, 120 KINA oder 140 KINA mit diesen Scheinen bezahlen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele Scheine benötigt man mindestens, um alle Beträge zwischen 100 KINA und 120 KINA zu begleichen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Stell dir vor, dass es statt der zur Zeit existierenden EURO-Scheine und Cent-Münzen künftig nur noch folgende Zahlungsmittel gibt: 1 ct, 10 ct, 100 ct, 1000 ct und 10 000 ct. Was hältst du von der Währungsumstellung? Begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-4",
+          "number": "4",
+          "tier": "komplex",
+          "page": 190,
+          "image": "IMG_2016.HEIC",
+          "prompt": "Puzzle mit Streichhölzern.",
+          "has_diagram": true,
+          "skill_tags": [
+            "geometrie",
+            "vierecke",
+            "problemloesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Lege in Bild ① vier Streichhölzer so um, dass vier gleich große Quadrate entstehen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Lege in Bild ② drei Hölzer so um, dass vier Rauten entstehen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Füge in Bild ③ fünf Streichhölzer so hinzu, dass vier gleich große Trapeze entstehen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-5",
+          "number": "5",
+          "tier": "komplex",
+          "page": 191,
+          "image": "IMG_2017.HEIC",
+          "prompt": "Auf zu fernen Welten: Stell dir vor, du könntest die Planeten unseres Sonnensystems besuchen und dich dort auf eine Waage stellen. Welches Gewicht würde die Waage jeweils anzeigen? (Tabelle: 1 kg Masse wiegt auf Merkur 380 g, Venus 910 g, Erde 1000 g, Mars 380 g, Jupiter 2400 g, Saturn 1100 g, Uranus 900 g, Neptun 1100 g.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "masse-und-gewicht",
+            "multiplikation",
+            "einheiten"
+          ],
+          "trap_note": "Eigenes Körpergewicht in kg mit dem Tabellenwert in g multiplizieren und anschließend sauber in kg umrechnen.",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-6",
+          "number": "6",
+          "tier": "komplex",
+          "page": 191,
+          "image": "IMG_2017.HEIC",
+          "prompt": "Ein Experte hat ausgerechnet, dass alle 180 Billionen Jahre alle Planeten unseres Sonnensystems genau in einer Reihe stehen – also Sonne, Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus und Neptun. Stellt 9 Schüler auf dem Schulhof so auf, dass die Abstände der Planeten von der Sonne maßstabsgetreu dargestellt werden. Hinweis zu 6: Wenn man von Gewicht spricht, meint man umgangssprachlich immer das Gewicht auf der Erde. (Entfernungen von der Sonne in Mio. km: Merkur 59, Venus 108, Erde 150, Mars 228, Jupiter 778, Saturn 1427, Uranus 2870, Neptun 4497.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "grosse-zahlen",
+            "laengen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-7",
+          "number": "7",
+          "tier": "komplex",
+          "page": 191,
+          "image": "IMG_2017.HEIC",
+          "prompt": "Wie viele Kilometer muss man mindestens zurücklegen, um von der Erde zum Neptun zu gelangen. Wie lange dauert die Reise ungefähr, wenn man so schnell wie das Licht reisen könnte? Das Licht legt in einer Stunde rund 1 000 000 000 km zurück. (Entfernung von der Sonne: Erde 150 Mio. km, Neptun 4497 Mio. km.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "grosse-zahlen",
+            "subtraktion",
+            "division",
+            "zeit"
+          ],
+          "trap_note": "Abstand Erde–Neptun ist 4497 Mio. km - 150 Mio. km = 4347 Mio. km; bei 1 Mrd. km/h ergibt das ca. 4,35 Stunden.",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-8",
+          "number": "8",
+          "tier": "komplex",
+          "page": 191,
+          "image": "IMG_2017.HEIC",
+          "prompt": "In spätestens 8 000 000 000 Jahren wird unsere Erde nicht mehr bewohnbar sein, da unsere Sonne stirbt. Deswegen sucht man nach Alternativen. 2011 stand in der Zeitung, dass eine neue Erde entdeckt wurde. Sie gehört zu einer anderen Sonne, dem Stern Kepler 20. Er ist von unserer Erde unglaubliche 10 000 Billionen Kilometer entfernt. Natürlich möchte man gerne zu dieser Erde reisen. Einige Wissenschaftler sagen, dass man in den nächsten 20 Jahren durchaus Raumschiffe bauen könnte, die mehr als 100 000 km in der Stunde zurücklegen. Im Jahr könnte man dann rund eine Milliarde km zurücklegen. Wie viele Jahre würde die Reise zu der neuen Erde in so einem Raumschiff ungefähr dauern? Hinweis zu 8: Mit dieser Geschwindigkeit könnte man in weniger als 30 Minuten einmal um die Erde fliegen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "grosse-zahlen",
+            "division",
+            "sachaufgabe"
+          ],
+          "trap_note": "Billion (10^12) vs. Milliarde (10^9) genau mit Nullen ausschreiben, bevor gekürzt wird.",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-9",
+          "number": "9",
+          "tier": "komplex",
+          "page": 192,
+          "image": "IMG_2018.HEIC",
+          "prompt": "Das Haus der Vierecke: Theresa hat von ihrer Lehrerin eine besondere Aufgabe bekommen: Sie soll die Vierecke in einem Netz strukturieren, sodass man Zusammenhänge gut erkennt. Sie soll besonders berücksichtigen, welche Seiten bei den einzelnen Vierecksarten gleich lang sind, und ob es parallele Seiten gibt. Theresa hat wie folgt begonnen: allgemeines Viereck → Drachenviereck; allgemeines Viereck → Trapez.",
+          "has_diagram": true,
+          "skill_tags": [
+            "geometrie",
+            "vierecke",
+            "haus-der-vierecke",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Ihre Freundin Nele meint, dass das Rechteck zwischen das allgemeine Viereck und das Trapez gesetzt werden muss, weil im Trapez nur zwei Seiten parallel sind. Was meinst du dazu? Begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Die Lehrerin hat ihr gesagt, dass man beim Quadrat aufpassen muss, da hier die Linien wieder zusammenlaufen. Beschreibe, was die Lehrerin damit wohl meint.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Vervollständige das Netz. Arbeitet in verschiedenen Teams und vergleicht eure Lösungen im Anschluss.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-10",
+          "number": "10",
+          "tier": "komplex",
+          "page": 192,
+          "image": "IMG_2018.HEIC",
+          "prompt": "Renovierung: Familie Moritz plant die Renovierung ihrer 3 m hohe Altbauwohnung. Sie möchte alle Wände und alle Decken im Schlafzimmer (4 m lang und 5 m breit), im Kinderzimmer (4 m lang und 3,5 m breit) sowie im Wohnzimmer (5 m lang und 6 m breit) neu streichen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "flaecheninhalt",
+            "rechteck",
+            "sachaufgabe",
+            "geld"
+          ],
+          "trap_note": "Alle 4 Wände + Decke pro Zimmer berechnen (nicht den Boden mitrechnen!).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Berechne die Renovierungskosten, wenn ein 10-ℓ-Eimer, der für 90 m² ausreicht, 27,99 € kostet.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Der Baumarkt bietet auch Eimer mit 5 Liter Wandfarbe ausreichend für 45 m² an (14,99 €). Familie Moritz möchte noch zusätzlich die Wände und die Decke in der Küche (5 m lang und 5 m breit) streichen. Im Baumarkt rät man, drei 10-ℓ-Eimer und einen 5-ℓ-Eimer zu kaufen. Stimmst du diesem Vorschlag zu? Begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-11",
+          "number": "11",
+          "tier": "komplex",
+          "page": 192,
+          "image": "IMG_2018.HEIC",
+          "prompt": "Fußballstadion: Ein Fußballstadion bietet 61 673 Zuschauern Platz. Das Spielfeld ist gerade mal 6 m vom Rand der Tribüne entfernt und misst 105 m × 68 m.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "flaecheninhalt",
+            "multiplikation",
+            "gewicht"
+          ],
+          "trap_note": "Bei 1 : 1000 entspricht 1 m in Wirklichkeit 1 mm auf dem Papier (105 mm × 68 mm).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Fertige eine maßstabsgetreue Skizze des Spielfeldes im Maßstab 1 : 1000 an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Berechne den Flächeninhalt des Spielfeldes.",
+              "expression": "105 m · 68 m",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Berechne, welches Gewicht die Tribünen aushalten müssen, wenn alle Plätze ausverkauft sind. Rechne mit etwa 90 kg pro Zuschauer.",
+              "expression": "61673 · 90 kg",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-12",
+          "number": "12",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Holzklötze: Marvins kleiner Bruder spielt immer noch mit Holzklötzen. Er legt mit gleich großen Klötzen immer unterschiedliche Figuren. Ermittle die Länge der beiden anderen Kanten von einem der Klötze in nebenstehender Figur, wenn seine kürzeste Kantenlänge 1 cm beträgt. Erläutere dein Vorgehen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quader",
+            "raumvorstellung",
+            "laengen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-13",
+          "number": "13",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Gib das Gesamtvolumen der Figur an. Erläutere dein Vorgehen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "volumen",
+            "quader",
+            "multiplikation"
+          ],
+          "trap_note": "Volumen eines Klotzes berechnen und mit der genauen Anzahl der Klötze in der Figur multiplizieren.",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-14",
+          "number": "14",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Prüfe, ob sich durch Hinzufügen weiterer Klötze ein Würfel bauen lässt. Begründe deine Entscheidung. Wie lang wäre die Kantenlänge solch eines Würfels?",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfel",
+            "quader",
+            "teilbarkeit",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-15",
+          "number": "15",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Marvin möchte die Holzklötze mit einer Sprühdose lackieren. Eine Sprühdose mit 400 mℓ reicht für etwa 3 m². Wie viele Holzklötze könnte er damit mindestens besprühen?",
+          "has_diagram": false,
+          "skill_tags": [
+            "oberflaecheninhalt",
+            "quader",
+            "einheiten"
+          ],
+          "trap_note": "3 m² in cm² umrechnen (3 m² = 30 000 cm²), bevor durch den Oberflächeninhalt eines Klotzes in cm² geteilt wird!",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-16",
+          "number": "16",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Getränketransport: Europaletten sind 80 cm breit, 120 cm lang und haben eine Masse von ca. 20 kg. Die Ladefläche des Sattelzuges ist 2,4 m breit und 13,6 m lang. Die Paletten dürfen nicht gestapelt werden. Ermittle die Anzahl der Europaletten, die auf der Ladefläche des Sattelzuges Platz haben. Fertige dazu auch eine Skizze an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "flaecheninhalt",
+            "einheiten",
+            "geometrie",
+            "skizze"
+          ],
+          "trap_note": "2,4 m = 240 cm und 13,6 m = 1360 cm; prüfen, wie die Paletten gedreht werden können (80 cm × 120 cm).",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-17",
+          "number": "17",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Der Sattelzug darf mit höchstens 28 450 kg beladen werden. In jedem Karton sind 12 Flaschen. Auf einer Palette befinden sich 56 Kartons. Die voll gepackte Palette ist 935 kg schwer. Wie viele voll gepackte Paletten darf der Sattelschlepper transportieren, ohne dass er überladen wird? Wie viele Wasserflaschen hat er dann geladen? Runde das Ergebnis auf Tausend.",
+          "has_diagram": false,
+          "skill_tags": [
+            "division",
+            "multiplikation",
+            "runden",
+            "sachaufgabe"
+          ],
+          "trap_note": "Nur ganze Paletten abrunden (keine Überladung!).",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-18",
+          "number": "18",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Wie viele Sattelzüge mit Wasser müssten ungefähr pro Monat in einen Ort mit 1 000 000 Einwohnern fahren, wenn man von 30 Tagen im Monat und 3 Flaschen pro Person und Tag ausgeht?",
+          "has_diagram": false,
+          "skill_tags": [
+            "grosse-zahlen",
+            "multiplikation",
+            "division",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-19",
+          "number": "19",
+          "tier": "komplex",
+          "page": 193,
+          "image": "IMG_2019.HEIC",
+          "prompt": "Schätze, wie viele Flaschen ein Sattelzug transportieren könnte, wenn das Wasser in PET-Flaschen anstatt in Glasflaschen abgefüllt wäre. Eine typische PET-Flasche ist etwa 100 g leichter als eine Glasflasche.",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "einheiten",
+            "sachaufgabe"
+          ],
+          "trap_note": "Gewichtsersparnis pro Palette berechnen (56 · 12 · 100 g = 67,2 kg) und beachten, ob Platz oder Gewicht limitiert.",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-20",
+          "number": "20",
+          "tier": "komplex",
+          "page": 194,
+          "image": "IMG_2020.HEIC",
+          "prompt": "Null gewinnt: Arbeitet zu zweit oder zu dritt. Jeder Spieler erhält zunächst 99 Punkte. Es wird mit zwei Würfeln gewürfelt. Bei jedem Wurf könnt ihr entscheiden, ob ihr die Augenzahlen addieren, subtrahieren oder multiplizieren wollt (z. B. → 6 + 3 = 9; → 6 - 3 = 3; → 3 · 6 = 18). Ziel des Spiels ist es, genau 0 Punkte zu erzielen. Dieses Ziel kann man erreichen, indem man die errechnete Zahl aus beiden Augenzahlen entweder zu den aktuellen Punkten addiert oder davon subtrahiert. Gebt acht, dass euer Punktestand nicht kleiner als 0 wird. Gewonnen hat derjenige, der zuerst 0 Punkte erzielt oder nach 12 Runden der Null am nächsten ist. Tipp: Schreibt euren Punktestand nach jeder Runde auf.",
+          "has_diagram": false,
+          "skill_tags": [
+            "grundrechenarten",
+            "kopfrechnen",
+            "strategie"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "7-komplex-21",
+          "number": "21",
+          "tier": "komplex",
+          "page": 194,
+          "image": "IMG_2020.HEIC",
+          "prompt": "Zahlenmagie",
+          "has_diagram": false,
+          "skill_tags": [
+            "gleichungen",
+            "variablen",
+            "terme"
+          ],
+          "trap_note": "Probe durch Einsetzen nicht vergessen.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Löse das Zahlenrätsel. Schreibe das Zahlenrätsel anschließend als Gleichung und überprüfe deine Lösung durch Einsetzen. ① John denkt sich eine Zahl. Er addiert 27 und erhält 60. Wie heißt die Zahl? ② Olga denkt sich eine Zahl und vermindert sie um 12. Sie erhält 36. Wie heißt die Zahl?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie könnte ein Zahlenrätsel zu der Gleichung lauten? Wie lautet die Lösung? ① 7 · a + 3 = 38; ② (b + 2) + 11 = 20; ③ (c - 3) - 15 = 15",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Denke dir selbst zwei Zahlenrätsel aus und lass sie von deinen Mitschülern lösen. Vergiss nicht, vorher durch Einsetzen zu prüfen, ob deine Gleichung stimmt.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "7-komplex-22",
+          "number": "22",
+          "tier": "komplex",
+          "page": 194,
+          "image": "IMG_2020.HEIC",
+          "prompt": "Dreieckszahlen: Zahlen, die wie in den Bildern in einem Dreieck angeordnet werden können, heißen Dreieckszahlen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenfolgen",
+            "dreieckszahlen",
+            "quadratzahlen",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Ergänze die nächsten drei Bilder der Bilderfolge. Beschreibe, was sich in jedem Bild ändert.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Bestimme die Anzahl der Punkte nach jedem Schritt. Schreibe die Zahlen als Folge auf.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Bestimme eine Vorschrift für Dreieckszahlen und berechne die nächsten drei Dreieckszahlen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Theo behauptet: „Bei Dreieckszahlen wechseln sich immer zwei gerade und zwei ungerade Zahlen ab.“ Hat Theo recht? Begründe.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Zeige mit den Bildern, dass sich die ersten beiden Dreieckszahlen zu einem Quadrat zusammenlegen lassen. Gilt das immer für zwei aufeinander folgende Dreieckszahlen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Finde heraus, welche Dreieckszahlen zusammengelegt werden müssen, damit das Quadrat die Seitenlänge 5 (7; 10; 15) hat.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "7.2",
+      "title": "Methodenkarten",
+      "pages": "196-198",
+      "images": [
+        "IMG_2021.HEIC",
+        "IMG_2022.HEIC",
+        "IMG_2023.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Methodenkarte 5 A: Tipps zur Heftführung",
+          "summary": "Wenn du dein Heft ordentlich führst, hast du immer eine gute Übersicht. Du kannst schneller etwas nachschlagen und leichter für Klassenarbeiten üben. • Nutze ein Heft mit Rand oder lass am Rand immer etwas Platz für Notizen. • Durch einen Umschlag kannst du dein Heft schonen. • Schreibe groß und deutlich deinen Namen, deine Klasse und das Fach auf das Heft. • Beginne neue Eintragungen mit einer Überschrift. • Schreibe das Datum neben die Überschrift. • Führe dein Heft ordentlich: Kennzeichne zum Beispiel Hausaufgaben mit HA und schreibe daneben die Seitenzahl und Nummer der Aufgabe aus dem Buch. • Hebe Regeln und Formeln hervor, zum Beispiel durch einen Kasten als Umrandung oder durch das Schreiben mit einer anderen Farbe.",
+          "terms": [
+            "Heftführung",
+            "Überschrift",
+            "Datum",
+            "Hausaufgaben"
+          ]
+        },
+        {
+          "title": "Methodenkarte 5 B: Sachaufgaben bearbeiten",
+          "summary": "Beim Lösen einer Sach- oder Textaufgabe können dir folgende Schritte helfen: 1. Lies die Aufgabe mehrmals durch. Worum geht es? 2. Verstehst du alle Informationen im Text? Schreibe auf, was gegeben und was gesucht ist. 3. Hilft dir eine Skizze, Tabelle, Formel ...? Was kannst du zuerst berechnen? Welche Rechenoperation (Addition, ...) brauchst du? 4. Führe eine Überschlagsrechnung durch oder schätze, in welcher Größenordnung das Ergebnis liegen müsste. 5. Löse die Aufgabe. Achte besonders darauf, dass du auch später gut nachvollziehen kannst, was du gerechnet hast. 6. Vergleiche das Ergebnis mit der Überschlagsrechnung oder Schätzung. Führe – wenn möglich – eine Probe durch. Lies noch einmal die Aufgabenstellung durch und überlege, ob dein durch Berechnung gewonnenes Ergebnis wirklich die Lösung der Sachaufgabe sein kann. 7. Formuliere einen Antwortsatz.",
+          "terms": [
+            "Sachaufgabe",
+            "Überschlagsrechnung",
+            "Probe",
+            "Antwortsatz"
+          ]
+        },
+        {
+          "title": "Methodenkarte 5 C: Ein Lerntagebuch führen",
+          "summary": "In einem Lerntagebuch schreibst du auf, was du im Mathematikunterricht neu gelernt hast, was du gut oder nicht so gut verstanden hast und was du dir unbedingt merken möchtest. Beachte auch bei einem Lerntagebuch die Tipps zum Führen eines Heftes. Schreibe oben das Datum des Eintrages hin und überlege dir eine Überschrift für den Eintrag (zum Beispiel das Thema der Stunde). Beantworte dann die Fragen: - Was hast du dazugelernt? Was kannst du schon besonders gut? - Was hast du nicht verstanden? Schreibe dir eine Frage auf, die du in der nächsten Stunde deiner Lehrerin oder deinem Lehrer stellen kannst. - Welche Fehler hast du gemacht? Was hast du aus deinen Fehlern gelernt? - Was solltest du noch üben? - Was hat dich besonders interessiert? - Bist du mit deiner Mitarbeit im Unterricht zufrieden? Könntest du dich noch verbessern?",
+          "terms": [
+            "Lerntagebuch",
+            "Reflexion",
+            "Fehleranalyse"
+          ]
+        },
+        {
+          "title": "Methodenkarte 5 D: Tipps für die Arbeit in der Gruppe",
+          "summary": "Bei der Arbeit in einer Gruppe arbeitest du mit anderen Mitschülern zusammen. Natürlich gelten auch dabei die Klassenregeln, die ihr vereinbart habt. Damit Gruppenarbeit gelingt, solltet ihr einige Dinge beachten: 1. Stellt die Tische so auf, dass ihr bei euren Gesprächen andere Gruppen nicht stört. 2. Legt euch die Materialien zurecht, die ihr für die Aufgabe benötigt. 3. Klärt zu Beginn, ob jeder verstanden hat, was genau zu tun ist. 4. Legt eine Uhr auf den Tisch und notiert, wann ihr die Bearbeitung der Aufgabe abgeschlossen haben müsst. Bearbeitet dann die Aufgabenstellung. 5. Alle Gruppenmitglieder beteiligen sich an der Lösung der Aufgabe. Jeder darf ausreden und seine Ideen sagen, während die anderen zuhören. Manchmal ist es hilfreich, dem Redner einen Gegenstand zu geben – nur wer diesen Gegenstand hat, darf etwas sagen. 6. Achtet auf die Zeit, damit ihr pünktlich fertig seid. 7. Wenn Schwierigkeiten auftreten oder ihr nicht weiterkommt, fragt eure Lehrerin oder euren Lehrer. 8. Alle machen sich Notizen und schreiben die Rechenwege und Ergebnisse auf. 9. Helft euch in der Gruppe gegenseitig. Jeder ist für das Ergebnis der Gruppe verantwortlich. Jeder muss das Ergebnis verstehen und vorstellen können.",
+          "terms": [
+            "Gruppenarbeit",
+            "Zeitmanagement",
+            "Verantwortung"
+          ]
+        },
+        {
+          "title": "Methodenkarte 5 E: Ergebnisse an der Tafel vorstellen",
+          "summary": "1. Stell die Aufgabenstellung nochmals mündlich vor, damit jeder weiß, was du präsentierst. 2. Nutze den Platz auf der Tafel gut aus. Beginne oben links – nicht in der Mitte. Schreibe deutlich und groß, sodass es alle Mitschüler lesen können. 3. Erkläre deine Überlegungen. Drehe dich dabei zur Klasse und erkläre alles, was du an der Tafel aufgeschrieben hast. 4. Beantworte die Fragen der Klasse.",
+          "terms": [
+            "Präsentation",
+            "Tafelbild",
+            "Erklären"
+          ]
+        },
+        {
+          "title": "Methodenkarte 5 F: Ergebnisse auf Plakaten präsentieren",
+          "summary": "1. Skizziere den geplanten Aufbau des Plakates in dein Heft. Entscheide dich für die Größe (zum Beispiel DIN A2) und das Format (Hoch- oder Querformat) sowie die Anordnung der Informationen. 2. Nutze den gesamten Platz auf dem Plakat aus. Zeichne die Position wichtiger Elemente (zum Beispiel Bilder) auf dem Plakat mit Bleistift vor. 3. Dein Plakat sollte nicht nur aus Text und Rechnung bestehen. Pfeile, Bilder oder Skizzen helfen, dein Ergebnis besser zu verstehen. Hebe Wichtiges durch einen Kasten oder mit einer anderen Farbe besonders hervor. 4. Schreibe groß und deutlich. Das Plakat sollte aus fünf Metern Entfernung noch gut lesbar sein. Überprüfe die Texte vor dem Übertragen, damit du keine inhaltlichen oder grammatikalischen Fehler abschreibst. Achte auch auf die Rechtschreibung.",
+          "terms": [
+            "Plakat",
+            "Skizze",
+            "Präsentation"
+          ]
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    }
+  ]
+}

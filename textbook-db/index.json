@@ -1,0 +1,895 @@
+{
+  "textbook": "Mathematik Klasse 5 Gymnasium (Cornelsen Fundamente der Mathematik)",
+  "totals": {
+    "chapters": 8,
+    "sections": 73,
+    "wissen": 109,
+    "beispiele": 76,
+    "tasks": 873,
+    "subtasks": 2678,
+    "solutions": 215
+  },
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "slug": "01-natuerliche-zahlen-und-groessen",
+      "title": "Natürliche Zahlen und Größen",
+      "pages": "8-42",
+      "file": "chapters/01-natuerliche-zahlen-und-groessen.json",
+      "image_count": 35,
+      "app_topics": [
+        "01-einheiten-ohne-komma"
+      ],
+      "sections": [
+        {
+          "section_id": "1.1",
+          "title": "Daten erheben und auswerten",
+          "pages": "8-11",
+          "images": [
+            "IMG_1831.HEIC",
+            "IMG_1832.HEIC",
+            "IMG_1833.HEIC",
+            "IMG_1834.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "1.1-streifzug",
+          "title": "Streifzug: Befragungen planen, durchführen und auswerten",
+          "pages": "12",
+          "images": [
+            "IMG_1835.HEIC"
+          ],
+          "task_count": 1
+        },
+        {
+          "section_id": "1.2",
+          "title": "Natürliche Zahlen – große Zahlen",
+          "pages": "13-15",
+          "images": [
+            "IMG_1836.HEIC",
+            "IMG_1837.HEIC",
+            "IMG_1838.HEIC"
+          ],
+          "task_count": 13
+        },
+        {
+          "section_id": "1.3",
+          "title": "Römische Zahlen",
+          "pages": "16-17",
+          "images": [
+            "IMG_1839.HEIC",
+            "IMG_1840.HEIC"
+          ],
+          "task_count": 9
+        },
+        {
+          "section_id": "1.3-streifzug",
+          "title": "Streifzug: Zahlen im Zweiersystem",
+          "pages": "18-19",
+          "images": [
+            "IMG_1841.HEIC",
+            "IMG_1842.HEIC"
+          ],
+          "task_count": 11
+        },
+        {
+          "section_id": "1.4",
+          "title": "Runden",
+          "pages": "20-21",
+          "images": [
+            "IMG_1843.HEIC",
+            "IMG_1844.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "1.5",
+          "title": "Zahlenstrahl",
+          "pages": "22-24",
+          "images": [
+            "IMG_1845.HEIC",
+            "IMG_1846.HEIC",
+            "IMG_1847.HEIC"
+          ],
+          "task_count": 13
+        },
+        {
+          "section_id": "1.6",
+          "title": "Größen schätzen",
+          "pages": "25-27",
+          "images": [
+            "IMG_1848.HEIC",
+            "IMG_1849.HEIC",
+            "IMG_1850.HEIC"
+          ],
+          "task_count": 13
+        },
+        {
+          "section_id": "1.7",
+          "title": "Größen umrechnen",
+          "pages": "28-31",
+          "images": [
+            "IMG_1851.HEIC",
+            "IMG_1852.HEIC",
+            "IMG_1853.HEIC",
+            "IMG_1854.HEIC"
+          ],
+          "task_count": 23
+        },
+        {
+          "section_id": "1.8",
+          "title": "Größen in Kommaschreibweise",
+          "pages": "32-33",
+          "images": [
+            "IMG_1855.HEIC",
+            "IMG_1856.HEIC"
+          ],
+          "task_count": 10
+        },
+        {
+          "section_id": "1.9",
+          "title": "Maßstab",
+          "pages": "34-37",
+          "images": [
+            "IMG_1857.HEIC",
+            "IMG_1858.HEIC",
+            "IMG_1859.HEIC",
+            "IMG_1860.HEIC"
+          ],
+          "task_count": 14
+        },
+        {
+          "section_id": "1.10",
+          "title": "Vermischte Aufgaben",
+          "pages": "38-39",
+          "images": [
+            "IMG_1861.HEIC",
+            "IMG_1862.HEIC"
+          ],
+          "task_count": 9
+        },
+        {
+          "section_id": "1-fundament",
+          "title": "Prüfe dein neues Fundament",
+          "pages": "40-41",
+          "images": [
+            "IMG_1863.HEIC",
+            "IMG_1864.HEIC"
+          ],
+          "task_count": 17
+        },
+        {
+          "section_id": "1-zusammenfassung",
+          "title": "Zusammenfassung",
+          "pages": "42",
+          "images": [
+            "IMG_1865.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "slug": "02-rechnen-mit-natuerlichen-zahlen",
+      "title": "Rechnen mit natürlichen Zahlen",
+      "pages": "43-80",
+      "file": "chapters/02-rechnen-mit-natuerlichen-zahlen.json",
+      "image_count": 38,
+      "app_topics": [
+        "02-schriftliche-subtraktion",
+        "03-fachbegriffe-veraenderung",
+        "04-rechengesetze-klammern",
+        "05-schriftlich-mal-geteilt"
+      ],
+      "sections": [
+        {
+          "section_id": "2.0",
+          "title": "Dein Fundament",
+          "pages": "44-45",
+          "images": [
+            "IMG_1867.HEIC",
+            "IMG_1868.HEIC"
+          ],
+          "task_count": 23
+        },
+        {
+          "section_id": "2.1",
+          "title": "Addieren und Subtrahieren",
+          "pages": "46-49",
+          "images": [
+            "IMG_1869.HEIC",
+            "IMG_1870.HEIC",
+            "IMG_1871.HEIC",
+            "IMG_1872.HEIC"
+          ],
+          "task_count": 23
+        },
+        {
+          "section_id": "2.2",
+          "title": "Multiplizieren und Dividieren",
+          "pages": "50-52",
+          "images": [
+            "IMG_1873.HEIC",
+            "IMG_1874.HEIC",
+            "IMG_1875.HEIC"
+          ],
+          "task_count": 13
+        },
+        {
+          "section_id": "2.3",
+          "title": "Rechnen mit allen Grundrechenarten",
+          "pages": "53-55",
+          "images": [
+            "IMG_1876.HEIC",
+            "IMG_1877.HEIC",
+            "IMG_1878.HEIC"
+          ],
+          "task_count": 18
+        },
+        {
+          "section_id": "2.4",
+          "title": "Rechengesetze der Addition und Multiplikation",
+          "pages": "56-58",
+          "images": [
+            "IMG_1879.HEIC",
+            "IMG_1880.HEIC",
+            "IMG_1881.HEIC"
+          ],
+          "task_count": 11
+        },
+        {
+          "section_id": "2.5",
+          "title": "Distributivgesetz",
+          "pages": "59-61",
+          "images": [
+            "IMG_1882.HEIC",
+            "IMG_1883.HEIC",
+            "IMG_1884.HEIC"
+          ],
+          "task_count": 16
+        },
+        {
+          "section_id": "2.6",
+          "title": "Überschlagsrechnung",
+          "pages": "62-64",
+          "images": [
+            "IMG_1885.HEIC",
+            "IMG_1886.HEIC",
+            "IMG_1887.HEIC"
+          ],
+          "task_count": 14
+        },
+        {
+          "section_id": "2.7",
+          "title": "Schriftliches Addieren und Subtrahieren",
+          "pages": "65-67",
+          "images": [
+            "IMG_1888.HEIC",
+            "IMG_1889.HEIC",
+            "IMG_1890.HEIC"
+          ],
+          "task_count": 15
+        },
+        {
+          "section_id": "2.8",
+          "title": "Schriftliches Multiplizieren und Dividieren",
+          "pages": "68-70",
+          "images": [
+            "IMG_1891.HEIC",
+            "IMG_1892.HEIC",
+            "IMG_1893.HEIC"
+          ],
+          "task_count": 15
+        },
+        {
+          "section_id": "2.9",
+          "title": "Potenzieren",
+          "pages": "71-72",
+          "images": [
+            "IMG_1894.HEIC",
+            "IMG_1895.HEIC"
+          ],
+          "task_count": 10
+        },
+        {
+          "section_id": "2.10",
+          "title": "Terme, Variablen und Gleichungen",
+          "pages": "73-75",
+          "images": [
+            "IMG_1896.HEIC",
+            "IMG_1897.HEIC",
+            "IMG_1898.HEIC"
+          ],
+          "task_count": 15
+        },
+        {
+          "section_id": "2.11",
+          "title": "Vermischte Aufgaben",
+          "pages": "76-77",
+          "images": [
+            "IMG_1899.HEIC",
+            "IMG_1900.HEIC"
+          ],
+          "task_count": 11
+        },
+        {
+          "section_id": "2.12",
+          "title": "Prüfe dein neues Fundament",
+          "pages": "78-79",
+          "images": [
+            "IMG_1901.HEIC",
+            "IMG_1902.HEIC"
+          ],
+          "task_count": 22
+        },
+        {
+          "section_id": "2.13",
+          "title": "Zusammenfassung",
+          "pages": "80",
+          "images": [
+            "IMG_1903.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 3,
+      "slug": "03-grundbegriffe-der-geometrie",
+      "title": "Grundbegriffe der Geometrie",
+      "pages": "81-116",
+      "file": "chapters/03-grundbegriffe-der-geometrie.json",
+      "image_count": 36,
+      "app_topics": [],
+      "sections": [
+        {
+          "section_id": "3-intro",
+          "title": "Kapiteleinstieg: Grundbegriffe der Geometrie",
+          "pages": "81",
+          "images": [
+            "IMG_1904.HEIC"
+          ],
+          "task_count": 0
+        },
+        {
+          "section_id": "3-fundament",
+          "title": "Dein Fundament",
+          "pages": "82-83",
+          "images": [
+            "IMG_1905.HEIC",
+            "IMG_1906.HEIC"
+          ],
+          "task_count": 14
+        },
+        {
+          "section_id": "3.1",
+          "title": "Senkrecht und parallel zueinander",
+          "pages": "84-87",
+          "images": [
+            "IMG_1907.HEIC",
+            "IMG_1908.HEIC",
+            "IMG_1909.HEIC",
+            "IMG_1910.HEIC"
+          ],
+          "task_count": 13
+        },
+        {
+          "section_id": "3-streifzug",
+          "title": "Streifzug: Parallelverschiebung",
+          "pages": "88-89",
+          "images": [
+            "IMG_1911.HEIC",
+            "IMG_1912.HEIC"
+          ],
+          "task_count": 4
+        },
+        {
+          "section_id": "3.2",
+          "title": "Vierecke",
+          "pages": "90-93",
+          "images": [
+            "IMG_1913.HEIC",
+            "IMG_1914.HEIC",
+            "IMG_1915.HEIC",
+            "IMG_1916.HEIC"
+          ],
+          "task_count": 16
+        },
+        {
+          "section_id": "3.3",
+          "title": "Kreise",
+          "pages": "94-95",
+          "images": [
+            "IMG_1917.HEIC",
+            "IMG_1918.HEIC"
+          ],
+          "task_count": 10
+        },
+        {
+          "section_id": "3.4",
+          "title": "Koordinaten",
+          "pages": "96-99",
+          "images": [
+            "IMG_1919.HEIC",
+            "IMG_1920.HEIC",
+            "IMG_1921.HEIC",
+            "IMG_1922.HEIC"
+          ],
+          "task_count": 11
+        },
+        {
+          "section_id": "3.5",
+          "title": "Grundkörper",
+          "pages": "100-103",
+          "images": [
+            "IMG_1923.HEIC",
+            "IMG_1924.HEIC",
+            "IMG_1925.HEIC",
+            "IMG_1926.HEIC"
+          ],
+          "task_count": 11
+        },
+        {
+          "section_id": "3.6",
+          "title": "Körpernetze",
+          "pages": "104-107",
+          "images": [
+            "IMG_1927.HEIC",
+            "IMG_1928.HEIC",
+            "IMG_1929.HEIC",
+            "IMG_1930.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "3.7",
+          "title": "Schrägbild eines Quaders",
+          "pages": "108-111",
+          "images": [
+            "IMG_1931.HEIC",
+            "IMG_1932.HEIC",
+            "IMG_1933.HEIC",
+            "IMG_1934.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "3.8",
+          "title": "Vermischte Aufgaben",
+          "pages": "112-113",
+          "images": [
+            "IMG_1935.HEIC",
+            "IMG_1936.HEIC"
+          ],
+          "task_count": 8
+        },
+        {
+          "section_id": "3-fundament-neu",
+          "title": "Prüfe dein neues Fundament",
+          "pages": "114-115",
+          "images": [
+            "IMG_1937.HEIC",
+            "IMG_1938.HEIC"
+          ],
+          "task_count": 17
+        },
+        {
+          "section_id": "3-zusammenfassung",
+          "title": "Zusammenfassung",
+          "pages": "116",
+          "images": [
+            "IMG_1939.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 4,
+      "slug": "04-flaecheninhalt-und-umfang",
+      "title": "Flächeninhalt und Umfang",
+      "pages": "117-144",
+      "file": "chapters/04-flaecheninhalt-und-umfang.json",
+      "image_count": 30,
+      "app_topics": [],
+      "sections": [
+        {
+          "section_id": "4-fundament",
+          "title": "Dein Fundament",
+          "pages": "118-119",
+          "images": [
+            "IMG_1941.HEIC",
+            "IMG_1942.HEIC"
+          ],
+          "task_count": 19
+        },
+        {
+          "section_id": "4.1",
+          "title": "Flächen vergleichen",
+          "pages": "120-123",
+          "images": [
+            "IMG_1943.HEIC",
+            "IMG_1944.HEIC",
+            "IMG_1945.HEIC",
+            "IMG_1946.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "4.2",
+          "title": "Flächeneinheiten",
+          "pages": "124-127",
+          "images": [
+            "IMG_1947.HEIC",
+            "IMG_1948.HEIC",
+            "IMG_1949.HEIC",
+            "IMG_1950.HEIC"
+          ],
+          "task_count": 19
+        },
+        {
+          "section_id": "4.3",
+          "title": "Flächeninhalt eines Rechtecks",
+          "pages": "128-131",
+          "images": [
+            "IMG_1951.HEIC",
+            "IMG_1952.HEIC",
+            "IMG_1953.HEIC",
+            "IMG_1954.HEIC"
+          ],
+          "task_count": 20
+        },
+        {
+          "section_id": "4.4",
+          "title": "Flächeninhalt von zusammengesetzten Figuren",
+          "pages": "132-133",
+          "images": [
+            "IMG_1955.HEIC",
+            "IMG_1956.HEIC"
+          ],
+          "task_count": 5
+        },
+        {
+          "section_id": "4.5",
+          "title": "Umfang",
+          "pages": "134-136",
+          "images": [
+            "IMG_1957.HEIC",
+            "IMG_1958.HEIC",
+            "IMG_1959.HEIC"
+          ],
+          "task_count": 17
+        },
+        {
+          "section_id": "4-streifzug",
+          "title": "Streifzug: Modellieren",
+          "pages": "137-138",
+          "images": [
+            "IMG_1960.HEIC",
+            "IMG_1961.HEIC"
+          ],
+          "task_count": 6
+        },
+        {
+          "section_id": "4.6",
+          "title": "Vermischte Aufgaben",
+          "pages": "139-141",
+          "images": [
+            "IMG_1962.HEIC",
+            "IMG_1963.HEIC",
+            "IMG_1964.HEIC",
+            "IMG_1965.HEIC",
+            "IMG_1966.HEIC"
+          ],
+          "task_count": 11
+        },
+        {
+          "section_id": "4-pruefe",
+          "title": "Prüfe dein neues Fundament",
+          "pages": "142-143",
+          "images": [
+            "IMG_1967.HEIC",
+            "IMG_1968.HEIC"
+          ],
+          "task_count": 16
+        },
+        {
+          "section_id": "4-zusammenfassung",
+          "title": "Zusammenfassung",
+          "pages": "144",
+          "images": [
+            "IMG_1969.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 5,
+      "slug": "05-volumen-und-oberflaecheninhalt",
+      "title": "Volumen und Oberflächeninhalt",
+      "pages": "145-168",
+      "file": "chapters/05-volumen-und-oberflaecheninhalt.json",
+      "image_count": 24,
+      "app_topics": [],
+      "sections": [
+        {
+          "section_id": "5-fundament",
+          "title": "Dein Fundament",
+          "pages": "146-147",
+          "images": [
+            "IMG_1971.HEIC",
+            "IMG_1972.HEIC"
+          ],
+          "task_count": 17
+        },
+        {
+          "section_id": "5.1",
+          "title": "Körper vergleichen",
+          "pages": "148-150",
+          "images": [
+            "IMG_1973.HEIC",
+            "IMG_1974.HEIC",
+            "IMG_1975.HEIC"
+          ],
+          "task_count": 10
+        },
+        {
+          "section_id": "5.2",
+          "title": "Volumeneinheiten",
+          "pages": "151-153",
+          "images": [
+            "IMG_1976.HEIC",
+            "IMG_1977.HEIC",
+            "IMG_1978.HEIC"
+          ],
+          "task_count": 17
+        },
+        {
+          "section_id": "5.3",
+          "title": "Volumen eines Quaders",
+          "pages": "154-156",
+          "images": [
+            "IMG_1979.HEIC",
+            "IMG_1980.HEIC",
+            "IMG_1981.HEIC"
+          ],
+          "task_count": 14
+        },
+        {
+          "section_id": "5.4",
+          "title": "Oberflächeninhalt eines Quaders",
+          "pages": "157-159",
+          "images": [
+            "IMG_1982.HEIC",
+            "IMG_1983.HEIC",
+            "IMG_1984.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "5.5",
+          "title": "Zusammengesetzte Körper",
+          "pages": "160-162",
+          "images": [
+            "IMG_1985.HEIC",
+            "IMG_1986.HEIC",
+            "IMG_1987.HEIC"
+          ],
+          "task_count": 9
+        },
+        {
+          "section_id": "5.6",
+          "title": "Vermischte Aufgaben",
+          "pages": "163-165",
+          "images": [
+            "IMG_1988.HEIC",
+            "IMG_1989.HEIC",
+            "IMG_1990.HEIC"
+          ],
+          "task_count": 14
+        },
+        {
+          "section_id": "5-pruefe",
+          "title": "Prüfe dein neues Fundament",
+          "pages": "166-167",
+          "images": [
+            "IMG_1991.HEIC",
+            "IMG_1992.HEIC"
+          ],
+          "task_count": 15
+        },
+        {
+          "section_id": "5-zusammenfassung",
+          "title": "Zusammenfassung",
+          "pages": "168",
+          "images": [
+            "IMG_1993.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 6,
+      "slug": "06-teilbarkeit",
+      "title": "Teilbarkeit",
+      "pages": "169-188",
+      "file": "chapters/06-teilbarkeit.json",
+      "image_count": 20,
+      "app_topics": [],
+      "sections": [
+        {
+          "section_id": "6-fundament",
+          "title": "Dein Fundament",
+          "pages": "170-171",
+          "images": [
+            "IMG_1995.HEIC",
+            "IMG_1996.HEIC"
+          ],
+          "task_count": 21
+        },
+        {
+          "section_id": "6.1",
+          "title": "Teiler und Vielfache",
+          "pages": "172-174",
+          "images": [
+            "IMG_1997.HEIC",
+            "IMG_1998.HEIC",
+            "IMG_1999.HEIC"
+          ],
+          "task_count": 20
+        },
+        {
+          "section_id": "6.2",
+          "title": "Teilbarkeit von Summen",
+          "pages": "175-176",
+          "images": [
+            "IMG_2001.HEIC",
+            "IMG_2002.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "6-streifzug",
+          "title": "Streifzug: Spiel: Teiler-Labyrinth",
+          "pages": "177",
+          "images": [
+            "IMG_2003.HEIC"
+          ],
+          "task_count": 2
+        },
+        {
+          "section_id": "6.3",
+          "title": "Teilbarkeitsregeln",
+          "pages": "178-180",
+          "images": [
+            "IMG_2004.HEIC",
+            "IMG_2005.HEIC",
+            "IMG_2006.HEIC"
+          ],
+          "task_count": 17
+        },
+        {
+          "section_id": "6.4",
+          "title": "Primzahlen",
+          "pages": "181-182",
+          "images": [
+            "IMG_2007.HEIC",
+            "IMG_2008.HEIC"
+          ],
+          "task_count": 14
+        },
+        {
+          "section_id": "6.5",
+          "title": "Gemeinsame Teiler und gemeinsame Vielfache",
+          "pages": "183-184",
+          "images": [
+            "IMG_2009.HEIC",
+            "IMG_2010.HEIC"
+          ],
+          "task_count": 12
+        },
+        {
+          "section_id": "6.6",
+          "title": "Vermischte Aufgaben",
+          "pages": "185",
+          "images": [
+            "IMG_2011.HEIC"
+          ],
+          "task_count": 6
+        },
+        {
+          "section_id": "6-pruefe",
+          "title": "Prüfe dein neues Fundament",
+          "pages": "186-187",
+          "images": [
+            "IMG_2012.HEIC",
+            "IMG_2013.HEIC"
+          ],
+          "task_count": 23
+        },
+        {
+          "section_id": "6-zusammenfassung",
+          "title": "Zusammenfassung",
+          "pages": "188",
+          "images": [
+            "IMG_2014.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 7,
+      "slug": "07-komplexe-aufgaben-und-methoden",
+      "title": "Komplexe Aufgaben & Methodenkarten",
+      "pages": "189-198",
+      "file": "chapters/07-komplexe-aufgaben-und-methoden.json",
+      "image_count": 9,
+      "app_topics": [],
+      "sections": [
+        {
+          "section_id": "7.1",
+          "title": "Komplexe Aufgaben",
+          "pages": "189-194",
+          "images": [
+            "IMG_2015.HEIC",
+            "IMG_2016.HEIC",
+            "IMG_2017.HEIC",
+            "IMG_2018.HEIC",
+            "IMG_2019.HEIC",
+            "IMG_2020.HEIC"
+          ],
+          "task_count": 22
+        },
+        {
+          "section_id": "7.2",
+          "title": "Methodenkarten",
+          "pages": "196-198",
+          "images": [
+            "IMG_2021.HEIC",
+            "IMG_2022.HEIC",
+            "IMG_2023.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    },
+    {
+      "chapter_number": 9,
+      "slug": "09-loesungen-und-anhang",
+      "title": "Anhang & Lösungen",
+      "pages": "199-212",
+      "file": "chapters/09-loesungen-und-anhang.json",
+      "image_count": 14,
+      "app_topics": [],
+      "sections": [
+        {
+          "section_id": "9.0",
+          "title": "Lösungen (Übersicht)",
+          "pages": "199-212",
+          "images": [
+            "IMG_2024.HEIC",
+            "IMG_2025.HEIC",
+            "IMG_2026.HEIC",
+            "IMG_2027.HEIC",
+            "IMG_2028.HEIC",
+            "IMG_2029.HEIC",
+            "IMG_2030.HEIC",
+            "IMG_2031.HEIC",
+            "IMG_2032.HEIC",
+            "IMG_2033.HEIC",
+            "IMG_2034.HEIC",
+            "IMG_2035.HEIC",
+            "IMG_2036.HEIC",
+            "IMG_2037.HEIC"
+          ],
+          "task_count": 0
+        }
+      ]
+    }
+  ]
+}

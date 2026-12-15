@@ -1,0 +1,1991 @@
+{
+  "chapter_number": 9,
+  "slug": "09-loesungen-und-anhang",
+  "title": "Anhang & Lösungen",
+  "pages": "199-212",
+  "images": [
+    "IMG_2024.HEIC",
+    "IMG_2025.HEIC",
+    "IMG_2026.HEIC",
+    "IMG_2027.HEIC",
+    "IMG_2028.HEIC",
+    "IMG_2029.HEIC",
+    "IMG_2030.HEIC",
+    "IMG_2031.HEIC",
+    "IMG_2032.HEIC",
+    "IMG_2033.HEIC",
+    "IMG_2034.HEIC",
+    "IMG_2035.HEIC",
+    "IMG_2036.HEIC",
+    "IMG_2037.HEIC"
+  ],
+  "app_topics": [],
+  "sections": [
+    {
+      "section_id": "9.0",
+      "title": "Lösungen (Übersicht)",
+      "pages": "199-212",
+      "images": [
+        "IMG_2024.HEIC",
+        "IMG_2025.HEIC",
+        "IMG_2026.HEIC",
+        "IMG_2027.HEIC",
+        "IMG_2028.HEIC",
+        "IMG_2029.HEIC",
+        "IMG_2030.HEIC",
+        "IMG_2031.HEIC",
+        "IMG_2032.HEIC",
+        "IMG_2033.HEIC",
+        "IMG_2034.HEIC",
+        "IMG_2035.HEIC",
+        "IMG_2036.HEIC",
+        "IMG_2037.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Körper und Körpernetze (S. 212)",
+          "content": "Quader & Quadernetz: V = a · b · c. Würfel & Würfelnetz: V = a · a · a = a³. Es gibt 11 verschiedene Würfelnetze. Würfelschrägbilder: Kavalierperspektive (nicht sichtbare Kanten weggelassen oder gestrichelt) sowie Kantenmodelle (Sichtweise von unten links / von oben rechts)."
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    }
+  ],
+  "solutions": [
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 6,
+      "task_number": "1",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 9   b) 21   c) 8"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 6,
+      "task_number": "2",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) Tabelle (Anzahl der richtigen Antworten → Anzahl der Kinder): 8 → 0; 7 → 1; 6 → 5; 5 → 4; 4 → 3; 3 → 4; 2 → 2; 1 → 2; 0 → 2   b) 4 Kinder hatten drei richtige Antworten.   c) 10 Kinder hatten weniger als 4 richtige Antworten.   d) 12 Kinder hatten mehr als drei richtige und weniger als sieben richtige Antworten.   e) 5 Kinder hatten nur zwei falsche Antworten."
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 6,
+      "task_number": "3",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) Tabelle (Alter der Kinder der Klasse 5a in Jahren → Anzahl der Kinder): 10 → 9; 11 → 13; 12 → 2   b) 13   c) 15   d) 24"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 6,
+      "task_number": "4",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) achttausendachthundertachtundachtzig   b) 7808: siebentausendachthundertacht"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 6,
+      "task_number": "5",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "Stellenwerttafel (T | H | Z | E): a) 719: 7 | 1 | 9   b) 4010: 4 | 0 | 1 | 0   c) 2401: 2 | 4 | 0 | 1   d) 517: 5 | 1 | 7   e) 9987: 9 | 9 | 8 | 7   f) 1005: 1 | 0 | 0 | 5   g) 5780: 5 | 7 | 8 | 0   h) 2500: 2 | 5 | 0 | 0"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "6",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 4502   b) 3502; 4402; 4501   c) 5502; 4602; 4512; 4503"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "7",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) Einer   b) Zehner   c) Hunderter   d) Einer"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "8",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 12 > 17   b) 23 > 13   c) 89 < 98   d) 31 > 13"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "9",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 1 < 4 < 9 < 11   b) 9 < 17 < 19 < 23   c) 10 < 40 < 50 < 90   d) 0 < 5 < 18 < 27 < 31"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "10",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 19 > 11 > 7 > 5   b) 150 > 100 > 50 > 25   c) 79 > 66 > sechzig (60) > 59   d) 550 > 301 > dreihundert (300) > 99"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "11",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 0 < 1   b) 18 < 19   c) 79 > 78   d) 62 > 61 oder 60"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "12",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) A: 2; B: 5; C: 7; D: 10   b) A: 2; B: 6; C: 12; D: 17   c) A: 1; B: 6; C: 12; D: 16"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "13",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) z. B. 13, 22, 38   b) z. B. 2, 3, 4   c) 20, 21, 22"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Dein Fundament (S. 6/7)",
+      "target_page": 7,
+      "task_number": "14",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) 2   b) 7   c) 16"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "1",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) Strichliste & Häufigkeit: Eintracht Frankfurt: 8; Bayern München: 5; Mainz 05: 5; Hamburger SV: 4; VfL Wolfsburg: 1; Borussia Dortmund: 2; Schalke 04: 1   b) Säulendiagramm (Anzahl 0–10 nach Vereinen)   c) Häufigkeit: Eintracht Frankfurt: 11; Bayern München: 6; Mainz 05: 4; VfL Wolfsburg: 1; Borussia Dortmund: 3; SV Darmstadt 98: 4"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "2",
+      "source_page": 200,
+      "image": "IMG_2025.HEIC",
+      "solution_text": "a) einhundertdreiundzwanzigtausendvierhundertfünfzig   b) 11 500 001"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "3",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "8949 < 83 315 < 83 402 < 85 000 < 91 022 < 787 345"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "4",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 310; 2040; 1850   b) 100; 6700; 73 900   c) 15 000; 0; 100 000"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "5",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) Auf Tausender gerundet: 39 000 Zuschauer   b) Runden nicht sinnvoll, da der Schuh genau passen muss.   c) Die Zahl ist vermutlich schon gerundet. Man könnte noch weiter runden: 200 000 kg = 200 t   d) Telefonnummern können nicht gerundet werden.   e) Die Zahl ist vermutlich schon gerundet. Man könnte noch weiter runden: 2 000 000 Menschen"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "6",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) Zahlenstrahl (0 bis 24): Markierungen bei 2, 5, 8, 13, 17, 21, 24   b) Zahlenstrahl (0 bis 600): Markierungen bei 50, 200, 325, 475, 600"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 40,
+      "task_number": "7",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 70 cm = 700 mm   b) 23 t = 23 000 kg   c) 7 min = 420 s   d) 470 cm = 47 dm   e) 800 dm = 80 000 mm   f) 420 min = 7 h   g) 10 kg = 10 000 000 mg   h) 550 000 mm = 550 m"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 41,
+      "task_number": "8",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 5,6 dm = 56 cm   b) 14,5 t = 14 500 kg   c) 2,875 m = 2875 mm   d) 10,90 € = 1090 Cent   e) 0,04 kg = 40 g   f) 30,15 km = 30 150 m"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 41,
+      "task_number": "9",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "Länge: 0,43 m; 0,00043 km   Gewicht: 263 g"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 41,
+      "task_number": "10",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 22:10 Uhr   b) 4 Stunden 14 Minuten"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 41,
+      "task_number": "11",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "90 cm lang und 50 cm breit."
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 41,
+      "task_number": "12",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "720 m"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Prüfe dein neues Fundament (S. 40/41)",
+      "target_page": 41,
+      "task_number": "13",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 13 000 Umdrehungen   b) 3000 s, also 50 min   c) individuelle Lösungen"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Wiederholungsaufgaben (S. 41)",
+      "target_page": 41,
+      "task_number": "1",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 4 + 14 = 18   b) 5 · 4 = 20   c) 48 - 19 = 29"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Wiederholungsaufgaben (S. 41)",
+      "target_page": 41,
+      "task_number": "2",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 104   b) 110   c) 60"
+    },
+    {
+      "chapter_ref": "Kapitel 1: Natürliche Zahlen und Größen",
+      "section_ref": "Wiederholungsaufgaben (S. 41)",
+      "target_page": 41,
+      "task_number": "3",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "Größte Zahl: 983, kleinste Zahl: 389"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "1",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 47   b) 13   c) 69   d) 25   e) 20   f) 67   g) 115   h) 112"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "2",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 45   b) 18   c) 59   d) 96   e) 100   f) 12   g) 150   h) 40"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "3",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 5 + 15 = 20   b) 56 + 21 = 77   c) 27 - 20 = 7   d) 44 - 6 = 38"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "4",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) richtig   b) 36 + 24 = 60   c) 100 - 33 = 67   d) 76 - 41 = 35"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "5",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "Zum Beispiel 19 + 8 = 27; 10 + 17 = 27"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "6",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "24 - 17 = 7: Es können 7 Kinder nicht schwimmen."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "7",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "55 kg + 47 kg = 102 kg. Ja, zusammen sind sie schwerer als 100 kg."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "8",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 72   b) 54   c) 64   d) 56   e) 420   f) 480   g) 55   h) 400"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "9",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 4   b) 9   c) 8   d) 8   e) 80   f) 84   g) 30   h) 25"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "10",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 7 · 9 = 63   b) 42 : 6 = 7   c) 9 · 6 = 54   d) 4 : 4 = 1"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "11",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) 12 : 4 = 3   b) 6 · 3 = 18   c) 210 : 30 = 7   d) richtig"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "12",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "Zum Beispiel 6 · 10 = 60; 2 · 30 = 60; 5 · 12 = 60"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "13",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "30 Cent"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 44,
+      "task_number": "14",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "400 cm = 4 m"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "15",
+      "source_page": 201,
+      "image": "IMG_2026.HEIC",
+      "solution_text": "a) T H Z E | 1 8 9 7: eintausendachthundertsiebenundneunzig   b) ZT T H Z E | 2 5 4 0 7: fünfundzwanzigtausendvierhundertsieben   c) T H Z E | 9 0 9 8: neuntausendachtundneunzig   d) HT ZT T H Z E | 2 2 8 6 1 5: zweihundertachtundzwanzigtausendsechshundertfünfzehn   e) ZT T H Z E | 2 5 0 0 0: fünfundzwanzigtausend   f) HT ZT T H Z E | 2 0 1 5 0 0: zweihunderteintausendfünfhundert   g) M HT ZT T H Z E | 2 0 0 0 0 0 0: zwei Millionen   h) ZM M HT ZT T H Z E | 1 0 8 0 0 0 0 0: zehn Millionen achthunderttausend"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "16",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 5000, 6000, 7000, 8000, 9000, 10 000   b) 600, 800, 1000, 1200, 1400, 1600, 1800   c) 100, 125, 150, 175, 200, 225, 250, 275, 300   d) 100 000, 400 000, 700 000, 1 000 000"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "17",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 200, 400, 800, 1600   b) 6000, 12 000, 24 000, 48 000   c) 50, 100, 200, 400   d) 80 000, 160 000, 320 000, 640 000"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "18",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 800, 400, 200, 100   b) 40 000, 20 000, 10 000, 5000   c) 200, 100, 50, 25   d) 240 000, 120 000, 60 000, 30 000"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "19",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 5000   b) 1270   c) 19 000   d) 1000"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "20",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 7 · 8 = 56   b) 49 : 7 = 7   c) 2 · 2 = 4   d) 140 - 70 = 70   e) 12 + 0 = 12   f) 132 - 5 = 127   g) 0 · 39 = 0   h) 100 : 50 = 2"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "21",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "Insgesamt 25 + 17 = 42 Personen. In 6 Boote passen 6 · 8 = 48 Personen, in 5 Boote nur 5 · 8 = 40. Es müssen also 6 Boote ausgeliehen werden. In jedem sitzen dann nur 7 Personen."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "22",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 6 (+3)-> 9 (·2)-> 18 (-7)-> 11   b) 9 (·5)-> 45 (-3)-> 42 (:7)-> 6 (:2)-> 3"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Dein Fundament (S. 44/45)",
+      "target_page": 45,
+      "task_number": "23",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) Zahlenmauern: (1) 12 / 5, 7 / 2, 3, 4   (2) 48 / 6, 42 / 3, 3, 39   (3) 300 / 285, 15 / 273, 12, 3   b) Sie vergrößert sich um 2 auf 14."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "1",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 103   b) 179   c) 84   d) 382   e) 144   f) 435   g) 61   h) 13"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "2",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 51   b) 55   c) 84   d) 360   e) 12   f) 21   g) 108   h) 17"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "3",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 13   b) nicht möglich   c) 0   d) 0"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "4",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 64   b) 6   c) 164   d) 13   e) 4   f) 534"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "5",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) (3 + 6) · 5 = 45   b) 5 - 18 : (6 + 3) = 3   c) (19 - 3) : (3 + 5) = 2"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "6",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 14 + 12 · 6 = 96 (Rechenbaum: 12 · 6 = 72; 14 + 72 = 86)   b) (67 - 11) : (3 + 5) = 7 (Rechenbaum: 67 - 11 = 56; 3 + 5 = 8; 56 : 8 = 7)"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "7",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 1445   b) 7900   c) 120   d) 480   e) 260   f) 995"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "8",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 13 000   b) 23 700   c) 14 200   d) 32 000   e) 140 000   f) 30 000   g) 45   h) 40"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "9",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 3000 + 11 000 = 14 000; schriftlich: 3456 + 11 347 = 14 803   b) 8000 - 4000 = 4000; schriftlich: 7863 - 3673 = 4190   c) 30 · 6000 = 180 000; schriftlich: 32 · 5609 = 179 488   d) 9000 : 6 = 1500; schriftlich: 9708 : 6 = 1618"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "10",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) 1230   b) 284 970"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "11",
+      "source_page": 202,
+      "image": "IMG_2027.HEIC",
+      "solution_text": "a) Ines hat bei der Addition der Hunderttausender den Übertrag vergessen. Richtig: 234 609 + 376 011 = 610 620   b) Richtig.   c) Ines hat bei den Zehntausendern addiert statt zu subtrahieren. Richtig: 10 962 - 7753 = 3209   d) Ines hat vergessen, die Zwischenergebnisse an die richtigen Stellen anzuordnen. Richtig: 746 · 42 = 31 332"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "12",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) 7 Rest 4   b) 405 Rest 1   c) 1237 Rest 7   d) 199 Rest 4"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 78,
+      "task_number": "13",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "(1) x = 6   (2) x = 3   (3) x = 1   (4) x = 4"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 79,
+      "task_number": "14",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) 81   b) 216   c) 500   d) 12 000   e) 26   f) 34   g) 81   h) 72"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 79,
+      "task_number": "15",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Term: 9 · (x + 3); Lösung: 9 · (23 + 25 + 24 + 3) = 675. Frau Specht muss insgesamt 675 € bezahlen."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 79,
+      "task_number": "16",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "90 · 24 · 60 = 129 600. Das Herz eines Zwölfjährigen schlägt etwa 129 600-mal am Tag."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Prüfe dein neues Fundament (S. 78/79)",
+      "target_page": 79,
+      "task_number": "17",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Gleichung: 1592 = 60 · 14 + 8 · x; Lösung: x = 94. Es kamen 154 Besucher."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Wiederholungsaufgaben (S. 79)",
+      "target_page": 79,
+      "task_number": "1",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Zeichenübung"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Wiederholungsaufgaben (S. 79)",
+      "target_page": 79,
+      "task_number": "2",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) ca. 2 bis 5 g   b) ca. 100 bis 240 g   c) ca. 1 t"
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Wiederholungsaufgaben (S. 79)",
+      "target_page": 79,
+      "task_number": "3",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Der Film endet um 21:10 Uhr."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Wiederholungsaufgaben (S. 79)",
+      "target_page": 79,
+      "task_number": "4",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "68 : 8 = 8 Rest 4. Die Gruppe braucht 9 Kleinbusse, da 8 Busse nicht reichen."
+    },
+    {
+      "chapter_ref": "Kapitel 2: Rechnen mit natürlichen Zahlen",
+      "section_ref": "Wiederholungsaufgaben (S. 79)",
+      "target_page": 79,
+      "task_number": "5",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "3 m; 9 s; 2 h; 8 g; 5 cm; 20 min; 3 s; 99 g; 12 €; 5 h"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "1",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) 2 cm   b) 7,2 cm   c) 7,9 cm   d) 2,7 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "2",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) 2 cm   b) 3,5 cm   c) 2,7 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "3",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) Strecke AB = 3 cm   b) Strecke AB = 25 mm   c) Strecke AB = 5,7 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "4",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) Zwei Strecken der Länge 3 cm (mit gemeinsamem Endpunkt oder sich schneidend)   b) Zwei parallele Strecken der Länge 3 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "5",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Beide Linien sind gleich lang. Durch die Pfeilspitzen entsteht der Eindruck, die untere sei länger."
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "6",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) Dreieck TUS im Karogitter   b) Viereck ERVJ im Karogitter   c) Fünfeck KNUTP mit Diagonalen im Karogitter"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "7",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Dreiecke: b); c); j)   Vierecke: a); d); f); g); i)   Quadrate: f)   Rechtecke: a); f); g)"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 82,
+      "task_number": "8",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Zeichenübung"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 83,
+      "task_number": "9",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "Quader: b); g); i)   Kegel: d); f)   Kugeln: e)   Pyramiden: c); j)   Würfel: g)   Zylinder: a); h)"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 83,
+      "task_number": "10",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) 4 Dreiecke; 4 Vierecke   b) 2 Dreiecke; 4 Vierecke   c) 3 Dreiecke; 3 Vierecke"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 83,
+      "task_number": "11",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) A: 3; B: 5; C: 8; D: 10   b) A: 15; B: 25; C: 40; D: 50"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 83,
+      "task_number": "12",
+      "source_page": 203,
+      "image": "IMG_2028.HEIC",
+      "solution_text": "a) Zahlenstrahl (0 bis 13): Markierungen bei 3, 7, 9, 12   b) Zahlenstrahl (0 bis 60): Markierungen bei 10, 15, 25, 40, 50"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 83,
+      "task_number": "13",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "a) Zahlenstrahl (0 bis 13): Markierungen bei 1, 3, 6, 8, 11   b) Zahlenstrahl (0 bis 70): Markierungen bei 0, 5, 20, 40, 65   c) Zahlenstrahl (0 bis 800): Markierungen bei 100, 150, 300, 500, 750"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Dein Fundament (S. 82/83)",
+      "target_page": 83,
+      "task_number": "14",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "a) A: 25; B: 150; C: 200; D: 250   b) A: 52; B: 55; C: 58; D: 60"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 114,
+      "task_number": "1",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "a) e und f sind zueinander senkrecht.   b) g und h sind zueinander parallel."
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 114,
+      "task_number": "2",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "Zeichnung: Parallelen e und f im Abstand 1,5 cm, senkrechte Gerade g"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 114,
+      "task_number": "3",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "Zeichnungen mit Diagonalen: a) Rechteck   b) Quadrat   c) Parallelogramm   d) Drachenviereck   e) Raute"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 114,
+      "task_number": "4",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "Koordinatensystem mit A(1|2), B(2|1). Mögliche Lösungen: a) C_a(4|3) und D_a(3|4)   b) C_b(4|1) und D_b(5|2)   c) C_c(3|2) und D_c(2|5)"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 114,
+      "task_number": "5",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "a) Rechteck und Quadrat   b) Quadrat und Raute   c) Quadrat   d) Trapez   e) Rechteck, Quadrat, Parallelogramm, Raute"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 114,
+      "task_number": "6",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "Tabelle (a) Ecken | Kanten | b) Flächen): (1) 8 | 12 | 6 Quadrate   (2) 8 | 12 | 2 Quadrate und 4 Rechtecke   (3) 5 | 8 | 1 Quadrat und 4 Dreiecke   (4) 12 | 18 | 2 Sechsecke und 6 Rechtecke"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "7",
+      "source_page": 204,
+      "image": "IMG_2029.HEIC",
+      "solution_text": "Zusammenstoßende Kanten haben die gleiche Ziffer. a) Würfelnetz mit Kantenbeschriftung 1–7   b) kein Würfelnetz   c) Würfelnetz mit Kantenbeschriftung 1–7   d) Würfelnetz mit Kantenbeschriftung 1–7 (S. 205)"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "8",
+      "source_page": 205,
+      "image": "IMG_2030.HEIC",
+      "solution_text": "Körpernetz (Prisma-Netz mit Klebelaschen) im Karogitter"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "9",
+      "source_page": 205,
+      "image": "IMG_2030.HEIC",
+      "solution_text": "a) Rechteck ABCD mit 3 cm × 4 cm   b) Rechteck ABCD mit 2,5 cm × 3 cm   c) Quadrat ABCD mit 3 cm × 3 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "10",
+      "source_page": 205,
+      "image": "IMG_2030.HEIC",
+      "solution_text": "a) Zeichnung verkleinert: 3 konzentrische Kreise um M mit r = 2 cm, r = 4 cm, r = 6 cm   b) Der Kreis mit dem Durchmesser 8 cm stimmt mit dem Kreis mit dem Radius 4 cm bei a) überein."
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "11",
+      "source_page": 205,
+      "image": "IMG_2030.HEIC",
+      "solution_text": "Zeichnung verkleinert: Quadrat mit Diagonalen; äußerer Kreis: r ≈ 7,1 cm; d ≈ 14,1 cm; innerer Kreis: r = 5 cm; d = 10 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "12",
+      "source_page": 205,
+      "image": "IMG_2030.HEIC",
+      "solution_text": "a) Würfelnetz im 1-cm-Karogitter   b) Würfelnetz im 1-cm-Karogitter"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Prüfe dein neues Fundament (S. 114/115)",
+      "target_page": 115,
+      "task_number": "13",
+      "source_page": 205,
+      "image": "IMG_2030.HEIC",
+      "solution_text": "a) Schrägbild Würfel (4 cm × 4 cm × 4 cm)   b) Schrägbild Quader (6 cm × 5 cm × 4 cm)"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Wiederholungsaufgaben (S. 115)",
+      "target_page": 115,
+      "task_number": "1",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 31 > 13   b) 6 + 6 = 11   c) 735 > 99"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Wiederholungsaufgaben (S. 115)",
+      "target_page": 115,
+      "task_number": "2",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 5 < 29 < 30 < 32 < 35   b) 18 < 19 < 205 < 250 < 502"
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Wiederholungsaufgaben (S. 115)",
+      "target_page": 115,
+      "task_number": "3",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "4 h 40 min, also 280 Minuten."
+    },
+    {
+      "chapter_ref": "Kapitel 3: Grundbegriffe der Geometrie",
+      "section_ref": "Wiederholungsaufgaben (S. 115)",
+      "target_page": 115,
+      "task_number": "4",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 1000 mm   b) 3000 g"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "1",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "64 Felder"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "2",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Es werden 42 Platten benötigt."
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "3",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) In Figur (1) passen 16 Quadrate, in Figur (2) 28.   b) Bei Figur (1) fehlen noch 12 Quadrate, bei Figur (2) 21."
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "4",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 4 cm   b) 300 cm   c) 1500 m   d) 80 dm"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "5",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) mm   b) m   c) cm   d) m"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "6",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) richtig   b) 5 cm = 50 mm   c) richtig   d) 2,5 km = 2500 m"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 118,
+      "task_number": "7",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "60 cm = 6 dm = 600 mm; 60 dm = 6 m = 600 cm; 0,6 km = 600 m = 6000 dm"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "8",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 100   b) 140   c) 67   d) 240"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "9",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 72   b) 152   c) 60   d) 392"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "10",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 28 cm   b) 15 m   c) 8 m   d) 50 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "11",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 32 cm   b) 8 cm   c) 26 m   d) 8 m"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "12",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 130 · 10 = 1300; 134 · 12 = 1608   b) 300 · 20 = 6000; 346 · 18 = 6228   c) 100 · 100 = 10 000; 140 · 120 = 16 800   d) 10 · 3400 = 34 000; 11 · 3453 = 37 983"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "13",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 2100 = 700 · 3 = 70 · 30 = 7 · 300   b) 12 000 = 2 · 6000 = 30 · 400 = 400 · 3 = 6000 · 2   c) 2400 = 200 · 12 = 400 · 6 = 800 · 3   d) 72 000 = 8 · 9000 = 80 · 900 = 800 · 90 = 8000 · 9"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "14",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Zeichenübung"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "15",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) a = 3 cm, b = 2 cm   b) a = 2 cm, b = 2 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "16",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Die benachbarte Seite ist ebenfalls 3,7 cm lang."
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "17",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) a = 12 cm - 3 cm = 9 cm   b) a = 4 cm und b = 8 cm, denn 2 · 4 = 8 und 4 + 8 = 12"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "18",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) Quadrat   b) Rechteck   c) Parallelogramm   d) Trapez"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Dein Fundament (S. 118/119)",
+      "target_page": 119,
+      "task_number": "19",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "D (3|3)"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "1",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "(1): 16   (2): 10   (3): 10   (4): 12   (5): 9,5. a) Figur (1)   b) Figur (5)   c) Figuren (2) und (3)"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "2",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Umfang in Kästchenlängen: (1): 24   (2): 16   (3): 18   (4): 16. a) Figur (1)   b) Figur (2)   c) Figuren (2) und (4)"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "3",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) 20 000 cm²   b) 3 dm²   c) 10 000 m²   d) 2 a"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "4",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "50 000 mm² < 20 dm² < 4000 cm² < 1 m² < 300 dm²"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "5",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Tabelle (Flächeninhalt A | Umfang u): a) 48 cm² | 32 cm   b) 81 mm² | 36 mm   c) 3 m² | 7 m"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "6",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Tabelle (Breite | Länge | Flächeninhalt A | Umfang u): a) 3 m | 5 m | 15 m² | 16 m   b) 4 cm | 4 cm | 16 cm² | 16 cm   c) 2 cm | 4 cm | 8 cm² | 120 mm   d) 2 dm | 5 dm | 1000 cm² | 14 dm"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "7",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "Individuelle Lösungen"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 142,
+      "task_number": "8",
+      "source_page": 206,
+      "image": "IMG_2031.HEIC",
+      "solution_text": "a) Nein, Hessen ist 250-mal so groß.   b) Kann stimmen.   c) Nein, eine Ein-Zimmer-Wohnung ist etwa 10-mal so groß.   d) Kann stimmen."
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 143,
+      "task_number": "9",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) Der Umfang vergrößert sich um 12 cm. u = a + 3 + b + 3 + a + 3 + b + 3 = a + b + a + b + 12   b) Der Flächeninhalt vervierfacht sich. A = (a · 2) · (a · 2) = a² · 4"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 143,
+      "task_number": "10",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "Flächeninhalt: (1): 4800 m²   (2): 2400 m²; Umfang: (1): größer als 320 m   (2): 320 m. Grundriss (1) hat den größeren Umfang."
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Prüfe dein neues Fundament (S. 142/143)",
+      "target_page": 143,
+      "task_number": "11",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 18 m² Teppich werden benötigt.   b) u = 22 m. Es müssen für 19 m und 60 cm Fußbodenleisten besorgt werden.   c) Familie Knettel kann einmal 5 m × 2 m und einmal 4 m × 2 m kaufen. Dann bleibt kein Rest übrig und die Familie kauft nicht mehr Teppich, als nötig."
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Wiederholungsaufgaben (S. 143)",
+      "target_page": 143,
+      "task_number": "1",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 350   b) 310   c) 111   d) 240"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Wiederholungsaufgaben (S. 143)",
+      "target_page": 143,
+      "task_number": "2",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "Individuelle Lösungen"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Wiederholungsaufgaben (S. 143)",
+      "target_page": 143,
+      "task_number": "3",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "1,8 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Wiederholungsaufgaben (S. 143)",
+      "target_page": 143,
+      "task_number": "4",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "1 Hunderter im Übertrag fehlt: 208 + 692 = 900"
+    },
+    {
+      "chapter_ref": "Kapitel 4: Flächeninhalt und Umfang",
+      "section_ref": "Wiederholungsaufgaben (S. 143)",
+      "target_page": 143,
+      "task_number": "5",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "250 006"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "1",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 18   b) 14   c) 22   d) 10"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "2",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) Es fehlen 3 kleine Würfel, dann besteht der große aus 27 kleinen.   b) Es fehlen 5 kleine Würfel, dann besteht der große aus 27 kleinen."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "3",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 2 cm²   b) 4 cm²   c) 6 cm²   d) 1 cm²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "4",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 2 cm · 3 cm = 6 cm²   b) 4 cm · 4 cm = 16 cm²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "5",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) Tabelle (Rechteck | Länge | Breite | Flächeninhalt): (1) 15 cm | 3 cm | 45 cm²   (2) 10 cm | 1 dm | 1 dm²   (3) 1 cm | 10 cm | 100 m²   (4) 21 cm | 6 cm | 126 cm²   (5) 5 dm | 5 dm | 25 dm²   b) Die Rechtecke (2) und (5) sind Quadrate."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "6",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "Zum Beispiel 4 cm und 3 cm (4 cm · 3 cm = 12 cm²) oder 6 cm und 2 cm (6 cm · 2 cm = 12 cm²)."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 146,
+      "task_number": "7",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "Die Seitenlängen sind 2 m."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "8",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 30 mm   b) 500 cm   c) 100 cm   d) 5000 m   e) 3 cm   f) 35 km   g) 2 m   h) 50 m"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "9",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 3 cm²   b) 20 000 cm²   c) 500 cm²   d) 5 cm²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "10",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 6700 mm²   b) 900 cm²   c) 10 000 cm²   d) 110 000 cm²   e) 5 cm²   f) 370 m²   g) 5 dm²   h) 1 000 000 m²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "11",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) Längeneinheiten: mm, dm, cm   b) Flächeneinheiten: m², a, dm², ha, km²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "12",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) 13 cm = 130 mm   b) 2 m = 20 dm   c) 1200 cm = 12 m   d) 17 dm = 1700 mm   e) 1 m² = 100 dm²   f) 2 cm² = 200 mm²   g) 2200 cm² = 22 dm²   h) 20 000 mm² = 2 dm²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "13",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "Ein Quader hat a) 6 Flächen, b) 12 Kanten und c) 8 Ecken."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "14",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "b) und d) sind keine Würfelnetze."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "15",
+      "source_page": 207,
+      "image": "IMG_2032.HEIC",
+      "solution_text": "a) und d) sind Quadernetze, b) und c) muss man wie folgt verändern, um ein Quadernetz zu erhalten: b) ergänzen, c) drehen (Zeichnung im Karogitter)"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "16",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) Quadernetz (4 cm × 2 cm × 3 cm) im Karogitter   b) Schrägbild Quader (4 cm × 2 cm × 3 cm)"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Dein Fundament (S. 146/147)",
+      "target_page": 147,
+      "task_number": "17",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 81   b) 8   c) 42   d) 52   e) 94"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "1",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) Das größte Volumen hat Körper (3).   b) Die Körper (1), (2) und (4) sind alle gleich groß."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "2",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 20 000 mm³   b) 6000 cm³   c) 15 m³   d) 3 000 000 mm³   e) 30 000 000 mm³   f) 6 000 000 cm³   g) 15 000 000 000 mm³   h) 3 l"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "3",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "1000 l = 1 000 000 ml, 1 000 000 : 200 = 5000. Die Riesen-Dose reicht für 5000 Gläser."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "4",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 48 m³   b) 48 cm³   c) 18 dm³"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "5",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) V = 32 cm³; O = 88 cm²   b) V = 60 cm³; O = 104 cm²   c) V = 135 cm³; O = 198 cm²   d) V = 729 cm³; O = 486 cm²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "6",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "Grundfläche: 4 cm · 3 cm = 12 cm²; Höhe: 132 cm³ : 12 cm² = 11 cm"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "7",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "V = 1 m · 1 m · 3 mm = 1000 mm · 1000 mm · 3 mm = 3 000 000 mm³ = 3 dm³ = 3 l"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 166,
+      "task_number": "8",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "Ein Buch im DIN-A4-Format ist 21 cm breit und knapp 30 cm lang. Auf den Boden des Kartons passen also 3 solcher Bücher. Ein Schulbuch ist etwa 1,5 cm bis 2 cm hoch, es passen also 30 bis 40 Lagen Bücher übereinander. Das ergibt insgesamt 90 bis 120 Bücher – je nach Dicke der Bücher können durchaus über 100 Bücher in den Karton passen."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 167,
+      "task_number": "9",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) V = 5 · 2 cm · 2 cm · 2 cm = 40 cm³; O = 20 · 2 cm · 2 cm = 80 cm²   b) Der Körper (2) besteht ebenfalls aus 5 Würfeln, sein Volumen ist also gleich. Die Oberfläche ist größer, da 22 Würfelflächen zu sehen sind. (V = 40 cm³; O = 22 · 2 cm · 2 cm = 88 cm²)"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 167,
+      "task_number": "10",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) V = (12 m · 3 m + 6 m · 3 m) · 4 m = 216 m³   b) O = 2 · (12 m · 3 m + 6 m · 3 m) + 6 · (3 m · 4 m) + 6 m · 4 m + 12 m · 4 m = 252 m²"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Prüfe dein neues Fundament (S. 166/167)",
+      "target_page": 167,
+      "task_number": "11",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) Richtig, das ist die Definition des Volumens.   b) Falsch, sie ist sechsmal so groß.   c) Richtig, die beiden Größen sind identisch.   d) So allgemein falsch, das Volumen hängt auch von der Grundfläche ab.   e) Falsch, bei unterschiedlichen Seitenlängen ergeben sich unterschiedliche Oberflächen."
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Wiederholungsaufgaben (S. 167)",
+      "target_page": 167,
+      "task_number": "1",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 22 257   b) 2382   c) 17 631   d) 228"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Wiederholungsaufgaben (S. 167)",
+      "target_page": 167,
+      "task_number": "2",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "566 - 323 = 243"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Wiederholungsaufgaben (S. 167)",
+      "target_page": 167,
+      "task_number": "3",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 75 dm   b) 1400 g   c) 9250 m   d) 225 mm"
+    },
+    {
+      "chapter_ref": "Kapitel 5: Volumen und Oberflächeninhalt",
+      "section_ref": "Wiederholungsaufgaben (S. 167)",
+      "target_page": 167,
+      "task_number": "4",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 36 cm²   b) 9 cm."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "1",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 72   b) 63   c) 42   d) 64   e) 48   f) 36   g) 39   h) 48   i) 80   j) 81"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "2",
+      "source_page": 208,
+      "image": "IMG_2033.HEIC",
+      "solution_text": "a) 3 · 7 = 21; 5 · 7 = 35; 10 · 7 = 70   b) 3 · 8 = 24; 5 · 8 = 40; 10 · 8 = 80   c) 3 · 9 = 27; 5 · 9 = 45; 10 · 9 = 90   d) 3 · 10 = 30; 5 · 10 = 50; 10 · 10 = 100   e) 3 · 12 = 36; 5 · 12 = 60; 10 · 12 = 120"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "3",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "a) 25 · 17 · 4 = 25 · 4 · 17 = 100 · 17 = 1700   b) 5 · 37 · 2 = 5 · 2 · 37 = 10 · 37 = 370   c) 19 · 5 · 20 = 19 · 100 = 1900   d) 2 · 39 · 5 = 2 · 5 · 39 = 10 · 39 = 390   e) 7 · 19 · 0 = 0   f) 2 · 59 · 50 = 2 · 50 · 59 = 100 · 59 = 5900   g) 25 · 47 · 0 = 0   h) 50 · 32 · 20 = 50 · 20 · 32 = 1000 · 32 = 32 000   i) 4 · 25 · 10 = 100 · 10 = 1000   j) 15 · 5 · 4 = 15 · 4 · 5 = 60 · 5 = 300"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "4",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "Multiplikationspyramiden: a) 432 / 12, 36 / 2, 6, 6 / 1, 2, 3, 2   b) 108 / 18, 6 / 6, 3, 2 / 2, 3, 1, 2   c) 24 / 4, 6 / 2, 2, 3 / 1, 2, 1, 3"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "5",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "7 · 7 = 49; 3 · 2 = 6; 3 · 5 = 15; 3 · 12 = 36; 5 · 3 = 15; 2 · 3 = 6; 2 · 9 = 18; 13 · 2 = 26; 11 · 11 = 121; 17 · 5 = 85; 19 · 4 = 76; 6 · 3 = 18; 6 · 1 = 6"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "6",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "Für 1000 km benötigt man durchschnittlich 10-mal so viel Benzin wie für 100 km, also hier 70 l."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "7",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "a) 3   b) 4   c) 5   d) 9   e) 5   f) 6   g) 7   h) 7   i) 9   j) 8"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "8",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "Evas Ergebnis ist richtig. Die anderen Ergebnisse können nicht richtig sein, denn eine dreistellige Zahl multipliziert mit einer vierstelligen oder gar fünfstelligen Zahl ergibt eine Zahl mit mehr als fünf Stellen."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 170,
+      "task_number": "9",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "a) 11 : 2 = 5 Rest 1; 11 : 3 = 3 Rest 2; 11 : 5 = 2 Rest 1; 11 : 10 = 1 Rest 1   b) 18 : 2 = 9 Rest 0; 18 : 3 = 6 Rest 0; 18 : 5 = 3 Rest 3; 18 : 10 = 1 Rest 8   c) 23 : 2 = 11 Rest 1; 23 : 3 = 7 Rest 2; 23 : 5 = 4 Rest 3; 23 : 10 = 2 Rest 3   d) 30 : 2 = 15 Rest 0; 30 : 3 = 10 Rest 0; 30 : 5 = 6 Rest 0; 30 : 10 = 3 Rest 0   e) 32 : 2 = 16 Rest 0; 32 : 3 = 10 Rest 2; 32 : 5 = 6 Rest 2; 32 : 10 = 3 Rest 2   f) 60 : 2 = 30 Rest 0; 60 : 3 = 20 Rest 0; 60 : 5 = 12 Rest 0; 60 : 10 = 6 Rest 0   g) 15 : 2 = 7 Rest 1; 15 : 3 = 5 Rest 0; 15 : 5 = 3 Rest 0; 15 : 10 = 1 Rest 5   h) 228 : 2 = 114 Rest 0; 228 : 3 = 76 Rest 0; 228 : 5 = 45 Rest 3; 228 : 10 = 22 Rest 8   i) 420 : 2 = 210 Rest 0; 420 : 3 = 140 Rest 0; 420 : 5 = 84 Rest 0; 420 : 10 = 42 Rest 0   j) 425 : 2 = 212 Rest 1; 425 : 3 = 141 Rest 2; 425 : 5 = 85 Rest 0; 425 : 10 = 42 Rest 5"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "12",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "a) (1) Schriftlich Dividieren   (2) Aufteilen des Dividenden in Tausender, Hunderter und eine zweistellige Zahl   (3) Aufteilen des Dividenden in Vielfache von 8   b) (1) 1136 : 4 = 284 (schriftlich)   (2) 1000 : 4 = 250; 100 : 4 = 25; 36 : 4 = 9 -> 1136 : 4 = 284   (3) 800 : 4 = 200; 320 : 4 = 80; 16 : 4 = 4 -> 1136 : 4 = 284"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "13",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "a) 685   b) 853   c) 560   d) 940   e) 1024"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "14",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "Divisionstabelle (: 1 | 2 | 3 | 4 | 12 | 24): 24: 24, 12, 8, 6, 2, 1; 48: 48, 24, 16, 12, 4, 2; 72: 72, 36, 24, 18, 6, 3; 240: 240, 120, 80, 60, 20, 10"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "15",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "111 : 1 = 111; 18 : 6 = 3; 49 : 7 = 7; 45 : 5 = 9; 34 : 2 = 17; 169 : 13 = 13; 95 : 19 = 5; 22 : 11 = 2; 84 : 21 = 4"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "16",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "25 Stunden"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "17",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "1 · 30 = 30; 2 · 15 = 30; 3 · 10 = 30; 5 · 6 = 30; 6 · 5 = 30; 10 · 3 = 30; 15 · 2 = 30; 30 · 1 = 30"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "18",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "a) Der Wert des Produkts wird halbiert.   b) Der Wert des Produkts wird vervierfacht."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "19",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "12 und 13"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "20",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "3 (·5)-> 15 (:3)-> 5 (·12)-> 60 (:4)-> 15 (·7)-> 105"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Dein Fundament (S. 170/171)",
+      "target_page": 171,
+      "task_number": "21",
+      "source_page": 209,
+      "image": "IMG_2034.HEIC",
+      "solution_text": "7 : 1 = 7; 14 : 2 = 7; 21 : 3 = 7"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "1",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 6, 12, 18   b) 14, 28, 42, 56, 70   c) 108, 114, 120"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "2",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) falsch   b) richtig, 150 = 6 · 25   c) richtig, 48 : 12 = 4   d) falsch   e) richtig, 60 : 15 = 4   f) richtig, 260 : 20 = 13   g) falsch, 13 teilt 39   h) richtig, 91 : 7 = 13"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "3",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) T_12 = {1, 2, 3, 4, 6, 12}   b) T_19 = {1, 19} (Primzahl)   c) T_36 = {1, 2, 3, 4, 6, 9, 12, 18, 36}   d) T_100 = {1, 2, 4, 5, 10, 20, 25, 50, 100}   e) T_144 = {1, 2, 3, 4, 6, 12, 24, 36, 48, 72}   f) T_260 = {1, 2, 4, 5, 10, 13, 20, 26, 52, 65, 130}"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "4",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 32 : 2 = 16; 32 ist nicht durch 5 oder 10 teilbar   b) 75 : 5 = 15; 75 ist nicht durch 2 oder 10 teilbar   c) 290 : 2 = 145; 290 : 5 = 58; 290 : 10 = 29   d) 523 ist nicht durch 2, 5 oder 10 teilbar (523 ist sogar eine Primzahl)   e) 1094 : 2 = 547; 1094 ist nicht durch 5 oder 10 teilbar   f) 2025 : 5 = 405; 2025 ist nicht durch 2 oder 10 teilbar"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "5",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) Die Quersumme von 57 ist 12, 3 | 57 und 9 ∤ 57.   b) Die Quersumme von 83 ist 11; 3 ∤ 83 und 9 ∤ 83.   c) Die Quersumme von 679 ist 22, 3 ∤ 679 und 9 ∤ 679.   d) Die Quersumme von 789 ist 24, 3 | 789 und 9 ∤ 789.   e) Die Quersumme von 1332 ist 9, 3 | 1332 und 9 | 1332 (im Buch: 3 | 1332).   f) Die Quersumme von 8562 ist 21, 3 | 8562 und 9 ∤ 8562"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "6",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 0, 2, 4, 6 und 8   b) 2, 5 und 8   c) 0 und 5   d) 2 und 8"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "7",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) nicht teilbar   b) nicht teilbar   c) teilbar   d) nicht teilbar   e) teilbar   f) nicht teilbar"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "8",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 144 : 16 = 9; 144 : 6 = 24   b) 1001 = 7 · 11 · 13; 1003 = 17 · 59; 1005 = 3 · 5 · 67; 1007 = 19 · 53   c) 17 - 2 = 15"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "9",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) Richtig, wenn eine Zahl durch Vervielfachung mit 8 entsteht, ist sie auch durch 8 teilbar.   b) Falsch, dies gilt nur für Zahlen, die mit geradem Ergebnis durch 9 teilbar sind. Beispielsweise ist 27 : 9 = 3; 27 ist aber nicht durch 18 teilbar.   c) Richtig, Zahlen sind durch 10 teilbar, wenn die letzte Ziffer 0 ist, solche Zahlen sind auch durch 5 teilbar.   d) Richtig, die letzte Ziffer von geraden Zahlen, die durch 5 teilbar sind, ist 0."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "10",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "Nein, da 1311 eine ungerade Zahl und nicht durch 2 teilbar ist."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "11",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 12 cm und 16 cm   b) Sofia braucht 8 Bretter mit der Breite 12 cm oder 6 Bretter mit der Breite 16 cm."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 186,
+      "task_number": "12",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "11: Primzahl; 27: keine Primzahl, 27 = 3 · 9; 47: Primzahl; 57: keine Primzahl, 57 = 3 · 19; 68: keine Primzahl, 68 = 2 · 34; 69: keine Primzahl, 69 = 3 · 23; 85: keine Primzahl, 85 = 5 · 17; 91: keine Primzahl, 91 = 7 · 13; 94: keine Primzahl, 94 = 2 · 47; 97: Primzahl; 103: Primzahl"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 187,
+      "task_number": "13",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 36 = 2 · 2 · 3 · 3   b) 84 = 2 · 2 · 3 · 7   c) 99 = 3 · 3 · 7   d) 128 = 2 · 2 · 2 · 2 · 2 · 2 · 2   e) 150 = 2 · 3 · 5 · 5   f) 225 = 3 · 3 · 5 · 5"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 187,
+      "task_number": "14",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 12, 24, 36, 48   b) 12, 24, 36, 48   c) 48, 96, 144, 192   d) 30, 60, 90, 120"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 187,
+      "task_number": "15",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) 1, 2, 4   b) 1, 2, 4, 6, 12   c) 1   d) 1, 2, 4, 8, 16, 32, 64"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 187,
+      "task_number": "16",
+      "source_page": 210,
+      "image": "IMG_2035.HEIC",
+      "solution_text": "a) ggT(18; 54) = 18; kgV(18; 54) = 54   b) ggT(80; 112) = 16; kgV(80; 112) = 560   c) ggT(132; 144) = 12; kgV(132; 144) = 1584   d) ggT(108; 162) = 54; kgV(108; 162) = 324"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 187,
+      "task_number": "17",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "a) Samuel und Katharina joggen jeden 12. Tag zusammen, also z. B. am 1., 13. und 25. eines Monats. 30 : 12 = 2 Rest 6, es passen also 3 angefangene Perioden von 12 Tagen in einen Monat. Da am Anfang jeder Periode zusammen gejoggt wird, ergibt dies 3 gemeinsame Tage.   b) Ein Jahr hat 365 Tage, 365 : 12 = 30 Rest 5. Sie können also an 31 Tagen zusammen joggen."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Prüfe dein neues Fundament (S. 186/187)",
+      "target_page": 187,
+      "task_number": "18",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "Teilbarkeitstabelle (4, 5, 6, 9): 198 (4∤, 5∤, 6|, 9|); 444 (4|, 5∤, 6|, 9∤); 890 (4∤, 5|, 6∤, 9∤); 1234 (4∤, 5∤, 6∤, 9∤); 4455 (4∤, 5|, 6∤, 9|); 42 120 (4|, 5|, 6|, 9|); 56 403 (4∤, 5∤, 6∤, 9|)"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Wiederholungsaufgaben (S. 187)",
+      "target_page": 187,
+      "task_number": "1",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "a) 12 + 88 = 100   b) 100 : 5 = 20   c) 48 - 19 = 29"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Wiederholungsaufgaben (S. 187)",
+      "target_page": 187,
+      "task_number": "2",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "a) 1 Liter entspricht 1 dm³, also 1 dm³ = 1000 cm³.   b) 1 m = 100 cm   c) Ein Tag hat 24 Stunden, also 24 · 60 = 1440 Minuten."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Wiederholungsaufgaben (S. 187)",
+      "target_page": 187,
+      "task_number": "3",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "In 4 Busse passen nur 200 Schüler, man braucht also 5 Busse."
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Wiederholungsaufgaben (S. 187)",
+      "target_page": 187,
+      "task_number": "4",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "a) Geschenkbänder, dicke Buntstifte, Griffe von Bestecken   b) 2500 kg = 2,5 t: Kleinlaster, Elefantenkuh, mögliche Zuladung auf viele PKW-Anhänger   c) Nachrichtenbeiträge; 3 durchschnittliche Werbespots   d) 1000 cm³ sind ein Liter: Milchpackungen, Getränkeflaschen"
+    },
+    {
+      "chapter_ref": "Kapitel 6: Teilbarkeit",
+      "section_ref": "Wiederholungsaufgaben (S. 187)",
+      "target_page": 187,
+      "task_number": "5",
+      "source_page": 211,
+      "image": "IMG_2036.HEIC",
+      "solution_text": "Zeichenübung"
+    }
+  ]
+}

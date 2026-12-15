@@ -1,0 +1,4387 @@
+{
+  "chapter_number": 3,
+  "slug": "03-grundbegriffe-der-geometrie",
+  "title": "Grundbegriffe der Geometrie",
+  "pages": "81-116",
+  "images": [
+    "IMG_1904.HEIC",
+    "IMG_1905.HEIC",
+    "IMG_1906.HEIC",
+    "IMG_1907.HEIC",
+    "IMG_1908.HEIC",
+    "IMG_1909.HEIC",
+    "IMG_1910.HEIC",
+    "IMG_1911.HEIC",
+    "IMG_1912.HEIC",
+    "IMG_1913.HEIC",
+    "IMG_1914.HEIC",
+    "IMG_1915.HEIC",
+    "IMG_1916.HEIC",
+    "IMG_1917.HEIC",
+    "IMG_1918.HEIC",
+    "IMG_1919.HEIC",
+    "IMG_1920.HEIC",
+    "IMG_1921.HEIC",
+    "IMG_1922.HEIC",
+    "IMG_1923.HEIC",
+    "IMG_1924.HEIC",
+    "IMG_1925.HEIC",
+    "IMG_1926.HEIC",
+    "IMG_1927.HEIC",
+    "IMG_1928.HEIC",
+    "IMG_1929.HEIC",
+    "IMG_1930.HEIC",
+    "IMG_1931.HEIC",
+    "IMG_1932.HEIC",
+    "IMG_1933.HEIC",
+    "IMG_1934.HEIC",
+    "IMG_1935.HEIC",
+    "IMG_1936.HEIC",
+    "IMG_1937.HEIC",
+    "IMG_1938.HEIC",
+    "IMG_1939.HEIC"
+  ],
+  "app_topics": [],
+  "sections": [
+    {
+      "section_id": "3-intro",
+      "title": "Kapiteleinstieg: Grundbegriffe der Geometrie",
+      "pages": "81",
+      "images": [
+        "IMG_1904.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Lernziele Kapitel 3",
+          "summary": "Das Gerüst dieses Drachens besteht aus zwei Stäben, die senkrecht zueinander stehen. In einem Drachenviereck findest du Ähnliches wieder. Nach diesem Kapitel kannst du: besondere Vierecke mit geometrischen Begriffen beschreiben und zeichnen; Figuren im Koordinatensystem darstellen; besondere Körper beschreiben, basteln und im Schrägbild zeichnen.",
+          "terms": [
+            "senkrecht",
+            "Drachenviereck",
+            "Vierecke",
+            "Koordinatensystem",
+            "Körper",
+            "Schrägbild"
+          ]
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    },
+    {
+      "section_id": "3-fundament",
+      "title": "Dein Fundament",
+      "pages": "82-83",
+      "images": [
+        "IMG_1905.HEIC",
+        "IMG_1906.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "3-fundament-1",
+          "number": "1",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Wie lang ist eine gerade Linie von ...",
+          "has_diagram": true,
+          "skill_tags": [
+            "strecken-messen",
+            "lineal-ablesen"
+          ],
+          "trap_note": "Darauf achten, die Differenz der Markierungen am Lineal abzulesen, wenn der Startpunkt nicht bei 0 liegt.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "0 bis A,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "0 bis C,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "A bis D,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "B bis C?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-2",
+          "number": "2",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Gib die Länge der Strecke an.",
+          "has_diagram": true,
+          "skill_tags": [
+            "strecken-messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Strecke AB",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Strecke CD",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Strecke EF",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-3",
+          "number": "3",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Zeichne eine gerade Linie mit den Endpunkten A und B und einer Länge von ...",
+          "has_diagram": false,
+          "skill_tags": [
+            "strecken-zeichnen",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "Millimeter und Zentimeter sauber umrechnen (25 mm = 2,5 cm).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "3 cm,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "25 mm,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "5,7 cm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-4",
+          "number": "4",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Zeichne zwei gerade Linien mit einer Länge von 3 cm, ...",
+          "has_diagram": false,
+          "skill_tags": [
+            "strecken-zeichnen",
+            "lagebeziehungen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "die sich in einem Punkt schneiden,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "die keinen Punkt gemeinsam haben.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-5",
+          "number": "5",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Welche der beiden geraden Linien ist augenscheinlich die längere? Miss nach.",
+          "has_diagram": true,
+          "skill_tags": [
+            "strecken-messen",
+            "optische-taeuschung"
+          ],
+          "trap_note": "Müller-Lyer-Täuschung: beide Linien sind gleich lang, die Pfeilenden täuschen.",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-fundament-6",
+          "number": "6",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Übertrage die Punkte in dein Heft und zeichne alle möglichen geraden Verbindungslinien ein.",
+          "has_diagram": true,
+          "skill_tags": [
+            "punkte-verbinden",
+            "karogitter"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Punkte T, U, S im Gitter",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Punkte R, E, J, V im Gitter",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Punkte K, T, N, P, U im Gitter",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-7",
+          "number": "7",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Welche der Figuren sind Dreiecke (Vierecke, Quadrate, Rechtecke)?",
+          "has_diagram": true,
+          "skill_tags": [
+            "figuren-erkennen",
+            "dreiecke",
+            "vierecke"
+          ],
+          "trap_note": "Gedrehte Quadrate (wie f) bleiben Quadrate.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Figur a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Figur b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Figur c",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Figur d",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Figur e",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Figur f",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "g",
+              "prompt": "Figur g",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "h",
+              "prompt": "Figur h",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "i",
+              "prompt": "Figur i",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "j",
+              "prompt": "Figur j",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-8",
+          "number": "8",
+          "tier": "fundament",
+          "page": 82,
+          "image": "IMG_1905.HEIC",
+          "prompt": "Skizziere ein Dreieck und ein Viereck in dein Heft.",
+          "has_diagram": false,
+          "skill_tags": [
+            "figuren-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-fundament-9",
+          "number": "9",
+          "tier": "fundament",
+          "page": 83,
+          "image": "IMG_1906.HEIC",
+          "prompt": "Welche der Körper sind Quader (Kegel, Kugeln, Pyramiden, Würfel, Zylinder)?",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerper-erkennen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Körper a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Körper b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Körper c",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Körper d",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Körper e",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Körper f",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "g",
+              "prompt": "Körper g",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "h",
+              "prompt": "Körper h",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "i",
+              "prompt": "Körper i",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "j",
+              "prompt": "Körper j",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-10",
+          "number": "10",
+          "tier": "fundament",
+          "page": 83,
+          "image": "IMG_1906.HEIC",
+          "prompt": "Wie viele Dreiecke und Vierecke enthält die Figur?",
+          "has_diagram": true,
+          "skill_tags": [
+            "figuren-zaehlen",
+            "dreiecke",
+            "vierecke"
+          ],
+          "trap_note": "Auch zusammengesetzte Dreiecke und Vierecke mitzählen (z. B. bei c).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Haus-Figur a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Haus-Figur b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Rechteck ABCE mit Punkten D und Diagonalen",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-11",
+          "number": "11",
+          "tier": "fundament",
+          "page": 83,
+          "image": "IMG_1906.HEIC",
+          "prompt": "Gib an, welche Zahlen jeweils durch die Buchstaben gekennzeichnet sind.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zahlenstrahl mit 0, 1, 2, A, B, C, D",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zahlenstrahl mit 0, 10, A, 20, B, C, D",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-12",
+          "number": "12",
+          "tier": "fundament",
+          "page": 83,
+          "image": "IMG_1906.HEIC",
+          "prompt": "Zeichne Zahlenstrahlen nach Vorgabe.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne einen Zahlenstrahl wie in 11 a). Der Abstand von 0 bis 1 beträgt 2 Kästchen. Markiere die Zahlen 3, 4, 8, 10, 12.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne einen Zahlenstrahl wie in 11 b). Der Abstand von 0 bis 5 beträgt 2 Kästchen. Markiere die Zahlen 10, 15, 25, 40, 50.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-13",
+          "number": "13",
+          "tier": "fundament",
+          "page": 83,
+          "image": "IMG_1906.HEIC",
+          "prompt": "Markiere auf einem Zahlenstrahl die Zahlen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "1, 3, 5, 7, 11,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "0, 10, 20, 40, 70",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "100, 150, 300, 800",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-fundament-14",
+          "number": "14",
+          "tier": "fundament",
+          "page": 83,
+          "image": "IMG_1906.HEIC",
+          "prompt": "Gib an, welche Zahlen jeweils durch die Buchstaben gekennzeichnet sind.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-ablesen"
+          ],
+          "trap_note": "Bei b) auf die gestrichelte Unterbrechung zwischen 1 und A (vor 53) achten.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zahlenstrahl mit 0, A, 50, 100, B, C, D",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zahlenstrahl mit 0, 1, ..., A, 53, B, C, D",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3.1",
+      "title": "Senkrecht und parallel zueinander",
+      "pages": "84-87",
+      "images": [
+        "IMG_1907.HEIC",
+        "IMG_1908.HEIC",
+        "IMG_1909.HEIC",
+        "IMG_1910.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Gerade, Strecke, Strahl",
+          "summary": "Die gerade Linie von A nach B heißt Strecke AB (mit Überstrich). A und B sind Anfangspunkt und Endpunkt der Strecke. Eine Strecke ist die kürzeste Verbindung zwischen zwei Punkten. Verlängert man die Strecke über einen der Endpunkte hinaus, so entsteht ein Strahl (Anfangspunkt, aber kein Endpunkt). Verlängert man die Strecke über beide Endpunkte hinaus, so erhält man eine Gerade (weder Anfangspunkt noch Endpunkt; Bezeichnung mit Kleinbuchstaben).",
+          "terms": [
+            "Strecke",
+            "Anfangspunkt",
+            "Endpunkt",
+            "Strahl",
+            "Gerade"
+          ]
+        },
+        {
+          "title": "Senkrecht und parallel",
+          "summary": "Die beiden Geraden f und g sind senkrecht zueinander, wenn sie einen Schnittpunkt haben und einen rechten Winkel bilden. Man schreibt f ⊥ g und markiert dies durch ein Rechtwinkelzeichen. Die Geraden h und k sind parallel zueinander, wenn sie überall den gleichen Abstand voneinander und somit keinen gemeinsamen Schnittpunkt haben. Man schreibt h || k. Der Abstand von zwei zueinander parallelen Geraden ist die kürzeste Verbindung zwischen diesen beiden Geraden.",
+          "terms": [
+            "senkrecht",
+            "rechter Winkel",
+            "parallel",
+            "Abstand"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Senkrechte Geraden zeichnen",
+          "prompt": "Zeichne mit dem Geodreieck zwei Geraden, die senkrecht zueinander stehen.",
+          "solution": "Mit der mittleren Hilfslinie des Geodreiecks kann man zu einer Geraden g eine weitere Gerade f zeichnen. Die Geraden stehen im rechten Winkel aufeinander. Sie stehen senkrecht zueinander."
+        },
+        {
+          "title": "Beispiel 2: Parallele Geraden mit gegebenem Abstand zeichnen",
+          "prompt": "a) Zeichne mit dem Geodreieck zwei zueinander parallele Geraden, die einen Abstand von 3 cm haben. b) Zeichne zwei zueinander parallele Geraden, die den Abstand 6 cm haben.",
+          "solution": "a) Bei kleinen Abständen kannst du die parallelen Linien auf dem Geodreieck verwenden. Lege das Geodreieck wie im Bild an und zeichne die parallele Gerade. b) Bei großen Abständen zeichnest du zuerst eine senkrechte Gerade h als Hilfslinie. Markiere auf der Hilfslinie den Punkt P, der von g den Abstand 6 cm hat. Zeichne dann eine senkrechte Gerade zu h durch diesen Punkt P."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.1-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 84,
+          "image": "IMG_1907.HEIC",
+          "prompt": "Übertrage das Bild mit den Punkten in dein Heft.",
+          "has_diagram": true,
+          "skill_tags": [
+            "strecke",
+            "gerade",
+            "strahl",
+            "zeichnen"
+          ],
+          "trap_note": "Strahl hat einen festen Startpunkt und läuft über den zweiten Punkt hinaus.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne die Strecke CD.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne die Gerade g durch A und B.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne den Strahl h von C durch A.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Zeichne den Strahl i von A durch E.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 84,
+          "image": "IMG_1907.HEIC",
+          "prompt": "Strecken schätzen, messen und zeichnen (Erinnere dich: 10 mm = 1 cm).",
+          "has_diagram": true,
+          "skill_tags": [
+            "strecken-messen",
+            "strecken-zeichnen",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "35 mm = 3,5 cm und 63 mm = 6,3 cm vor dem Zeichnen umrechnen.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Schätze zuerst die Länge der Strecken (AB, CD, EF, GH, IJ, KL, MN, OP). Miss dann mit dem Geodreieck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne Strecken der Länge 2 cm; 5 cm; 35 mm; 11,7 cm; 1,5 cm; 63 mm; 0,7 cm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 85,
+          "image": "IMG_1908.HEIC",
+          "prompt": "Senkrechte Geraden mit dem Geodreieck zeichnen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "senkrecht",
+            "parallel",
+            "geodreieck"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne mit dem Geodreieck eine Gerade h, die senkrecht auf der Geraden g steht.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne eine zweite Gerade k, die senkrecht auf g steht.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wie verhalten sich h und k zueinander?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 86,
+          "image": "IMG_1909.HEIC",
+          "prompt": "Zeichne mit dem Geodreieck zwei zueinander parallele Geraden, die einen Abstand von ...",
+          "has_diagram": false,
+          "skill_tags": [
+            "parallel",
+            "abstand",
+            "geodreieck"
+          ],
+          "trap_note": "Bei 7 cm eine senkrechte Hilfslinie nutzen, da das Geodreieck meist keine 7-cm-Parallellinie hat.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "2 cm haben,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "7 cm haben.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 86,
+          "image": "IMG_1909.HEIC",
+          "prompt": "Untersuche das Geradenbündel im Karogitter (Geraden a, b, k, r, s, t, v, w).",
+          "has_diagram": true,
+          "skill_tags": [
+            "senkrecht",
+            "parallel",
+            "abstand-messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Bestimme alle Paare von Geraden, die zueinander senkrecht sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Bestimme alle Paare von Geraden, die parallel zueinander sind, und miss ihren Abstand.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 86,
+          "image": "IMG_1909.HEIC",
+          "prompt": "Zeichne senkrechte und parallele Geraden.",
+          "has_diagram": false,
+          "skill_tags": [
+            "senkrecht",
+            "parallel",
+            "abstand"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne zwei Geraden, die senkrecht zueinander sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne zwei zueinander parallele Geraden, die einen Abstand von 2,5 cm haben.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne zwei zueinander parallele Geraden, die einen Abstand von 5 cm haben.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Zeichne zwei zueinander parallele Geraden, die einen Abstand von 8 cm haben.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 86,
+          "image": "IMG_1909.HEIC",
+          "prompt": "Von vier Geraden a, b, c und d ist bekannt: a ist parallel zu b, a ist senkrecht zu c, b ist senkrecht zu d.",
+          "has_diagram": false,
+          "skill_tags": [
+            "senkrecht",
+            "parallel",
+            "logik"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Skizziere die vier Geraden möglichst genau, ohne ein Lineal zu verwenden.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Alle zueinander parallelen Geraden haben einen Abstand von 2 cm. Zeichne die vier Geraden mit dem Geodreieck.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 87,
+          "image": "IMG_1910.HEIC",
+          "prompt": "Auch in deiner Umwelt findest du die Eigenschaften parallel und senkrecht. Notiere jeweils Beispiele für Gegenstände und Situationen in deinem Heft.",
+          "has_diagram": false,
+          "skill_tags": [
+            "anwendung",
+            "senkrecht",
+            "parallel"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wo findest du Strecken, die zueinander senkrecht stehen und sich schneiden?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wo findest du Strecken, die zueinander parallel sind?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Strecken müssen sich nicht immer schneiden. Gib Beispiele für Strecken an, die zwar senkrecht zueinander sind, sich aber nicht schneiden.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 87,
+          "image": "IMG_1910.HEIC",
+          "prompt": "Übertrage das Bild in dein Heft (Gerade g und Punkte A, B, C).",
+          "has_diagram": true,
+          "skill_tags": [
+            "senkrecht",
+            "parallel",
+            "zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne die Senkrechte h zur Geraden g durch den Punkt A.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne die Senkrechte k zur Geraden g durch den Punkt B.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne die Parallele f zur Geraden g durch den Punkt C.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Was kannst du über die gegenseitige Lage von h und k sagen?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-stolper-10",
+          "number": "10",
+          "tier": "stolperstelle",
+          "page": 87,
+          "image": "IMG_1910.HEIC",
+          "prompt": "Stolperstelle: Theo meint: „g liegt parallel zu h, da sich die Geraden nicht schneiden.“ Was meinst du zu der Aussage von Theo?",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallel",
+            "geraden-verlaengern",
+            "begruenden"
+          ],
+          "trap_note": "Geraden sind unendlich lang. Wenn sie sich auf dem Papier noch nicht schneiden, können sie sich bei Verlängerung trotzdem schneiden (Abstand verändert sich).",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.1-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 87,
+          "image": "IMG_1910.HEIC",
+          "prompt": "Erkunde das Muster (Spirale aus Strecken a bis g).",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallel",
+            "senkrecht",
+            "muster"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Notiere die Strecken, die parallel zueinander verlaufen. Notiere die Strecken, die senkrecht zueinander verlaufen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne ein solches Muster. Beginne mit der Strecke a, die 5 mm (ein Kästchen) lang sein soll. Zeichne alle Strecken, die parallel zu a sind, orange. Zeichne alle Strecke, die senkrecht zu a sind, grün. Setze die Figur fort bis zur Strecke m.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.1-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 87,
+          "image": "IMG_1910.HEIC",
+          "prompt": "Strecken im Raum: Stell dir einen Würfel vor. Durch seine Kanten sind zwölf Strecken im Raum festgelegt. Was kannst du über die gegenseitige Lage dieser Strecken sagen?",
+          "has_diagram": false,
+          "skill_tags": [
+            "wuerfel",
+            "raumvorstellung",
+            "parallel",
+            "senkrecht"
+          ],
+          "trap_note": "Es gibt auch windschiefe Kanten, die weder parallel sind noch sich schneiden.",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.1-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 87,
+          "image": "IMG_1910.HEIC",
+          "prompt": "Ausblick:",
+          "has_diagram": true,
+          "skill_tags": [
+            "abstand-punkt-gerade",
+            "parallelenpaar"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Miss den Abstand des Punktes P von der Geraden g.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Übertrage die Zeichnung in dein Heft. Zeichne zu der Geraden fünf weitere Punkte, die von g den Abstand 2 cm haben.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Kannst du alle Punkte zeichnen, die von g den Abstand 2 cm haben?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Stell dir ein gespanntes Drahtseil vor, das näherungsweise eine Strecke im Raum ist. Beschreibe in Worten: Wo liegen alle Punkte, die von dem Seil den Abstand 2 cm haben?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3-streifzug",
+      "title": "Streifzug: Parallelverschiebung",
+      "pages": "88-89",
+      "images": [
+        "IMG_1911.HEIC",
+        "IMG_1912.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Die Parallelverschiebung",
+          "summary": "Bei einer Parallelverschiebung werden alle Punkte einer Figur in die gleiche Richtung um Strecken mit gleicher Länge parallel verschoben. Die Pfeilspitzen und die Lage der zueinander parallelen Verschiebungspfeile geben die Verschiebungsrichtung, die Länge der Pfeile die Verschiebungslänge an. Es genügt, einen einzigen Verschiebungspfeil für eine Parallelverschiebung einzuzeichnen, um eine Parallelverschiebung eindeutig zu kennzeichnen. Hinweis: Bei einer Parallelverschiebung bleiben Streckenlängen, Winkelgrößen und die Form der Figur, also ihr Aussehen, erhalten.",
+          "terms": [
+            "Parallelverschiebung",
+            "Verschiebungspfeil",
+            "Verschiebungsrichtung",
+            "Verschiebungslänge"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Parallelverschiebung mit Geodreieck und Lineal",
+          "prompt": "Gegeben ist die Gerade g. Verschiebe die Gerade parallel auf den Punkt P. Markiere einen Verschiebungspfeil und gib seine Länge an.",
+          "solution": "1. Lege das Geodreieck mit der Grundseite auf die Gerade g und das Lineal (entsprechend der Abbildung) an eine andere Seite des Geodreiecks. 2. Verschiebe das Geodreieck entlang des (festgehaltenen) Lineals so lange, bis der Punkt P genau unter der Grundseite des Geodreiecks liegt. Zeichne nun die neue (zu g parallele) Gerade entlang der Grundseite des Geodreiecks. 3. Entferne das Geodreieck und halte das Lineal weiter fest. Markiere mit einem Farbstift den Verschiebungspfeil entlang des Lineals und miss seine Länge."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3-streifzug-1",
+          "number": "1",
+          "tier": "weiterfuehrend",
+          "page": 89,
+          "image": "IMG_1912.HEIC",
+          "prompt": "Übertrage die Zeichnung in dein Heft. Verschiebe das Quadrat nur mit Geodreieck und Lineal so, dass der Punkt D' zum linken oberen Eckpunkt des neuen Quadrats wird. Markiere einen Verschiebungspfeil und gib seine Länge an. (Hinweis: Abgebildete Punkte bezeichnet man zusätzlich mit einem Strich, zum Beispiel D'.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallelverschiebung",
+            "geodreieck",
+            "lineal"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-streifzug-2",
+          "number": "2",
+          "tier": "weiterfuehrend",
+          "page": 89,
+          "image": "IMG_1912.HEIC",
+          "prompt": "Verschiebe die Figur in deinem Heft mit Geodreieck und Lineal auf den Punkt P. Der unterste Punkt der neuen Figur soll dabei auf P liegen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallelverschiebung",
+            "raute"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-streifzug-3",
+          "number": "3",
+          "tier": "weiterfuehrend",
+          "page": 89,
+          "image": "IMG_1912.HEIC",
+          "prompt": "Wenn man Figuren direkt nebeneinandersetzt, spricht man von „Bandornamenten“. Diese kann man durch Parallelverschiebungen erhalten.",
+          "has_diagram": true,
+          "skill_tags": [
+            "bandornament",
+            "parallelverschiebung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Gib bei dem abgebildeten Bandornament die Grundfigur und die Länge der Verschiebung an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Denke dir Grundfiguren aus und erzeuge selbst Bandornamente durch Parallelverschiebungen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-streifzug-4",
+          "number": "4",
+          "tier": "weiterfuehrend",
+          "page": 89,
+          "image": "IMG_1912.HEIC",
+          "prompt": "Forschungsauftrag: Erkunde deine Umgebung, finde möglichst viele Bandornamente. Stelle mit „Kartoffeldruck“ eigene Bandornamente her. Du kannst damit z. B. Briefpapier verschönern.",
+          "has_diagram": false,
+          "skill_tags": [
+            "bandornament",
+            "projekt"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "3.2",
+      "title": "Vierecke",
+      "pages": "90-93",
+      "images": [
+        "IMG_1913.HEIC",
+        "IMG_1914.HEIC",
+        "IMG_1915.HEIC",
+        "IMG_1916.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Vielecke und besondere Vierecke",
+          "summary": "Vielecke sind Figuren, die von Strecken begrenzt werden. Man unterscheidet sie nach der Anzahl der Ecken: Dreiecke, Vierecke, Fünfecke ... Statt Strecken sagt man bei Vielecken auch Seiten. Ein Viereck hat vier Ecken und vier Seiten. Vierecke kann man aufgrund ihrer Gemeinsamkeiten (gleich lange Seiten, zueinander parallele Seiten oder rechte Winkel) ordnen: Quadrat (vier gleich lange Seiten und vier rechte Winkel), Rechteck (vier rechte Winkel), Parallelogramm (gegenüberliegende Seiten sind zueinander parallel), Raute / Rhombus (vier gleich lange Seiten), Trapez (zwei Seiten sind zueinander parallel), Drachenviereck (Viereck, bei dem zwei benachbarte Seiten und ebenso die beiden anderen benachbarten Seiten gleich lang sind). Aus den Eigenschaften erkennt man, dass jedes Rechteck auch ein Parallelogramm ist; umgekehrt ist aber nicht jedes Parallelogramm ein Rechteck.",
+          "terms": [
+            "Vieleck",
+            "Seite",
+            "Ecke",
+            "Quadrat",
+            "Rechteck",
+            "Parallelogramm",
+            "Raute",
+            "Rhombus",
+            "Trapez",
+            "Drachenviereck"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Parallelogramm vervollständigen",
+          "prompt": "Übertrage die gegebenen Strecken in dein Heft und vervollständige sie zu einem Parallelogramm.",
+          "solution": "Die obere Seite ist 3,5 cm lang. Die untere Seite muss daher auch 3,5 cm lang und parallel zur oberen Seite sein. Verbinde die zwei Eckpunkte und überprüfe mit dem Geodreieck, dass die neue Seite parallel zur gegenüberliegenden Seite ist. Zum selben Ergebnis kommst du hier durch das Abzählen von Kästchen. Überlege, wo der vierte Punkt sein muss, und zeichne dann die fehlenden Seiten."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.2-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 91,
+          "image": "IMG_1914.HEIC",
+          "prompt": "Übertrage die Strecken in dein Heft. Vervollständige zu einem Parallelogramm.",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallelogramm",
+            "vierecke-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Figur a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Figur b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Figur c",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 91,
+          "image": "IMG_1914.HEIC",
+          "prompt": "Übertrage die Strecken in dein Heft und ergänze sie zu ...",
+          "has_diagram": true,
+          "skill_tags": [
+            "rechteck",
+            "drachenviereck",
+            "trapez",
+            "vierecke-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "einem Rechteck,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "einem Drachenviereck,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "einem Trapez.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 91,
+          "image": "IMG_1914.HEIC",
+          "prompt": "Zeichne die Figur auf Karopapier und auf weißem Papier. Was ist dabei zu beachten?",
+          "has_diagram": false,
+          "skill_tags": [
+            "vierecke-zeichnen",
+            "geodreieck"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne ein Quadrat.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne ein Rechteck, das kein Quadrat ist.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne ein Parallelogramm, das kein Rechteck ist.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Zeichne eine Raute, die kein Quadrat ist.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 91,
+          "image": "IMG_1914.HEIC",
+          "prompt": "Hier siehst du Stäbe, aus denen man Vierecke bauen kann. Welche Arten von Vierecken kann man aus den vier Stäben jeweils bauen? Fertige Zeichnungen an.",
+          "has_diagram": true,
+          "skill_tags": [
+            "vierecke-eigenschaften",
+            "seitenlaengen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zwei lange und zwei kurze Stäbe",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Vier gleich lange Stäbe",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Drei kürzere gleich lange Stäbe und ein längerer Stab",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 92,
+          "image": "IMG_1915.HEIC",
+          "prompt": "Welche Vielecke und Vierecke erkennst du?",
+          "has_diagram": true,
+          "skill_tags": [
+            "vielecke",
+            "vierecke-erkennen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.2-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 92,
+          "image": "IMG_1915.HEIC",
+          "prompt": "Fachwerkhäuser bestehen aus einem hölzernen Gerüst. Die Zwischenräume sind mit Stein und Lehm gefüllt. Das Holzgerüst nennt man Fachwerk.",
+          "has_diagram": true,
+          "skill_tags": [
+            "vierecke-erkennen",
+            "anwendung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Rechts ist ein Fachwerkhaus zu sehen. Welche Vierecke erkennst du im Fachwerk?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Erfinde selbst ein kleines Fachwerkhaus mit verschiedenen Vierecken und zeichne es in dein Heft.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 92,
+          "image": "IMG_1915.HEIC",
+          "prompt": "Zeichne die Vierecke mithilfe des Geodreiecks. Entscheide und begründe, ob es jeweils nur genau eine Möglichkeit gibt.",
+          "has_diagram": false,
+          "skill_tags": [
+            "vierecke-zeichnen",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Ein Rechteck mit den Seitenlängen 3 cm und 5 cm.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Ein Parallelogramm, das kein Rechteck ist und dessen Seiten 3 cm und 5 cm lang sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Ein Trapez, das kein Parallelogramm ist und bei dem genau zwei Seiten 4 cm lang sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Zeichne eine Raute mit einer Seitenlänge von 4 cm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-stolper-8",
+          "number": "8",
+          "tier": "stolperstelle",
+          "page": 92,
+          "image": "IMG_1915.HEIC",
+          "prompt": "Stolperstelle:",
+          "has_diagram": true,
+          "skill_tags": [
+            "vierecke-eigenschaften",
+            "begruenden"
+          ],
+          "trap_note": "Bei a) auf rechte Winkel bzw. gleich lange Seiten im Karogitter achten; bei b) erfüllt jedes Quadrat alle Bedingungen eines Rechtecks (4 rechte Winkel).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Max hat ein Parallelogramm und ein Quadrat gezeichnet. Erkläre, was er falsch gemacht hat, und zeichne richtig.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Marie sagt: „Jedes Quadrat ist ein Rechteck.“ Arne meint: „Das stimmt nicht, weil nicht alle Seiten gleich lang sind.“ Was meinst du? Begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 92,
+          "image": "IMG_1915.HEIC",
+          "prompt": "Übertrage die Tabelle in dein Heft. Kreuze an, wenn das Viereck die Eigenschaften der Figur hat. Beachte, dass in einer Spalte auch mehrere Kreuze stehen können. (Vierecke a bis f; Zeilen: Quadrat, Rechteck, Parallelogramm, Raute, Trapez, Drachenviereck)",
+          "has_diagram": true,
+          "skill_tags": [
+            "vierecke-klassifizieren",
+            "beziehungen"
+          ],
+          "trap_note": "Ein spezielles Viereck (z. B. Quadrat) hat auch alle Eigenschaften der allgemeineren Vierecke (Rechteck, Parallelogramm, Raute, Trapez, Drachenviereck).",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.2-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Ist die Behauptung richtig oder falsch? Begründe deine Antwort.",
+          "has_diagram": false,
+          "skill_tags": [
+            "vierecke-klassifizieren",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Jedes Rechteck ist ein Parallelogramm.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Jedes Parallelogramm ist ein Rechteck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Jedes Rechteck ist ein Drachenviereck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Jedes Quadrat ist ein Trapez.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Jede Raute ist ein Rechteck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Jedes Rechteck ist eine Raute.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "g",
+              "prompt": "Jedes Parallelogramm ist ein Trapez.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "h",
+              "prompt": "Jede Raute ist ein Drachenviereck.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Diagonalen in besonderen Vierecken (Hinweis: Die Verbindungsstrecke von zwei gegenüberliegenden Ecken heißt Diagonale.):",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagonalen",
+            "vierecke-eigenschaften"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne alle besonderen Vierecke (Quadrat, Rechteck, Parallelogramm, Raute, Trapez und Drachenviereck). Zeichne jeweils die beiden Diagonalen ein.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Untersuche, auf welche der Vierecke die Aussagen zutreffen: (1) Die Diagonalen stehen senkrecht zueinander. (2) Die Diagonalen sind gleich lang. (3) Die Diagonalen halbieren sich. Der Schnittpunkt der beiden Diagonalen ist also die Mitte der Diagonalen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Präsentiere die Ergebnisse deiner Klasse.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Zeichne Vierecke mit folgenden Eigenschaften.",
+          "has_diagram": false,
+          "skill_tags": [
+            "diagonalen",
+            "vierecke-zeichnen"
+          ],
+          "trap_note": "Bei b) entsteht ein konkaves (nicht-konvexes) Viereck mit einspringender Ecke.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Alle Diagonalen liegen vollständig innerhalb des Vierecks.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Eine Diagonale liegt außerhalb des Vierecks.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Können auch beide Diagonalen eines Vierecks außerhalb liegen? Begründe.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Vielecke zerlegen: Tim behauptet: „Ich kann jedes Vieleck in Dreiecke zerlegen.“",
+          "has_diagram": false,
+          "skill_tags": [
+            "vielecke",
+            "dreiecke",
+            "zerlegen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne Vierecke mit und ohne besondere Eigenschaften. Zerlege die Vierecke jeweils in zwei Dreiecke.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne ein beliebiges Fünfeck und ein Sechseck und zerlege beide Figuren in Dreiecke.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne ein Vieleck mit einer beliebigen Eckenanzahl. Lasse es von deinem Nachbarn in Dreiecke zerlegen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Untersuche, in wie viele Dreiecke man ein Vieleck mit einer bestimmten Eckenanzahl zerlegen kann.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Zeichne auf ein Blatt Papier ein Sechseck und schneide es aus. Prüfe jeweils, ob man die beiden unten genannten Figuren durch einen Schnitt aus dem Sechseck herstellen kann. Wenn die Figuren nicht hergestellt werden können, begründe, warum das nicht geht.",
+          "has_diagram": false,
+          "skill_tags": [
+            "vielecke",
+            "zerlegen",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "zwei Vierecke",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "ein Dreieck und ein Viereck",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "zwei Fünfecke",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Seitenmittelpunkte von Vierecken verbinden (Hinweis: Der Mittelpunkt einer Seite ist von den beiden Eckpunkten gleich weit entfernt.):",
+          "has_diagram": true,
+          "skill_tags": [
+            "seitenmittelpunkte",
+            "parallelogramm",
+            "vierecke"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne verschiedene Vierecke (Quadrat, Rechteck, Trapez, Drachenviereck, ...) in dein Heft. Markiere die Mittelpunkte der Seiten und verbinde sie zu einem neuen Viereck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Vergleiche die so entstandenen neuen Vierecke miteinander – was haben alle diese Vierecke gemeinsam?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.2-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 93,
+          "image": "IMG_1916.HEIC",
+          "prompt": "Ausblick: Ein Dreieck hat keine Diagonalen, ein Viereck hat zwei, ein Fünfeck hat fünf.",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagonalen",
+            "vielecke",
+            "muster"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Übertrage die Tabelle in dein Heft und fülle sie aus (Anzahl Ecken: 3 -> 0, 4 -> 2, 5 -> 5, 6 -> ?, 7 -> ?).",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele Diagonalen hat ein 10-Eck? Wie viele hat ein 20-Eck? Beschreibe, wie du bei der Berechnung der Anzahl der Diagonalen vorgegangen bist.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3.3",
+      "title": "Kreise",
+      "pages": "94-95",
+      "images": [
+        "IMG_1917.HEIC",
+        "IMG_1918.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Kreis, Mittelpunkt, Radius und Durchmesser",
+          "summary": "Ein Kreis besteht aus allen Punkten, die vom Mittelpunkt M den gleichen Abstand haben. Diesen Abstand nennt man den Radius r des Kreises. Der Durchmesser d ist der doppelte Radius eines Kreises.",
+          "terms": [
+            "Kreis",
+            "Mittelpunkt M",
+            "Radius r",
+            "Durchmesser d",
+            "Sehne"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Kreis mit dem Zirkel zeichnen",
+          "prompt": "Zeichne einen Kreis mit dem Radius r = 5 cm um einen Mittelpunkt M. Zeichne und markiere einen Radius im Kreis.",
+          "solution": "1. Stelle den Zirkel auf den Radius r = 5 cm ein. 2. Markiere den Mittelpunkt M. Zeichne mit dem Zirkel den Kreis um M. 3. Die Strecke von M bis zur Kreislinie ist der Radius r. Zeichne die Strecke ein."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.3-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 94,
+          "image": "IMG_1917.HEIC",
+          "prompt": "Zeichne einen Kreis mit dem Radius r = 6 cm um einen Mittelpunkt M. Zeichne und markiere einen Radius im Kreis.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kreis-zeichnen",
+            "zirkel",
+            "radius"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.3-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 94,
+          "image": "IMG_1917.HEIC",
+          "prompt": "Zeichne einen Kreis mit dem Zirkel. Markiere zunächst den Mittelpunkt M. Zeichne auch einen Radius r und einen Durchmesser d ein.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kreis-zeichnen",
+            "radius",
+            "durchmesser"
+          ],
+          "trap_note": "Bei c) und d) ist der Durchmesser d gegeben: vor dem Einstellen des Zirkels halbieren (r = d : 2).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "r = 2 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "r = 6,5 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "d = 6 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "d = 7 cm",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 94,
+          "image": "IMG_1917.HEIC",
+          "prompt": "Kreise mit verschiedenen Mittelpunkten und Radien:",
+          "has_diagram": true,
+          "skill_tags": [
+            "kreis-zeichnen",
+            "radius",
+            "durchmesser"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne wie im rechten Bild drei Kreise mit den Mittelpunkten A, B, C und den Radien 1 cm, 2 cm und 4 cm.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Beschreibe den Zusammenhang zwischen den Radien und den Durchmessern der Kreise.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Radius und Durchmesser bestimmen und konzentrische Kreise zeichnen:",
+          "has_diagram": true,
+          "skill_tags": [
+            "radius",
+            "durchmesser",
+            "kreis-zeichnen"
+          ],
+          "trap_note": "Bei b) hat der zweite Kreis d = 4 cm, also r = 2 cm.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Bestimme aus der Zeichnung den Radius und den Durchmesser von Kreis 1 und Kreis 2.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne zwei Kreise in dein Heft, die einen gemeinsamen Mittelpunkt haben. Der eine Kreis soll den Radius r = 4 cm und der andere den Durchmesser d = 4 cm haben.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Sehne: Zeichne einen Kreis mit 5 cm Radius. Eine Strecke zwischen zwei Punkten auf dem Kreis nennt man Sehne.",
+          "has_diagram": true,
+          "skill_tags": [
+            "sehne",
+            "durchmesser",
+            "kreis-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne eine Sehne der Länge 4 cm und eine Sehne der Länge 8 cm in den Kreis ein.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne die deiner Meinung nach längstmögliche Sehne in den Kreis ein. Kennst du eine andere Bezeichnung für diese Sehne?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Zwei sich schneidende Kreise:",
+          "has_diagram": false,
+          "skill_tags": [
+            "kreis-zeichnen",
+            "radius",
+            "durchmesser"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne mit dem Zirkel einen Kreis mit dem Durchmesser d = 10 cm. Beschreibe, wie du dabei vorgehst.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne einen Kreis mit dem Radius r = 5 cm, dessen Mittelpunkt auf der Kreislinie des Kreises aus a) liegt. Erkläre, warum der zweite Kreis durch den Mittelpunkt des ersten Kreises verläuft.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-stolper-7",
+          "number": "7",
+          "tier": "stolperstelle",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Stolperstelle: Martina soll den Radius der 2-Euro-Münze bestimmen. Ihr Ergebnis ist 2,5 cm. Kann das stimmen? Begründe.",
+          "has_diagram": true,
+          "skill_tags": [
+            "radius",
+            "durchmesser",
+            "schaetzen"
+          ],
+          "trap_note": "Radius und Durchmesser verwechselt: ca. 2,5 cm ist der Durchmesser einer 2-Euro-Münze (genauer 25,75 mm), nicht der Radius.",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.3-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Zeichne die Figuren in deinem Heft nach und male sie bunt aus. Erfinde weitere Figuren. (Hinweis zu 8b: Diese Figur heißt Yin und Yang und stammt ursprünglich aus China.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "kreisornamente",
+            "zirkel"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Kreisblume",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Yin und Yang",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Quadrat mit Kreisbögen",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Zeichne mit dem Geodreieck ein Quadrat in dein Heft.",
+          "has_diagram": false,
+          "skill_tags": [
+            "umkreis",
+            "inkreis",
+            "quadrat"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne einen Kreis, der durch alle vier Eckpunkte des Quadrates verläuft.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne einen Kreis, der durch alle vier Seitenmittelpunkte des Quadrates verläuft.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.3-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 95,
+          "image": "IMG_1918.HEIC",
+          "prompt": "Ausblick: Zeichne ein regelmäßiges Achteck. Erstelle dafür einen Kreis mit dem Radius r = 5 cm und zeichne einen Durchmesser ein. Zeichne einen zweiten Durchmesser senkrecht zum ersten und verbinde die Punkte auf dem Kreis zu einem Quadrat. Zeichne durch dessen Seitenmittelpunkte zwei weitere Durchmesser. Verbinde dann die Punkte auf dem Kreis zum Achteck. Färbe das Muster schwarz-weiß ein.",
+          "has_diagram": false,
+          "skill_tags": [
+            "achteck",
+            "konstruktion",
+            "kreis"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "3.4",
+      "title": "Koordinaten",
+      "pages": "96-99",
+      "images": [
+        "IMG_1919.HEIC",
+        "IMG_1920.HEIC",
+        "IMG_1921.HEIC",
+        "IMG_1922.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Koordinatensystem",
+          "summary": "Ein Koordinatensystem besteht aus zwei Strahlen mit gleichmäßigen Einteilungen, die senkrecht aufeinander stehen. Die Strahlen werden x-Achse und y-Achse genannt. Sie schneiden sich im Ursprung O. Geht man vom Ursprung 3 Schritte in x-Richtung nach rechts und 4 Schritte in y-Richtung nach oben, ist man am eingezeichneten Punkt A. Daher hat der Punkt A(3|4) die x-Koordinate 3 und die y-Koordinate 4. Hinweis: A(3|4) bedeutet: A hat die Koordinaten 3 und 4. Man sagt auch kurz „A drei Strich vier“.",
+          "terms": [
+            "Koordinatensystem",
+            "x-Achse",
+            "y-Achse",
+            "Ursprung",
+            "x-Koordinate",
+            "y-Koordinate"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Koordinaten ablesen",
+          "prompt": "Lies die Koordinaten der Punkte A und B ab.",
+          "solution": "Gehst du vom Ursprung aus 1 Schritt in x-Richtung nach rechts und von dort 2 Schritte in y-Richtung nach oben, bist du bei A. Also hat A die Koordinaten A(1|2). Als Hilfe zum leichteren Ablesen kannst du mit dem Geodreieck von jedem Punkt aus zu den Koordinatenachsen parallele Strecken einzeichnen. Ebenso erhältst du die Koordinaten von B. Ergebnis: A(1|2), B(4|1)."
+        },
+        {
+          "title": "Beispiel 2: Koordinaten eintragen",
+          "prompt": "Trage die Punkte A(2|1), B(4|0), C(5|2) und D(3|3) in ein Koordinatensystem ein. Verbinde sie in alphabetischer Reihenfolge.",
+          "solution": "Die Koordinaten A(2|1) bedeuten, dass du vom Ursprung aus 2 Schritte in x-Richtung nach rechts und 1 Schritt in y-Richtung nach oben gehen musst. Dann trägst du den Punkt A ein. Für den Punkt B(4|0) gehst du 4 Schritte nach rechts und keinen Schritt nach oben. Der Punkt B liegt auf der x-Achse. Ebenso verfährst du bei C und D. Verbindest du die Punkte der Reihe nach, erhältst du ein Quadrat."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.4-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 97,
+          "image": "IMG_1920.HEIC",
+          "prompt": "Lies die Koordinaten der Punkte ab.",
+          "has_diagram": true,
+          "skill_tags": [
+            "koordinaten-ablesen"
+          ],
+          "trap_note": "Immer zuerst nach rechts (x), dann nach oben (y).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Punkte A, B, C, D, E, F im Koordinatensystem a)",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Punkte A, B, C, D, E, F, G, H im Koordinatensystem b)",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 97,
+          "image": "IMG_1920.HEIC",
+          "prompt": "Zeichne ein Koordinatensystem mit 8 cm langen Achsen. Trage die folgenden Punkte ein und verbinde sie in alphabetischer Reihenfolge: A(2|0), B(4|0), C(6|3), D(6|0), E(3|3), F(1|3), G(0|2), H = A",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinaten-eintragen",
+            "koordinatensystem-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.4-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 97,
+          "image": "IMG_1920.HEIC",
+          "prompt": "Trage die folgenden Punkte in ein Koordinatensystem ein und verbinde sie in alphabetischer Reihenfolge und den letzten Punkt mit A: A(1|3), B(3|1), C(9|1), D(13|3), E(7|3), F(7|4), G(11|4), H(6|10), I(6|3), J(5|3), K(5|9), L(2|4), M(4|4), N(4|3)",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinaten-eintragen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.4-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 97,
+          "image": "IMG_1920.HEIC",
+          "prompt": "Vierecke im Koordinatensystem zeichnen und benennen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinaten-eintragen",
+            "vierecke"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne das Viereck ABCD in ein Koordinatensystem: A(2|0), B(4|1), C(4|4), D(0|2)",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne die Vierecke EFGH und IJKL in dasselbe Koordinatensystem: E(1|5), F(5|5), G(7|7), H(3|7) und I(6|1), J(7|4), K(6|5), L(5|4)",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Welche besonderen Vierecke hast du gezeichnet?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 98,
+          "image": "IMG_1921.HEIC",
+          "prompt": "Gib die Koordinaten der Punkte (A bis J) an. Übertrage das Koordinatensystem mit der Figur in dein Heft. (Hinweis zur Selbstkontrolle: Die x-Koordinaten der Punkte findest du in der Blüte, die y-Koordinaten in den Blättern.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "koordinaten-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.4-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 98,
+          "image": "IMG_1921.HEIC",
+          "prompt": "Figur durch Koordinaten beschreiben:",
+          "has_diagram": true,
+          "skill_tags": [
+            "koordinaten-ablesen",
+            "kommunizieren"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welche Koordinaten von Punkten sind nötig, damit eine andere Person die Figur genau wie in der Abbildung zeichnen kann? Achte auf die Reihenfolge der Punkte.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Lass die Figur von deinem Nachbarn zeichnen. Er darf nur deine Angaben verwenden.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Denke dir selbst eine Figur aus und gehe dann vor wie bei a) und b).",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 98,
+          "image": "IMG_1921.HEIC",
+          "prompt": "Gebäude mit Turm im Koordinatensystem:",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinaten-eintragen",
+            "massstab",
+            "anwendung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne eine Figur nach den folgenden Punktangaben in ein geeignetes Koordinatensystem, indem du die Punkte in alphabetischer Reihenfolge verbindest: A(0|0), B(18|0), C(18|13), D(19|14), E(19|16), F(18|16), G(18|18), H(17|21), I(16|18), J(16|16), K(15|16), L(15|14), M(16|13), N(16|6), O(8|10), P(0|6), Q = A. Du erhältst ein Bild eines Gebäudes mit einem Turm. 1 Längeneinheit im Koordinatensystem beträgt 1 m. Bestimme nun die Höhe des Turms und die Höhe des niedrigeren Gebäudeteils.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Die Eingangstür befindet sich genau in der Mitte des niedrigeren Gebäudeteils. Sie ist 2 m breit und 3 m hoch. Zeichne die Tür ein und gib die Koordinaten der Eckpunkte der Tür an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne auch zwei 2 m hohe Fenster. Sie sind genauso breit wie die Tür und befinden sich 1 m und 4 m über der Tür. Gib die Koordinaten der Eckpunkte an.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 98,
+          "image": "IMG_1921.HEIC",
+          "prompt": "Gitternetze werden auch in anderen Zusammenhängen verwendet.",
+          "has_diagram": true,
+          "skill_tags": [
+            "gitternetz",
+            "koordinaten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Was bedeutet zum Beispiel C2 in der Stadtkarte von Düsseldorf oder beim Spiel „Schiffe versenken“? Was bedeutet E2–E4 beim Schach?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Vergleiche die Gitternetze aus a) mit unserem Koordinatensystem. Welche Unterschiede gibt es? Nenne Vor- und Nachteile für die Verwendung von Buchstaben.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-stolper-9",
+          "number": "9",
+          "tier": "stolperstelle",
+          "page": 99,
+          "image": "IMG_1922.HEIC",
+          "prompt": "Stolperstelle: Hier sind einige Fehler passiert.",
+          "has_diagram": true,
+          "skill_tags": [
+            "koordinatensystem-fehler",
+            "koordinaten-eintragen"
+          ],
+          "trap_note": "Typische Fehler: x- und y-Koordinate vertauscht (Alice), Achsen zu kurz gewählt (Peter), Ursprung nicht bei 0 / ungleichmäßige Einteilung (Konrad).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Alice soll die folgenden Punkte in ein Koordinatensystem einzeichnen und sie in alphabetischer Reihenfolge verbinden: A(0|0), B(1|5), C(2|2), D(3|5), E(4|0). Was ist hier falsch? Zeichne selbst korrekt.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Peter soll die Punkte A(8|4), B(10|3), C(9|13) und D(7|14) in ein Koordinatensystem einzeichnen. Er beginnt zu zeichnen und stellt fest, dass er die Aufgabe nicht lösen kann. Gib Peter einen Tipp, was er beachten sollte, um ein geeignetes Koordinatensystem zu zeichnen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Konrad soll die Punkte A(2|0) und B(2|1) eintragen. Doch schon beim Zeichnen des Koordinatensystems läuft etwas nicht richtig. Beschreibe welchen Fehler er gemacht hat und wie sich das auf die Zeichnung auswirkt. Zeichne selbst A und B in ein Koordinatensystem.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 99,
+          "image": "IMG_1922.HEIC",
+          "prompt": "Zeichne das Viereck mit den Eckpunkten A(1|2), B(2|1), C(4|2) und D(2|3) in ein Koordinatensystem (Längeneinheit 1 cm). Zeichne beide Achsen 10 cm lang.",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinaten-eintragen",
+            "verschiebung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Erhöhe alle x-Koordinaten der Punkte A, B, C und D um 4 und zeichne das neue Viereck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Erhöhe alle y-Koordinaten der Punkte A, B, C und D um 3 und zeichne das neue Viereck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Erhöhe die x- und die y-Koordinate von A, B, C und D um 5 und zeichne das neue Viereck.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Wie verändert sich jeweils die Lage des Vierecks im Koordinatensystem?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.4-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 99,
+          "image": "IMG_1922.HEIC",
+          "prompt": "Ausblick: Beantworte und begründe. Du kannst zum Überlegen Zeichnungen anfertigen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinaten-eigenschaften",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wo liegen alle Punkte im Koordinatensystem, die die y-Koordinate 4 haben?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wo liegen alle Punkte im Koordinatensystem, die die x-Koordinate 2 haben?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wo liegen alle Punkte im Koordinatensystem, die die y-Koordinate 0 haben?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Wo liegen alle Punkte im Koordinatensystem, bei denen die x- und die y-Koordinate gleich groß sind?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Wo liegen alle Punkte im Koordinatensystem, bei denen die Summe von x- und y-Koordinate 10 ergibt?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Wie ändert sich die Lage eines Punktes im Koordinatensystem, wenn die x- und die y-Koordinate vertauscht werden?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3.5",
+      "title": "Grundkörper",
+      "pages": "100-103",
+      "images": [
+        "IMG_1923.HEIC",
+        "IMG_1924.HEIC",
+        "IMG_1925.HEIC",
+        "IMG_1926.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Grundkörper",
+          "summary": "In der Mathematik nennt man räumliche Figuren Körper. Alle Körper werden durch Flächen begrenzt. Wo sich zwei Flächen treffen, hat der Körper eine Kante. Wo Kanten aufeinandertreffen, hat der Körper eine Ecke. Körper kann man nach Anzahl und Form ihrer Begrenzungsflächen ordnen: Würfel (6 Quadrate), Quader (6 Rechtecke), Zylinder (2 Kreise und 1 gewölbte Fläche), Kegel (1 Kreis und 1 gewölbte Fläche), dreiseitiges Prisma (2 Dreiecke und 3 Rechtecke), sechsseitiges Prisma (2 Sechsecke und 6 Rechtecke), quadratische Pyramide (1 Quadrat und 4 Dreiecke), Kugel (nur 1 gewölbte Fläche).",
+          "terms": [
+            "Körper",
+            "Fläche",
+            "Kante",
+            "Ecke",
+            "Würfel",
+            "Quader",
+            "Zylinder",
+            "Kegel",
+            "Prisma",
+            "Pyramide",
+            "Kugel"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Grundkörper in einer Burg untersuchen",
+          "prompt": "a) Finde in der Burg drei geometrische Grundkörper. b) Gib jeweils an, welche Flächen den Körper begrenzen. c) Gib auch die Anzahl der Ecken und Kanten an.",
+          "solution": "a) Grundkörper: Quader, quadratische Pyramide, Zylinder. b) Begrenzungsflächen: Quader (6 Rechtecke), quadratische Pyramide (4 Dreiecke, 1 Quadrat), Zylinder (2 Kreise, 1 gewölbte Fläche). c) Anzahl Ecken und Kanten: Quader (8 Ecken und 12 Kanten), quadratische Pyramide (5 Ecken und 8 Kanten), Zylinder (keine Ecken, aber 2 Kanten)."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.5-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 101,
+          "image": "IMG_1924.HEIC",
+          "prompt": "Welchen geometrischen Grundkörper stellt der abgebildete Körper dar? Gib die Form und die Anzahl der Begrenzungsflächen an. Zähle auch die Anzahl der Ecken und Kanten.",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerper-erkennen",
+            "ecken-kanten-flaechen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "dreiseitiges Prisma",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "quadratische Pyramide",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "sechsseitiges Prisma",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 102,
+          "image": "IMG_1925.HEIC",
+          "prompt": "Übernimm die Tabelle in dein Heft und trage dir bekannte Körper ein, die ungefähr die Form eines Würfels, eines Quaders, eines Prismas, einer Pyramide, eines Kegels oder einer Kugel haben. (Beispiele in Tabelle: Quader -> Ziegelstein, Prisma -> Hausdach, Kugel -> Glasmurmel)",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerper-alltag"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.5-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 102,
+          "image": "IMG_1925.HEIC",
+          "prompt": "Gib die Grundkörper an, aus denen die abgebildeten Körper zusammengesetzt sind. Welche Gegenstände aus dem Alltag sehen den Abbildungen ähnlich?",
+          "has_diagram": true,
+          "skill_tags": [
+            "zusammengesetzte-koerper"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zauberwürfel",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Haus",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Turm mit Uhr",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Lolli / Rassel",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Hammer",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Bleistift",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "g",
+              "prompt": "Eistüte",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "h",
+              "prompt": "Schneemann mit Hut",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 102,
+          "image": "IMG_1925.HEIC",
+          "prompt": "Die Abbildung zeigt die Cheopspyramide bei Gizeh in Ägypten. Sie hat eine Höhe von rund 140 m. Eine Kante am Boden ist etwa 230 m lang.",
+          "has_diagram": true,
+          "skill_tags": [
+            "pyramide",
+            "ecken-kanten-flaechen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie viele Ecken, Flächen und Kanten hat die Cheopspyramide?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Beschreibe die Flächen, die die Cheopspyramide begrenzen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 102,
+          "image": "IMG_1925.HEIC",
+          "prompt": "Untersuche den abgebildeten Roboter-Jongleur:",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerper-erkennen",
+            "begrenzungsflaechen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Finde in dem Bild sechs verschiedene geometrische Grundkörper.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Gib an, welche Flächen den Grundkörper begrenzen. Gib auch die Anzahl der Ecken und Kanten an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Nenne Körper, deren Begrenzungsflächen nur aus Rechtecken bestehen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Ein Körper hat eine kreisförmige Begrenzungsfläche. Welche Körper können daraus entstehen und wie müssten die anderen Begrenzungsflächen jeweils gewählt werden?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 103,
+          "image": "IMG_1926.HEIC",
+          "prompt": "Gib in jeder Zeile an, auf welche Körper (Würfel, Quader, Prisma, Pyramide) die Aussage zutrifft.",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerper-eigenschaften"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Der Körper wird aus 6 rechteckigen Flächen gebildet.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Der Körper hat 5 Begrenzungsflächen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Gegenüberliegende Begrenzungsflächen sind gleich groß.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Der Körper hat 9 Kanten.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Unter den Begrenzungsflächen gibt es mehr als 2 Dreiecke.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "f",
+              "prompt": "Alle Kanten sind gleich lang.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 103,
+          "image": "IMG_1926.HEIC",
+          "prompt": "Welcher Körper hat ...",
+          "has_diagram": false,
+          "skill_tags": [
+            "koerper-steckbrief"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "6 Flächen, 12 Kanten und 8 Ecken,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "4 Flächen, 6 Kanten und 4 Ecken,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "nur eine Kante,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "nur eine Fläche?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Erstelle weitere Beschreibungen und befrage deine Mitschüler.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-stolper-8",
+          "number": "8",
+          "tier": "stolperstelle",
+          "page": 103,
+          "image": "IMG_1926.HEIC",
+          "prompt": "Stolperstelle: Nimm zu den Behauptungen Stellung.",
+          "has_diagram": false,
+          "skill_tags": [
+            "koerper-eigenschaften",
+            "begruenden"
+          ],
+          "trap_note": "Ein Würfel ist ein besonderer Quader (alle Quadrate sind auch Rechtecke).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Jana sagt: „Wenn ein Körper rollen kann, dann hat er keine Ecken.“",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Paul sagt: „Jeder Würfel ist auch ein Quader.“",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Timo sagt: „Jeder Quader ist auch ein Würfel.“",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Lea sagt: „Jeder Kegel ist auch eine Kugel.“",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 103,
+          "image": "IMG_1926.HEIC",
+          "prompt": "Zeichne die Schnittflächen, die entstehen können, wenn man den Körper in zwei gleich große Teile zerschneidet.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schnittflaechen",
+            "raumvorstellung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "dreiseitiges Prisma",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zylinder",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Kegel",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Kugel",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 103,
+          "image": "IMG_1926.HEIC",
+          "prompt": "Kantenmodell: Kantenmodelle lassen sich aus Holzstäbchen und Knetkügelchen basteln.",
+          "has_diagram": true,
+          "skill_tags": [
+            "kantenmodell",
+            "wuerfel",
+            "quader"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie viele Stäbchen und Knetkügelchen benötigst du, um das Kantenmodell eines Würfels zu basteln? Worauf musst du dabei achten?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Es soll das Kantenmodell eines Quaders gebaut werden. Was ist dabei genauso wie beim Würfel? Was ist anders?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Erstelle eigene Kantenmodelle. Erfinde auch eigene Körperformen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.5-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 103,
+          "image": "IMG_1926.HEIC",
+          "prompt": "Ausblick: Betrachte den Stapel aus Quadern genau.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quaderstapel",
+            "raumvorstellung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Was fällt dir auf?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Kannst du angeben, wie viele Ecken, Flächen und Kanten der Stapel hat?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Übertrage die Skizze des Stapels in dein Heft.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3.6",
+      "title": "Körpernetze",
+      "pages": "104-107",
+      "images": [
+        "IMG_1927.HEIC",
+        "IMG_1928.HEIC",
+        "IMG_1929.HEIC",
+        "IMG_1930.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Körpernetze (S. 104)",
+          "summary": "Hinweis: Das Foto IMG_1927.HEIC (S. 104) ist stark verwackelt, sodass der genaue Wortlaut des Wissen-Kastens und von Beispiel 1 nicht lesbar ist. Zu erkennen sind ein aufgefalteter Körper, drei Würfelnetze sowie im Wissen-Kasten das Netz eines dreiseitigen Prismas und eines Würfels.",
+          "terms": [
+            "Körpernetz",
+            "Würfelnetz",
+            "Quadernetz"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1 (S. 104)",
+          "prompt": "Netz eines Quaders zeichnen (Text auf IMG_1927.HEIC durch Bewegungsunschärfe unleserlich).",
+          "solution": "Abbildungen zeigen einen Quader und zwei mögliche aufgeklappte Quadernetze."
+        },
+        {
+          "title": "Beispiel 2: Quadernetze erkennen",
+          "prompt": "Welche der drei Abbildungen zeigt ein Quadernetz? Begründe.",
+          "solution": "a) Ein Rechteck ist zu groß. Das Netz lässt sich nicht zu einem Quader zusammenfalten. b) Dieses Netz ist ein Quadernetz. Es lässt sich zu einem Quader zusammenfalten. c) Dieses Netz lässt sich nur zu einer Kiste ohne Deckel zusammenfalten. Es fehlt eine Fläche."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.6-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 105,
+          "image": "IMG_1928.HEIC",
+          "prompt": "Zeichne ein Netz eines Quaders mit den Kantenlängen a = 4 cm, b = 3 cm und c = 1 cm.",
+          "has_diagram": false,
+          "skill_tags": [
+            "quadernetz-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.6-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 105,
+          "image": "IMG_1928.HEIC",
+          "prompt": "Zeichne zwei mögliche Netze des Quaders. Vergleiche mit den Mitschülern.",
+          "has_diagram": false,
+          "skill_tags": [
+            "quadernetz-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "a = 4 cm, b = 2 cm, c = 3 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "a = 3 cm, b = 2 cm, c = 2 cm",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.6-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 105,
+          "image": "IMG_1928.HEIC",
+          "prompt": "Übertrage die Figuren in dein Heft und ergänze sie zu Quadernetzen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quadernetz-ergaenzen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Teilnetz a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Teilnetz b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Teilnetz c",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Teilnetz d",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Teilnetz e",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.6-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 105,
+          "image": "IMG_1928.HEIC",
+          "prompt": "Baue aus Pappe einen Würfel mit einer Kantenlänge von 5 cm. Erstelle zunächst ein entsprechendes Körpernetz. Ergänze die Klebefalze. (Tipp: Schräge die Klebefalze an.)",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz",
+            "basteln"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.6-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 106,
+          "image": "IMG_1929.HEIC",
+          "prompt": "Welches Netz (1 bis 4) gehört zu welchem Quader (A bis D)? Ordne zu.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quadernetz-zuordnen"
+          ],
+          "trap_note": "Kästchen zählen: Länge, Breite und Höhe des Quaders mit den Rechtecken im Netz vergleichen.",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.6-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 106,
+          "image": "IMG_1929.HEIC",
+          "prompt": "Quadernetze prüfen und Faltkanten markieren (Abbildungen 1 bis 4):",
+          "has_diagram": true,
+          "skill_tags": [
+            "quadernetz-pruefen",
+            "faltkanten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Prüfe, welche der Abbildungen Quadernetze sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Übertrage die Quadernetze in dein Heft. Markiere die Strecken mit der gleichen Farbe, die beim Falten zusammenstoßen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.6-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 106,
+          "image": "IMG_1929.HEIC",
+          "prompt": "Übertrage das Würfelnetz in dein Heft. Färbe alle Eckpunkte der Quadratflächen, die beim Falten des Netzes zu einem Würfel zusammenstoßen würden, mit gleicher Farbe.",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz",
+            "eckpunkte-falten"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.6-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 106,
+          "image": "IMG_1929.HEIC",
+          "prompt": "Würfelnetze zeichnen und gegenüberliegende Flächen färben:",
+          "has_diagram": false,
+          "skill_tags": [
+            "wuerfelnetz-zeichnen",
+            "gegenueberliegende-flaechen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne ein Netz eines Würfels mit der Kantenlänge 2 cm. Markiere durch Farben alle Strecken, die beim Falten zusammenstoßen. Färbe auch gegenüberliegende Flächen in derselben Farbe.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne zwei weitere Netze dieses Würfels und färbe wie in a).",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wie viele weitere Würfelnetze findest du? Zeichne sie in dein Heft.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.6-stolper-9",
+          "number": "9",
+          "tier": "stolperstelle",
+          "page": 107,
+          "image": "IMG_1930.HEIC",
+          "prompt": "Stolperstelle: Schüler der Klasse 5b erhielten den Auftrag, ein Würfelnetz zu zeichnen. Kontrolliere, ob die Netze (Fatima, Paul, Ole, Tanja, Maria) zu einem Würfel gehören. Begründe, warum die Ergebnisse richtig oder falsch sind.",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz-pruefen",
+            "begruenden"
+          ],
+          "trap_note": "Vier Quadrate im 2x2-Block (wie bei Maria) oder überlappende Flächen beim Falten ergeben keinen Würfel.",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.6-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 107,
+          "image": "IMG_1930.HEIC",
+          "prompt": "Kann man das Netz eines Quaders mit den Kantenlängen 5 cm, 4 cm und 3 cm auf einen rechteckigen Papierbogen mit den Seitenlängen 16 cm und 14 cm zeichnen? Begründe.",
+          "has_diagram": false,
+          "skill_tags": [
+            "quadernetz",
+            "abmessungen",
+            "begruenden"
+          ],
+          "trap_note": "Die Gesamtlänge bzw. Gesamtbreite des Netzes hängt von der Anordnung der Flächen ab (z. B. 2·5 + 2·4 = 18 cm oder 2·4 + 2·3 = 14 cm).",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.6-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 107,
+          "image": "IMG_1930.HEIC",
+          "prompt": "Körpernetze zuordnen und zusammengesetztes Netz basteln:",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerpernetze",
+            "zuordnen",
+            "basteln"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Entscheide, zu welchen Körpern die Körpernetze (1 bis 8) gehören.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne auf Pappe oder Papier das Netz eines Quaders mit einer quadratischen Grundfläche und einer aufgesetzten Pyramide. Vergiss die Klebefalze nicht. Schneide das Netz aus und bastle den Körper. In welchen Fällen ist das nicht möglich?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.6-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 107,
+          "image": "IMG_1930.HEIC",
+          "prompt": "Ausblick: Ein Würfel wird längs der jeweils vorgegebenen Ebene durchgeschnitten. Zeichne wie im Beispiel die Schnittkanten in ein Würfelnetz ein. (Teilaufgaben a, b, c)",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz",
+            "schnittkanten",
+            "raumvorstellung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Schnitt a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schnitt b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Schnitt c",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3.7",
+      "title": "Schrägbild eines Quaders",
+      "pages": "108-111",
+      "images": [
+        "IMG_1931.HEIC",
+        "IMG_1932.HEIC",
+        "IMG_1933.HEIC",
+        "IMG_1934.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Schrägbild zeichnen",
+          "summary": "Beim Schrägbild werden Breite und Höhe der Vorderfläche wirklichkeitsgetreu gezeichnet. Die Linien in die Tiefe werden in einem Winkel von 45° und verkürzt gezeichnet. 1 cm entspricht einer Kästchendiagonalen.",
+          "terms": [
+            "Schrägbild",
+            "Vorderfläche",
+            "Tiefe",
+            "Kästchendiagonale",
+            "gestrichelte Kanten"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Schrägbild eines Quaders zeichnen",
+          "prompt": "Zeichne das Schrägbild eines Quaders mit den Kantenlängen 4 cm, 3 cm und 2 cm.",
+          "solution": "1. Wähle eine Vorderseite, zum Beispiel 4 cm breit und 2 cm hoch, und zeichne sie in Originallänge. 2. Zeichne die Kanten, die nach hinten verlaufen, entlang der Kästchendiagonalen. Die Tiefe 3 cm entspricht 3 Kästchendiagonalen. 3. Verbinde die übrigen Eckpunkte. Zeichne sichtbare Kanten dicker und nicht sichtbare gestrichelt."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "3.7-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 109,
+          "image": "IMG_1932.HEIC",
+          "prompt": "Zeichne das Schrägbild ab.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schraegbild-zeichnen"
+          ],
+          "trap_note": "Nicht sichtbare Kanten gestrichelt zeichnen.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Würfel a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Quader b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Quader c",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Quader d",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 109,
+          "image": "IMG_1932.HEIC",
+          "prompt": "Zeichne das Schrägbild ...",
+          "has_diagram": false,
+          "skill_tags": [
+            "schraegbild-zeichnen"
+          ],
+          "trap_note": "Für die Tiefe: 1 cm = 1 Kästchendiagonale (nicht 2 Kästchendiagonalen!).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "eines Würfels mit der Kantenlänge 3 cm,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "eines Quaders mit den Kantenlängen 5 cm, 4 cm und 3 cm,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "eines Quaders mit quadratischer Vorderseite.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 109,
+          "image": "IMG_1932.HEIC",
+          "prompt": "Zeichne zwei weitere Schrägbilder des Quaders aus Beispiel 1, indem du jeweils eine andere Quaderfläche als Vorderseite benutzt.",
+          "has_diagram": false,
+          "skill_tags": [
+            "schraegbild-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.7-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 109,
+          "image": "IMG_1932.HEIC",
+          "prompt": "Im Schrägbild sieht einiges anders aus als in Wirklichkeit. Vergleiche die Abbildung mit den tatsächlichen Eigenschaften des Quaders.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schraegbild-eigenschaften"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Gib die wirklichen Maße des Quaders an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Untersuche und vergleiche die Form der Begrenzungsflächen im Abbild und am Quader.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wie liegen die Kanten in der Abbildung zueinander und wie in Wirklichkeit?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Was ist im Vergleich des Quaders mit seiner Abbildung gleich geblieben?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 109,
+          "image": "IMG_1932.HEIC",
+          "prompt": "Hier siehst du einen Teil eines Schrägbildes von einem Quader. Welche Maße hat der Quader? Übertrage das Bild in dein Heft und vervollständige es so, dass es einen Quader darstellt.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schraegbild-ergaenzen",
+            "schraegbild-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Teil-Schrägbild a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Teil-Schrägbild b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Teil-Schrägbild c",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-stolper-6",
+          "number": "6",
+          "tier": "stolperstelle",
+          "page": 110,
+          "image": "IMG_1933.HEIC",
+          "prompt": "Stolperstelle: Sören hat zwei Würfel gezeichnet. Erkläre, welche Fehler er gemacht hat.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schraegbild-fehler"
+          ],
+          "trap_note": "Links fehlen gestrichelte verdeckte Kanten (und die Tiefe stimmt nicht / nur eine gestrichelte Linie); rechts wurde die Tiefe unverkürzt (zu viele Kästchendiagonalen) gezeichnet.",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.7-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 110,
+          "image": "IMG_1933.HEIC",
+          "prompt": "Zeichne die Abbildung in dein Heft und ergänze sie zu einem vollständigen Quadernetz. Zeichne danach diesen Quader im Schrägbild.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quadernetz",
+            "schraegbild-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.7-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 110,
+          "image": "IMG_1933.HEIC",
+          "prompt": "Zeichne das „T“ als Schrägbild in dein Heft. Die rosa Fläche soll im Schrägbild die Vorderseite sein. Alle Angaben sind in cm. (Maße am T: oben 3 cm, Dicke 1 cm, Tiefe 1 cm, Steg Höhe 2 cm, Breite 1 cm)",
+          "has_diagram": true,
+          "skill_tags": [
+            "schraegbild-zeichnen",
+            "zusammengesetzte-koerper"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.7-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 110,
+          "image": "IMG_1933.HEIC",
+          "prompt": "Hier sind Netze eines Quaders abgebildet, der die Abmessungen 4 cm, 3 cm und 1 cm hat. Die Netze sind gefärbt.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quadernetz",
+            "schraegbild-zeichnen",
+            "raumvorstellung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne zu jedem Netz ein Schrägbild des Quaders, sodass die kürzeste Kante schräg nach hinten verläuft. Übertrage auch jeweils die Färbung des Quaders in sein Schrägbild.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne ähnliche Netze und lass deinen Nachbarn das Schrägbild dazu zeichnen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 111,
+          "image": "IMG_1934.HEIC",
+          "prompt": "Grundriss, Aufriss, Seitenriss: Im Schrägbild sieht man einen Körper „schräg“ von der Seite. Im Grundriss, Aufriss und Seitenriss sieht man einen Körper genau „mittig“. Zeichne den Grundriss, den Aufriss und den Seitenriss des Körpers wie im Beispiel.",
+          "has_diagram": true,
+          "skill_tags": [
+            "grundriss",
+            "aufriss",
+            "seitenriss"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Quader a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Umgedrehtes T b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Abgeschrägter Körper c",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 111,
+          "image": "IMG_1934.HEIC",
+          "prompt": "Vier kleine Würfel der Kantenlänge 1 cm wurden zusammengeklebt.",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelkoerper",
+            "schraegbild-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne ein Schrägbild der Figur aus einer Perspektive, aus der die rötlichen Begrenzungsflächen nicht mehr zu sehen sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Es gibt noch fünf weitere Möglichkeiten, vier gleiche Würfel so zusammenzukleben, dass dabei kein Quader entsteht. Zeichne noch mindestens zwei dieser Figuren als Schrägbild.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.7-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 111,
+          "image": "IMG_1934.HEIC",
+          "prompt": "Ausblick:",
+          "has_diagram": true,
+          "skill_tags": [
+            "schraegbild-zeichnen",
+            "alltag"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Stelle die Streichholzschachteln aus zwei verschiedenen Blickrichtungen im Schrägbild dar. Miss dazu vorher Länge, Breite und Höhe einer Streichholzschachtel.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Eine dritte Streichholzschachtel wird nun von oben so auf die Schachtel gelegt, dass ein sogenanntes „Doppel-T“ entsteht. Zeichne auch diese Figur im Schrägbild.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3.8",
+      "title": "Vermischte Aufgaben",
+      "pages": "112-113",
+      "images": [
+        "IMG_1935.HEIC",
+        "IMG_1936.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "3.8-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 112,
+          "image": "IMG_1935.HEIC",
+          "prompt": "Beim Bau eines Hauses werden die Böden und Zwischendecken parallel zueinander (üblicherweise waagerecht bzw. horizontal) ausgerichtet. Als Hilfsmittel dazu dienen Wasserwaagen. Die Wände sind dann senkrecht zu den Böden und den Zwischendecken (üblicherweise lotrecht bzw. vertikal). Prüfe am Bild des Berliner Hauses.",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallel",
+            "senkrecht",
+            "anwendung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welche Linien sind lotrecht, welche waagerecht?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Welche Paare von Linien sind zwar senkrecht zueinander, sind aber weder waagerecht noch lotrecht?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Entscheide, wie die Böden und Zwischendecken, wie die Wände der Zimmer im Haus ausgerichtet sein werden. Begründe, warum dies so ist.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.8-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 112,
+          "image": "IMG_1935.HEIC",
+          "prompt": "In der Abbildung sind zwei Quadrate jeweils in verschiedene Einzelfiguren unterteilt.",
+          "has_diagram": true,
+          "skill_tags": [
+            "vierecke",
+            "dreiecke",
+            "zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne zwei Quadrate mit jeweils 8 cm Seitenlänge. Übertrage die Einteilungen aus der Abbildung möglichst genau in dein Heft.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Benenne die einzelnen Figuren, aus denen die beiden Quadrate zusammengesetzt sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne ein Quadrat mit 8 cm Seitenlänge und denke dir eine eigene Unterteilung aus, in der du möglichst viele verschiedene geometrische Formen unterbringst.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.8-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 112,
+          "image": "IMG_1935.HEIC",
+          "prompt": "Optische Täuschung mit parallelen Geraden (Zöllner-Täuschung):",
+          "has_diagram": true,
+          "skill_tags": [
+            "parallel",
+            "senkrecht",
+            "optische-taeuschung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Entscheide, ohne zu messen, welche der Linien zueinander parallel, welche zueinander senkrecht sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Prüfe nun mit dem Geodreieck, welche Linien tatsächlich zueinander parallel oder zueinander senkrecht sind. Achte besonders auf die Lage der kurzen Linien.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne zwei zueinander parallele Geraden, die beim Beobachten aber nicht als parallel zueinander erscheinen. Es soll also eine optische Täuschung vorliegen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Suche in Büchern oder im Internet weitere optische Täuschungen und stelle diese deinen Mitschülern vor.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.8-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 113,
+          "image": "IMG_1936.HEIC",
+          "prompt": "Wer bin ich?",
+          "has_diagram": false,
+          "skill_tags": [
+            "vierecke-eigenschaften",
+            "koordinaten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "1",
+              "prompt": "Ich habe vier Ecken. Ich habe vier rechte Winkel. Meine gegenüberliegenden Seiten sind zueinander parallel. Je zwei gegenüberliegende Seiten sind gleich lang.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "2",
+              "prompt": "Ich habe vier Ecken. Meine gegenüberliegenden Seiten sind zueinander parallel. Je zwei gegenüberliegende Seiten sind gleich lang. Ich habe keinen rechten Winkel.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "3",
+              "prompt": "Ich habe vier Ecken. Ich habe keinen rechten Winkel. Zwei gegenüberliegende Seiten sind zueinander parallel, aber nicht gleich lang.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "4",
+              "prompt": "Ich habe vier Ecken. Meine Seiten sind alle gleich lang. Je zwei gegenüberliegende Seiten sind zueinander parallel. Ich habe keinen rechten Winkel.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "5",
+              "prompt": "Ich habe vier Ecken. Ich habe vier rechte Winkel. Je zwei gegenüberliegende Seiten sind zueinander parallel. Meine Seiten sind alle gleich lang.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "6",
+              "prompt": "Meine Eckpunkte sind A(1|1), B(4|0), C(3|4) und D(0|5).",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.8-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 113,
+          "image": "IMG_1936.HEIC",
+          "prompt": "Ein Würfel hat 11 verschiedene Netze. Unter den 11 Netzen gibt es vier Kippnetze, die entstehen, wenn man den Würfel auf einer Ebene ohne abzusetzen so abrollt, dass jede Seitenfläche genau einmal auf der Ebene liegt. Welche der Netze sind Kippnetze?",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz",
+            "kippnetze"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.8-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 113,
+          "image": "IMG_1936.HEIC",
+          "prompt": "Ein Quader (a = 4 cm, b = 1 cm und c = 1 cm) wird bis zur Hälfte in Tinte getaucht. Zeichne ein Netz des Quaders und schraffiere die in Tinte getauchten Flächen des Netzes.",
+          "has_diagram": true,
+          "skill_tags": [
+            "quadernetz",
+            "raumvorstellung"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3.8-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 113,
+          "image": "IMG_1936.HEIC",
+          "prompt": "Zeichne ein Koordinatensystem mit der Achseneinteilung 1 cm = 1 Einheit. Zeichne um den Punkt M(6|6) einen Kreis mit dem Radius r = 2 cm ein.",
+          "has_diagram": false,
+          "skill_tags": [
+            "koordinatensystem",
+            "kreis"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Gib die Koordinaten von drei Punkten an, die vom Punkt M (1) weniger, (2) genau, (3) mehr als 2 cm entfernt sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne einen zweiten Kreis mit dem Radius r = 2 cm, sodass dieser Kreis den ersten Kreis genau in einem Punkt berührt.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Beschreibe, wo die Mittelpunkte aller Kreise mit dem Radius r = 2 cm liegen, die den ersten Kreis in genau einem Punkt berühren.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3.8-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 113,
+          "image": "IMG_1936.HEIC",
+          "prompt": "Die Zeichnung zeigt den Plan einer Schatzinsel. Eine Kästchenlänge entspricht einem Schritt. Wo ist der Schatz versteckt? Übertrage den Plan mithilfe des Koordinatensystems in dein Heft.",
+          "has_diagram": true,
+          "skill_tags": [
+            "koordinaten",
+            "kreis",
+            "anwendung"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "„Der Schatz ist 6 Schritte von der Palme und 9 Schritte vom Busch entfernt versteckt.“ Bestimme die Koordinaten des Verstecks.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "„Der Schatz liegt höchstens 8 Schritte von der Palme und höchstens 6 Schritte vom Busch entfernt. Er liegt aber mehr als 7 Schritte vom Anleger entfernt.“ Zeichne das Suchgebiet ein.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Denk dir eigene Verstecke aus und beschreibe ihre Lage wie in Aufgabe a) oder b).",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3-fundament-neu",
+      "title": "Prüfe dein neues Fundament",
+      "pages": "114-115",
+      "images": [
+        "IMG_1937.HEIC",
+        "IMG_1938.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "3-pruefe-1",
+          "number": "1",
+          "tier": "fundament",
+          "page": 114,
+          "image": "IMG_1937.HEIC",
+          "prompt": "Prüfe mit dem Geodreieck (Geraden e, f, g, h):",
+          "has_diagram": true,
+          "skill_tags": [
+            "senkrecht",
+            "parallel",
+            "geodreieck"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "welche Geraden senkrecht zueinander verlaufen;",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "welche Geraden zueinander parallel verlaufen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-2",
+          "number": "2",
+          "tier": "fundament",
+          "page": 114,
+          "image": "IMG_1937.HEIC",
+          "prompt": "Zeichne zwei zueinander parallele Geraden e und f mit dem Abstand 1,5 cm und eine Gerade g, die zur Geraden f senkrecht verläuft.",
+          "has_diagram": false,
+          "skill_tags": [
+            "parallel",
+            "senkrecht",
+            "zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-pruefe-3",
+          "number": "3",
+          "tier": "fundament",
+          "page": 114,
+          "image": "IMG_1937.HEIC",
+          "prompt": "Übertrage die Zeichnungen in dein Heft und ergänze sie jeweils zur angegebenen Figur. Zeichne in die Figuren alle Diagonalen ein.",
+          "has_diagram": true,
+          "skill_tags": [
+            "vierecke-zeichnen",
+            "diagonalen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Rechteck",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Quadrat",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Parallelogramm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Drachenviereck",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Raute",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-4",
+          "number": "4",
+          "tier": "fundament",
+          "page": 114,
+          "image": "IMG_1937.HEIC",
+          "prompt": "Übertrage das Koordinatensystem mit den angegebenen Punkten A(1|2) und B(2|1) in dein Heft. Gib die Koordinaten zweier weiterer Punkte C und D an, sodass sich beim Verbinden der Punkte ...",
+          "has_diagram": true,
+          "skill_tags": [
+            "koordinaten",
+            "vierecke"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "ein Rechteck, aber kein Quadrat ergibt,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "ein Trapez, aber kein Parallelogramm ergibt,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "ein Drachenviereck ergibt.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-5",
+          "number": "5",
+          "tier": "fundament",
+          "page": 114,
+          "image": "IMG_1937.HEIC",
+          "prompt": "Für welche Vierecksart (Trapez, Parallelogramm, Rechteck, Quadrat, Drachenviereck, Raute) trifft Folgendes zu?",
+          "has_diagram": false,
+          "skill_tags": [
+            "vierecke-eigenschaften"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Alle benachbarten Seiten des Vierecks stehen senkrecht zueinander.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Alle Seiten des Vierecks sind gleich lang.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Alle Seiten des Vierecks stehen senkrecht zueinander und sind gleich lang.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Nur ein Paar gegenüberliegender Seiten des Vierecks verläuft parallel zueinander.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Alle gegenüberliegenden Seiten des Vierecks verlaufen parallel zueinander.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-6",
+          "number": "6",
+          "tier": "fundament",
+          "page": 114,
+          "image": "IMG_1937.HEIC",
+          "prompt": "Betrachte die folgenden Körper (1: Würfel, 2: Quader, 3: quadratische Pyramide, 4: dreiseitiges Prisma).",
+          "has_diagram": true,
+          "skill_tags": [
+            "koerper-erkennen",
+            "ecken-kanten-flaechen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zähle die Ecken und Kanten der einzelnen Körper. Welche Grundkörper sind abgebildet?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Bestimme die Art und die Anzahl der Flächen der einzelnen Körper.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-7",
+          "number": "7",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Aus welchen der gegebenen Netze kann man einen Würfel zusammenfalten? Übertrage diese Netze in dein Heft und markiere die Strecken gleichfarbig, die beim Falten zusammenstoßen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz-pruefen",
+            "faltkanten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Netz a",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Netz b",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Netz c",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Netz d",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-8",
+          "number": "8",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Zeichne das Netz einer würfelförmigen Schachtel und daran Kleberänder, mit deren Hilfe man die Schachtel basteln könnte.",
+          "has_diagram": true,
+          "skill_tags": [
+            "wuerfelnetz",
+            "klebefalze"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-pruefe-9",
+          "number": "9",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Zeichne ein Rechteck mit folgenden Seitenlängen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "rechteck-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "a = 3 cm; b = 4 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "a = 2,5 cm; b = 3 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "a = b = 3 cm",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-10",
+          "number": "10",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Kreise zeichnen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "kreis-zeichnen",
+            "radius",
+            "durchmesser"
+          ],
+          "trap_note": "Bei b) d = 8 cm -> r = 4 cm.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne Kreise mit den Radien 2 cm, 4 cm und 6 cm um denselben Mittelpunkt.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne einen Kreis mit dem Durchmesser 8 cm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-11",
+          "number": "11",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Zeichne ein Quadrat mit der Seitenlänge 10 cm. Zeichne zwei Kreise, die den Schnittpunkt der Diagonalen als Mittelpunkt haben. Der eine Kreis soll die Eckpunkte des Quadrats berühren, der andere die Mittelpunkte der Seiten. Gib Radius und Durchmesser beider Kreise an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "quadrat",
+            "kreis",
+            "radius",
+            "durchmesser"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-pruefe-12",
+          "number": "12",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Zeichne das Netz eines Quaders mit folgenden Kantenlängen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "quadernetz-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "a = 3 cm; b = 4 cm; c = 1 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "a = 2,5 cm; b = 3 cm; c = 2 cm",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "a = b = c = 3 cm",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-pruefe-13",
+          "number": "13",
+          "tier": "fundament",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Zeichne das Schrägbild ...",
+          "has_diagram": false,
+          "skill_tags": [
+            "schraegbild-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "eines Würfels mit der Kantenlänge 4 cm,",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "eines Quaders mit den Kantenlängen a = 6 cm, b = 5 cm und c = 4 cm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-wiederholung-1",
+          "number": "W1",
+          "tier": "wiederholung",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Wiederholungsaufgaben: Übertrage in dein Heft und ergänze das fehlende Zeichen (<, > oder =).",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-vergleichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "31 [ ] 13",
+              "expression": "31 ? 13",
+              "answer": ">"
+            },
+            {
+              "label": "b",
+              "prompt": "6 + 5 [ ] 11",
+              "expression": "6 + 5 ? 11",
+              "answer": "="
+            },
+            {
+              "label": "c",
+              "prompt": "735 [ ] 99",
+              "expression": "735 ? 99",
+              "answer": ">"
+            }
+          ]
+        },
+        {
+          "task_id": "3-wiederholung-2",
+          "number": "W2",
+          "tier": "wiederholung",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Wiederholungsaufgaben: Ordne die Zahlen der Größe nach, beginne mit der kleinsten.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-ordnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "32; 35; 30; 29; 5",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "19; 502; 18; 205; 250",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "3-wiederholung-3",
+          "number": "W3",
+          "tier": "wiederholung",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Wiederholungsaufgaben: Wie viel Minuten sind zwischen den beiden Aufnahmen mindestens vergangen?",
+          "has_diagram": true,
+          "skill_tags": [
+            "uhrzeit",
+            "zeitspanne"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "3-wiederholung-4",
+          "number": "W4",
+          "tier": "wiederholung",
+          "page": 115,
+          "image": "IMG_1938.HEIC",
+          "prompt": "Wiederholungsaufgaben: Berechne.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "Einheit im Ergebnis angeben: 1 m = 1000 mm, 3 kg = 3000 g.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie viel Millimeter sind ein Meter?",
+              "expression": "1 m",
+              "answer": "1000 mm"
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viel Gramm sind 3 kg?",
+              "expression": "3 kg",
+              "answer": "3000 g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "3-zusammenfassung",
+      "title": "Zusammenfassung",
+      "pages": "116",
+      "images": [
+        "IMG_1939.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Strecken und Geraden",
+          "summary": "Zwei Geraden f und h verlaufen senkrecht zueinander, wenn sie einen rechten Winkel bilden. Man schreibt: f ⊥ h. Zwei Geraden g und h verlaufen parallel zueinander, wenn sie an allen Stellen den gleichen Abstand haben, sich die Geraden also nicht schneiden. Man schreibt: g || h.",
+          "terms": [
+            "senkrecht",
+            "parallel",
+            "Abstand"
+          ]
+        },
+        {
+          "title": "Vierecksarten",
+          "summary": "Vierecke kann man aufgrund ihrer Gemeinsamkeiten (gleich lange Seiten, parallele Seiten oder rechte Winkel) ordnen: Quadrat (vier gleich lange Seiten und vier rechte Winkel), Rechteck (vier rechte Winkel), Parallelogramm (gegenüberliegende Seiten sind zueinander parallel), Raute / Rhombus (vier gleich lange Seiten), Trapez (zwei Seiten sind zueinander parallel), Drachenviereck (zwei Paare benachbarter Seiten mit gleicher Länge).",
+          "terms": [
+            "Quadrat",
+            "Rechteck",
+            "Parallelogramm",
+            "Raute",
+            "Rhombus",
+            "Trapez",
+            "Drachenviereck"
+          ]
+        },
+        {
+          "title": "Kreis",
+          "summary": "Alle Punkte eines Kreises haben von seinem Mittelpunkt M den gleichen Abstand r. Der Abstand r heißt Radius des Kreises, der doppelte Radius heißt Durchmesser d des Kreises. d = 2 · r und r = d : 2.",
+          "terms": [
+            "Mittelpunkt M",
+            "Radius r",
+            "Durchmesser d"
+          ]
+        },
+        {
+          "title": "Koordinatensystem",
+          "summary": "Die Lage eines Punktes P in einem Koordinatensystem kannst du mit zwei Zahlen (Koordinaten) genau beschreiben: P(2|1) mit x-Wert und y-Wert.",
+          "terms": [
+            "Koordinatensystem",
+            "x-Wert",
+            "y-Wert",
+            "Koordinaten"
+          ]
+        },
+        {
+          "title": "Körper",
+          "summary": "Geometrische Körper werden durch Flächen begrenzt. Wo sich zwei Flächen treffen, hat der Körper eine Kante. Wo Kanten aufeinandertreffen, hat der Körper eine Ecke. Grundkörper: Würfel, Quader, Zylinder, Kegel, Prisma, Pyramide, Kugel.",
+          "terms": [
+            "Fläche",
+            "Kante",
+            "Ecke",
+            "Würfel",
+            "Quader",
+            "Zylinder",
+            "Kegel",
+            "Prisma",
+            "Pyramide",
+            "Kugel"
+          ]
+        },
+        {
+          "title": "Netze von Körpern",
+          "summary": "Die meisten Körper kann man an den Kanten so aufschneiden und aufklappen, dass eine ebene Figur entsteht. Diese Figur nennt man das Netz des Körper.",
+          "terms": [
+            "Netz",
+            "Körpernetz"
+          ]
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    }
+  ]
+}

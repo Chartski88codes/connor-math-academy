@@ -1,0 +1,2134 @@
+{
+  "chapter_number": 4,
+  "slug": "04-flaecheninhalt-und-umfang",
+  "title": "Flächeninhalt und Umfang",
+  "pages": "117-144",
+  "images": [
+    "IMG_1940.HEIC",
+    "IMG_1941.HEIC",
+    "IMG_1942.HEIC",
+    "IMG_1943.HEIC",
+    "IMG_1944.HEIC",
+    "IMG_1945.HEIC",
+    "IMG_1946.HEIC",
+    "IMG_1947.HEIC",
+    "IMG_1948.HEIC",
+    "IMG_1949.HEIC",
+    "IMG_1950.HEIC",
+    "IMG_1951.HEIC",
+    "IMG_1952.HEIC",
+    "IMG_1953.HEIC",
+    "IMG_1954.HEIC",
+    "IMG_1955.HEIC",
+    "IMG_1956.HEIC",
+    "IMG_1957.HEIC",
+    "IMG_1958.HEIC",
+    "IMG_1959.HEIC",
+    "IMG_1960.HEIC",
+    "IMG_1961.HEIC",
+    "IMG_1962.HEIC",
+    "IMG_1963.HEIC",
+    "IMG_1964.HEIC",
+    "IMG_1965.HEIC",
+    "IMG_1966.HEIC",
+    "IMG_1967.HEIC",
+    "IMG_1968.HEIC",
+    "IMG_1969.HEIC"
+  ],
+  "app_topics": [],
+  "sections": [
+    {
+      "section_id": "4-fundament",
+      "title": "Dein Fundament",
+      "pages": "118-119",
+      "images": ["IMG_1941.HEIC", "IMG_1942.HEIC"],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "4-fundament-1",
+          "number": "1",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Wie viele Felder hat ein Schachbrett?",
+          "has_diagram": true,
+          "skill_tags": ["flaechen-auslegen", "zaehlen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-fundament-2",
+          "number": "2",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Eine rechteckige Terrasse wird mit Platten ausgelegt. Wie viele Platten werden insgesamt benötigt?",
+          "has_diagram": true,
+          "skill_tags": ["flaechen-auslegen", "rechteck"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-fundament-3",
+          "number": "3",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Ein Quadrat und ein Rechteck sollen mit kleinen Quadraten vollständig ausgelegt werden.",
+          "has_diagram": true,
+          "skill_tags": ["flaechen-auslegen", "quadrat", "rechteck"],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie viele kleine Quadrate passen in die Figur?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele kleine Quadrate fehlen noch?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "4-fundament-4",
+          "number": "4",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Rechne in die angegebene Längeneinheit um.",
+          "has_diagram": false,
+          "skill_tags": ["laengenangaben-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "40 mm (cm)", "expression": "40 mm", "answer": ""},
+            {"label": "b", "prompt": "3 m (cm)", "expression": "3 m", "answer": ""},
+            {"label": "c", "prompt": "1,5 km (m)", "expression": "1,5 km", "answer": ""},
+            {"label": "d", "prompt": "8 m (dm)", "expression": "8 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-5",
+          "number": "5",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Ergänze die richtige Längeneinheit.",
+          "has_diagram": false,
+          "skill_tags": ["laengenangaben-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "6 cm = 60 ___", "expression": "6 cm = 60", "answer": ""},
+            {"label": "b", "prompt": "5 km = 5000 ___", "expression": "5 km = 5000", "answer": ""},
+            {"label": "c", "prompt": "4,5 m = 450 ___", "expression": "4,5 m = 450", "answer": ""},
+            {"label": "d", "prompt": "2000 mm = 2 ___", "expression": "2000 mm = 2", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-6",
+          "number": "6",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Überprüfe und korrigiere, falls erforderlich.",
+          "has_diagram": false,
+          "skill_tags": ["laengenangaben-umrechnen", "fehler-finden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "6 m = 600 cm", "expression": "6 m = 600 cm", "answer": ""},
+            {"label": "b", "prompt": "5 cm = 50 dm", "expression": "5 cm = 50 dm", "answer": ""},
+            {"label": "c", "prompt": "20 dm = 200 cm", "expression": "20 dm = 200 cm", "answer": ""},
+            {"label": "d", "prompt": "2,5 km = 250 m", "expression": "2,5 km = 250 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-7",
+          "number": "7",
+          "tier": "fundament",
+          "page": 118,
+          "image": "IMG_1941.HEIC",
+          "prompt": "Welche Angaben beschreiben die gleiche Länge? (60 cm, 600 mm, 60 dm, 6 m, 0,6 km, 6 dm, 600 cm, 6000 dm, 600 m)",
+          "has_diagram": false,
+          "skill_tags": ["laengenangaben-umrechnen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-fundament-8",
+          "number": "8",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Berechne, indem du die Summanden geschickt vertauschst und zusammenfasst.",
+          "has_diagram": false,
+          "skill_tags": ["rechengesetze", "addition"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "15 + 41 + 25 + 19", "expression": "15 + 41 + 25 + 19", "answer": ""},
+            {"label": "b", "prompt": "63 + 14 + 36 + 27", "expression": "63 + 14 + 36 + 27", "answer": ""},
+            {"label": "c", "prompt": "13 + 12 + 37 + 5", "expression": "13 + 12 + 37 + 5", "answer": ""},
+            {"label": "d", "prompt": "63 + 103 + 47 + 27", "expression": "63 + 103 + 47 + 27", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-9",
+          "number": "9",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Berechne im Kopf.",
+          "has_diagram": false,
+          "skill_tags": ["kopfrechnen", "multiplikation"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "12 · 6", "expression": "12 · 6", "answer": ""},
+            {"label": "b", "prompt": "38 · 4", "expression": "38 · 4", "answer": ""},
+            {"label": "c", "prompt": "4 · 5 · 3", "expression": "4 · 5 · 3", "answer": ""},
+            {"label": "d", "prompt": "7 · 7 · 8", "expression": "7 · 7 · 8", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-10",
+          "number": "10",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Berechne.",
+          "has_diagram": false,
+          "skill_tags": ["laengenangaben-rechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "13 cm + 17 cm", "expression": "13 cm + 17 cm", "answer": ""},
+            {"label": "b", "prompt": "12 m + 3 m", "expression": "12 m + 3 m", "answer": ""},
+            {"label": "c", "prompt": "17 m - 9 m", "expression": "17 m - 9 m", "answer": ""},
+            {"label": "d", "prompt": "1 m - 50 cm", "expression": "1 m - 50 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-11",
+          "number": "11",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Berechne.",
+          "has_diagram": false,
+          "skill_tags": ["laengenangaben-rechnen", "multiplikation", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "8 cm · 4", "expression": "8 cm · 4", "answer": ""},
+            {"label": "b", "prompt": "64 cm : 8", "expression": "64 cm : 8", "answer": ""},
+            {"label": "c", "prompt": "2 · 13 m", "expression": "2 · 13 m", "answer": ""},
+            {"label": "d", "prompt": "72 m : 9", "expression": "72 m : 9", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-12",
+          "number": "12",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Überschlage zuerst und berechne dann schriftlich.",
+          "has_diagram": false,
+          "skill_tags": ["ueberschlag", "schriftliche-multiplikation"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "134 · 12", "expression": "134 · 12", "answer": ""},
+            {"label": "b", "prompt": "346 · 18", "expression": "346 · 18", "answer": ""},
+            {"label": "c", "prompt": "140 · 120", "expression": "140 · 120", "answer": ""},
+            {"label": "d", "prompt": "11 · 3453", "expression": "11 · 3453", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-13",
+          "number": "13",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Ergänze in der Rechnung die richtigen Zahlen.",
+          "has_diagram": false,
+          "skill_tags": ["multiplikation", "division", "umkehraufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "2100 = 700 · ___ = 70 · ___ = 7 · ___", "expression": "2100 = 700 · ___ = 70 · ___ = 7 · ___", "answer": ""},
+            {"label": "b", "prompt": "12000 = 2 · ___ = 30 · ___ = 400 · ___ = 6000 · ___", "expression": "12000 = 2 · ___ = 30 · ___ = 400 · ___ = 6000 · ___", "answer": ""},
+            {"label": "c", "prompt": "2400 = 200 · ___ = 400 · ___ = 800 · ___", "expression": "2400 = 200 · ___ = 400 · ___ = 800 · ___", "answer": ""},
+            {"label": "d", "prompt": "72000 = 8 · ___ = 80 · ___ = 800 · ___ = 8000 · ___", "expression": "72000 = 8 · ___ = 80 · ___ = 800 · ___ = 8000 · ___", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-14",
+          "number": "14",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Zeichne",
+          "has_diagram": false,
+          "skill_tags": ["zeichnen", "rechteck", "quadrat"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "ein Rechteck mit den Seitenlängen a = 4 cm und b = 2 cm,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "ein Quadrat mit einer Seitenlänge von 3 cm.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-15",
+          "number": "15",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Miss die Seitenlängen der Figur.",
+          "has_diagram": true,
+          "skill_tags": ["messen", "rechteck", "quadrat"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Rechteck mit Seiten a und b", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Quadrat mit Seiten a und b", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-16",
+          "number": "16",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Die Länge einer Seite eines Quadrats beträgt 3,7 cm. Wie lang ist eine benachbarte Seite?",
+          "has_diagram": false,
+          "skill_tags": ["quadrat", "eigenschaften"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-fundament-17",
+          "number": "17",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Länge a und Breite b eines Rechtecks sind zusammen 12 cm lang. Wie lang ist die Seite a,",
+          "has_diagram": false,
+          "skill_tags": ["rechteck", "seitenlaengen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "wenn die Länge der Seite b genau 3 cm beträgt,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "wenn die Seite b doppelt so lang ist wie die Seite a?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-18",
+          "number": "18",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Zeichne die folgenden Eckpunkte jeweils in ein Koordinatensystem und verbinde sie in alphabetischer Reihenfolge. Um was für ein Viereck handelt es sich?",
+          "has_diagram": false,
+          "skill_tags": ["koordinatensystem", "vierecke"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "A(1|2), B(3|2), C(3|4), D(1|4)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "E(2|5), F(7|5), G(7|7), H(2|7)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "P(3|1), Q(6|1), R(8|3), S(5|3)", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "U(5|0), V(7|0), W(7|2), X(6|2)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-fundament-19",
+          "number": "19",
+          "tier": "fundament",
+          "page": 119,
+          "image": "IMG_1942.HEIC",
+          "prompt": "Zeichne die Punkte A(2|2), B(4|0) und C(5|1) in ein Koordinatensystem. Trage einen weiteren Punkt D so in das Koordinatensystem ein, dass die Punkte A, B, C, D Eckpunkte eines Rechtecks sind. Gib die Koordinaten des Punktes D an.",
+          "has_diagram": false,
+          "skill_tags": ["koordinatensystem", "rechteck"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "4.1",
+      "title": "Flächen vergleichen",
+      "pages": "120-123",
+      "images": ["IMG_1943.HEIC", "IMG_1944.HEIC", "IMG_1945.HEIC", "IMG_1946.HEIC"],
+      "wissen": [
+        {
+          "title": "Flächeninhalt",
+          "summary": "Der Flächeninhalt gibt an, wie groß die Fläche von einem Blatt Papier oder von einer Stadt ist oder allgemein, welche Ausdehnung eine Figur oder ein Gebiet in der Ebene hat.",
+          "terms": ["Flächeninhalt", "Ausdehnung", "Länge und Breite", "Umfang", "Quadratzentimeter", "1 cm²"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Flächen vergleichen mit gleich großen Kästchen",
+          "prompt": "Bestimme den Flächeninhalt der beiden Figuren möglichst genau. Vergleiche die Flächeninhalte.",
+          "solution": "Zähle die Kästchen der Figuren und vergleiche dann. Zwei halbe Kästchen kannst du als ein Kästchen zählen. Figur 1 hat einen Flächeninhalt von genau 48 Kästchen. Figur 2 hat einen Flächeninhalt von ungefähr 52 Kästchen. Figur 2 hat also den größeren Flächeninhalt."
+        },
+        {
+          "title": "Beispiel 2: Flächen vergleichen in cm²",
+          "prompt": "Bestimme den Flächeninhalt der Figur in cm².",
+          "solution": "a) Lege die Figur mit Quadraten der Größe 1 cm² aus. Insgesamt passen 6 Quadrate der Größe 1 cm² in die Figur. Der Flächeninhalt beträgt 6 cm². b) Es passen 4 Quadrate der Größe 1 cm² in die Figur. Die übrigen Teilstücke lassen sich zu 2 Quadraten der Größe 1 cm² zusammensetzen. Der Flächeninhalt beträgt 6 cm²."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "4.1-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 121,
+          "image": "IMG_1944.HEIC",
+          "prompt": "Bestimme den Flächeninhalt der beiden Figuren möglichst genau. Vergleiche die Flächeninhalte.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "kaestchen-zaehlen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 121,
+          "image": "IMG_1944.HEIC",
+          "prompt": "Ordne die Figuren nach ihrem Flächeninhalt. Beginne mit der kleinsten Figur. (Figuren A, B, C, D, E)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "kaestchen-zaehlen", "ordnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 122,
+          "image": "IMG_1945.HEIC",
+          "prompt": "Zeichne die Figuren in dein Heft und bestimme den Flächeninhalt in cm².",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "quadratzentimeter", "zeichnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "U-förmige Figur", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Segelboot-Figur", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.1-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 122,
+          "image": "IMG_1945.HEIC",
+          "prompt": "Zeichne Rechtecke und Flächen mit vorgegebenem Flächeninhalt.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt", "zeichnen", "rechteck"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne in dein Heft drei verschiedene Rechtecke. Jedes Rechteck soll einen Flächeninhalt von 12 Kästchen haben.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zeichne in dein Heft drei Flächen, die jeweils 5 cm² groß sind.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.1-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 122,
+          "image": "IMG_1945.HEIC",
+          "prompt": "Zeichne in dein Heft eine Figur, deren Flächeninhalt fünfmal (zehnmal, zwanzigmal) so groß ist wie das Quadrat rechts. Welchen Flächeninhalt hat die Figur jeweils?",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "vervielfachen", "zeichnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 122,
+          "image": "IMG_1945.HEIC",
+          "prompt": "Gib den Flächeninhalt der folgenden Figuren in cm² an. (Figuren A bis H)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "quadratzentimeter"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 122,
+          "image": "IMG_1945.HEIC",
+          "prompt": "Welche der abgebildeten ostfriesischen Inseln ist größer, Norderney oder Juist?",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "schaetzen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-stolper-8",
+          "number": "8",
+          "tier": "stolper",
+          "page": 123,
+          "image": "IMG_1946.HEIC",
+          "prompt": "Stolperstelle: Marek hat die Flächen nach der Größe ihres Flächeninhalts sortiert. „Das mit der Größe hast du wohl falsch verstanden.“ sagt seine Lehrerin. Erkennst du Mareks Fehler? Erkläre, wie er vorgehen muss, um die Aufgabe korrekt zu lösen, und gib die richtige Lösung an.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "fehler-finden", "vergleichen"],
+          "trap_note": "Marek hat die Figuren nach ihrer Höhe statt nach ihrem Flächeninhalt (Anzahl der Kästchen) sortiert.",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 123,
+          "image": "IMG_1946.HEIC",
+          "prompt": "Zeichne die Figur in dein Heft. Finde mehrere Möglichkeiten, wie man die Fläche in zwei gleich große Teilflächen zerlegen kann. Zeichne die Zerlegung jeweils in dein Heft und male die gleich großen Teile bunt aus.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "zerlegen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Rechteck (2 · 6 Kästchen)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Quadrat mit Loch in der Mitte", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "L-förmige Figur", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Zusammengesetzte Figur", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.1-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 123,
+          "image": "IMG_1946.HEIC",
+          "prompt": "Flächeninhalt vergleichen durch Zerlegen:",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "zerlegen", "quadratzentimeter"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne die Figuren auf Kästchenpapier und bestimme dann den Flächeninhalt in cm².", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Schneide die Figuren 2 und 3 aus. Zerlege die beiden Figuren durch einen geraden Schnitt so in zwei Teile, dass du daraus das Quadrat 1 zusammensetzen kannst.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.1-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 123,
+          "image": "IMG_1946.HEIC",
+          "prompt": "Zeichne die Figuren in dein Heft. Zerlege jede Fläche so, dass nach dem Zusammensetzen ein Rechteck entsteht. Welche der Figuren hat den größten Flächeninhalt? (Figuren A, B, C)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "zerlegen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.1-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 123,
+          "image": "IMG_1946.HEIC",
+          "prompt": "Ausblick: Dieses Rechteck lässt sich so in zwei Teile zerschneiden, dass es zu einem Quadrat zusammengesetzt werden kann. Finde weitere Rechtecke, die du so zerlegen kannst. Geht das bei allen Rechtecken?",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "zerlegen", "ausblick"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "4.2",
+      "title": "Flächeneinheiten",
+      "pages": "124-127",
+      "images": ["IMG_1947.HEIC", "IMG_1948.HEIC", "IMG_1949.HEIC", "IMG_1950.HEIC"],
+      "wissen": [
+        {
+          "title": "Flächeneinheiten",
+          "summary": "Zu den Längeneinheiten mm, cm, dm, m und km gehören die Flächeneinheiten mm², cm², dm², m² und km². Zusätzlich gibt es die Flächeneinheiten Ar (1 a = 100 m²) und Hektar (1 ha = 10 000 m²). Beispiele: 1 km² (Dorf), 1 ha (Fußballfeld), 1 a (Klassenraum), 1 m² (Tischplatte), 1 dm² (CD-Hülle), 1 cm² (vier Kästchen), 1 mm² (Filzstiftpunkt).",
+          "terms": ["Quadratkilometer (km²)", "Hektar (ha)", "Ar (a)", "Quadratmeter (m²)", "Quadratdezimeter (dm²)", "Quadratzentimeter (cm²)", "Quadratmillimeter (mm²)"]
+        },
+        {
+          "title": "Flächeneinheiten umrechnen",
+          "summary": "Die Umrechnungszahl bei Flächeneinheiten ist 100: 1 km² = 100 ha, 1 ha = 100 a, 1 a = 100 m², 1 m² = 100 dm², 1 dm² = 100 cm², 1 cm² = 100 mm².",
+          "terms": ["Umrechnungszahl 100"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Flächeneinheiten umrechnen",
+          "prompt": "a) Rechne 45 cm² in die nächstkleinere Einheit um. b) Rechne 28 600 cm² in die nächstgrößere Einheit um.",
+          "solution": "a) 1 cm² hat 100 mm². 45 cm² sind also 45 mal 100 mm². 45 cm² = 45 · 100 mm² = 4500 mm². b) 1 dm² hat 100 cm². 286 mal 100 cm² sind also 286 dm². 28 600 cm² = 286 · 100 cm² = 286 dm²."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "4.2-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 124,
+          "image": "IMG_1947.HEIC",
+          "prompt": "Ordne den Gegenständen jeweils einen passenden Flächeninhalt zu. 1 ha, 25 mm², 357 000 km², 5 mm², 2 m² (Kästchen, Reißzweckenkopf, Tür, Fußballfeld, Deutschland)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheneinheiten", "zuordnen", "schaetzen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 124,
+          "image": "IMG_1947.HEIC",
+          "prompt": "Welche Einheit (mm², cm², dm², m², a, ha, km²) passt zu diesen Flächen: Wohnzimmer, Europa, Tisch, DIN-A4-Seite, Handballplatz?",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten", "schaetzen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 125,
+          "image": "IMG_1948.HEIC",
+          "prompt": "Rechne in die nächstkleinere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "11 cm²", "expression": "11 cm²", "answer": ""},
+            {"label": "b", "prompt": "20 m²", "expression": "20 m²", "answer": ""},
+            {"label": "c", "prompt": "10 m²", "expression": "10 m²", "answer": ""},
+            {"label": "d", "prompt": "37 dm²", "expression": "37 dm²", "answer": ""},
+            {"label": "e", "prompt": "5 km²", "expression": "5 km²", "answer": ""},
+            {"label": "f", "prompt": "32 m²", "expression": "32 m²", "answer": ""},
+            {"label": "g", "prompt": "17 cm²", "expression": "17 cm²", "answer": ""},
+            {"label": "h", "prompt": "30 km²", "expression": "30 km²", "answer": ""},
+            {"label": "i", "prompt": "6 ha", "expression": "6 ha", "answer": ""},
+            {"label": "j", "prompt": "7 a", "expression": "7 a", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Rechne in die nächstgrößere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "800 mm²", "expression": "800 mm²", "answer": ""},
+            {"label": "b", "prompt": "1900 dm²", "expression": "1900 dm²", "answer": ""},
+            {"label": "c", "prompt": "300 cm²", "expression": "300 cm²", "answer": ""},
+            {"label": "d", "prompt": "1600 dm²", "expression": "1600 dm²", "answer": ""},
+            {"label": "e", "prompt": "5000 cm²", "expression": "5000 cm²", "answer": ""},
+            {"label": "f", "prompt": "400 ha", "expression": "400 ha", "answer": ""},
+            {"label": "g", "prompt": "700 m²", "expression": "700 m²", "answer": ""},
+            {"label": "h", "prompt": "5000 ha", "expression": "5000 ha", "answer": ""},
+            {"label": "i", "prompt": "10 000 mm²", "expression": "10 000 mm²", "answer": ""},
+            {"label": "j", "prompt": "45 000 m²", "expression": "45 000 m²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Übertrage in dein Heft und ergänze die richtige Maßzahl oder Maßeinheit.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "600 cm² = ___ dm²", "expression": "600 cm² = ___ dm²", "answer": ""},
+            {"label": "b", "prompt": "7 m² = ___ dm²", "expression": "7 m² = ___ dm²", "answer": ""},
+            {"label": "c", "prompt": "900 ha = 9 ___", "expression": "900 ha = 9 ___", "answer": ""},
+            {"label": "d", "prompt": "32 cm² = 3200 ___", "expression": "32 cm² = 3200 ___", "answer": ""},
+            {"label": "e", "prompt": "99 000 m² = ___ a", "expression": "99 000 m² = ___ a", "answer": ""},
+            {"label": "f", "prompt": "80 ha = ___ a", "expression": "80 ha = ___ a", "answer": ""},
+            {"label": "g", "prompt": "7000 mm² = 70 ___", "expression": "7000 mm² = 70 ___", "answer": ""},
+            {"label": "h", "prompt": "560 m² = 56 000 ___", "expression": "560 m² = 56 000 ___", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Wandle schrittweise in die angegebene Maßeinheit um. Beispiel: 9 m² = 900 dm² = 90 000 cm²",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "3 m² (in cm²)", "expression": "3 m²", "answer": ""},
+            {"label": "b", "prompt": "80 dm² (in mm²)", "expression": "80 dm²", "answer": ""},
+            {"label": "c", "prompt": "23 ha (in m²)", "expression": "23 ha", "answer": ""},
+            {"label": "d", "prompt": "90 000 m² (in ha)", "expression": "90 000 m²", "answer": ""},
+            {"label": "e", "prompt": "4 500 000 a (in km²)", "expression": "4 500 000 a", "answer": ""},
+            {"label": "f", "prompt": "1 000 000 mm² (in m²)", "expression": "1 000 000 mm²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Gib den Flächeninhalt der Figuren in mm² und cm² an. (Figuren 1 bis 6)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Ordne der Größe nach: 5 a, 50 m², 50 000 dm², 500 000 000 cm².",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "ordnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Welche Angaben beschreiben die gleiche Fläche? Achtung: Es können Kärtchen übrig bleiben. (708 dm², 70 800 cm², 708 000 cm², 7 800 000 mm², 7 080 000 mm², 780 dm², 78 000 cm², 78 m²)",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-basis-10",
+          "number": "10",
+          "tier": "basis",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Rechne in die angegebene Maßeinheit um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "ordnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "5 cm² (in mm²)", "expression": "5 cm²", "answer": ""},
+            {"label": "b", "prompt": "700 dm² (in m²)", "expression": "700 dm²", "answer": ""},
+            {"label": "c", "prompt": "60 km² (in ha)", "expression": "60 km²", "answer": ""},
+            {"label": "d", "prompt": "99 000 cm² (in dm²)", "expression": "99 000 cm²", "answer": ""},
+            {"label": "e", "prompt": "6 m² (in cm²)", "expression": "6 m²", "answer": ""},
+            {"label": "f", "prompt": "120 000 m² (in ha)", "expression": "120 000 m²", "answer": ""},
+            {"label": "g", "prompt": "50 dm² (in mm²)", "expression": "50 dm²", "answer": ""},
+            {"label": "h", "prompt": "8 km² (in m²)", "expression": "8 km²", "answer": ""},
+            {"label": "i", "prompt": "Ordne die Angaben in a) bis h) der Größe nach.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-stolper-11",
+          "number": "11",
+          "tier": "stolper",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Stolperstelle: John ist sich bei den folgenden Aufgaben nicht sicher. Verbessere und erkläre John, worauf er achten muss.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "fehler-finden"],
+          "trap_note": "Typische Fehler: Einheiten überspringen (cm² -> m²), falsche Richtung bei Umrechnung (dm² -> cm²), Verwechslung von Längen- und Flächenumrechnungszahl (1000 vs. 1 000 000).",
+          "subtasks": [
+            {"label": "a", "prompt": "Rechne 300 cm² in die nächstgrößere Einheit um. Lösung: 300 cm² = 3 m²", "expression": "300 cm²", "answer": ""},
+            {"label": "b", "prompt": "Rechne 1200 dm² in cm² um. Lösung: 1200 dm² = 12 cm²", "expression": "1200 dm²", "answer": ""},
+            {"label": "c", "prompt": "Rechne 1 km² in m² um. Lösung: Da 1 km = 1000 m sind, gilt 1 km² = 1000 m².", "expression": "1 km²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 126,
+          "image": "IMG_1949.HEIC",
+          "prompt": "Wandle die Summanden in die gleiche Einheit um und berechne. Beispiel: 200 m² + 2 a = 200 m² + 200 m² = 400 m² (Hinweis zu 12: Hier findest du die Maßzahlen der Lösungen: 4008, 40 020, 81 006, 210, 2965, 5 004 670)",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "addition"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "10 m² + 2 a = ___ m²", "expression": "10 m² + 2 a", "answer": ""},
+            {"label": "b", "prompt": "40 cm² + 8 mm² = ___ mm²", "expression": "40 cm² + 8 mm²", "answer": ""},
+            {"label": "c", "prompt": "26 cm² + 65 mm² + 3 cm²", "expression": "26 cm² + 65 mm² + 3 cm²", "answer": ""},
+            {"label": "d", "prompt": "20 cm² + 4 m²", "expression": "20 cm² + 4 m²", "answer": ""},
+            {"label": "e", "prompt": "8 m² + 6 cm² + 10 dm²", "expression": "8 m² + 6 cm² + 10 dm²", "answer": ""},
+            {"label": "f", "prompt": "5 km² + 45 a + 170 m²", "expression": "5 km² + 45 a + 170 m²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Der Wert der Summe zweier benachbarter Steine steht im darüberliegenden Stein. Übertrage ins Heft und vervollständige die Pyramide.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "addition", "rechenpyramide"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Pyramide mit Spitze 26 cm² und Basis 2 cm², 100 mm², 5 cm², 600 mm²", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Pyramide mit Spitze 8 km², Zwischenstein 1 km², 20 ha und Basis ?, 64 ha, 16 ha, ?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-weiter-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Jetzt musst du aufpassen: Hier sind Längen- und Flächeneinheiten vermischt. Ordne zuerst und rechne dann in die angegebene Einheit um. (Hinweis: Bei Längeneinheiten ist die Umrechnungszahl 10 (außer 1 km = 1000 m), bei Flächeneinheiten 100.)",
+          "has_diagram": false,
+          "skill_tags": ["laengeneinheiten-umrechnen", "flaecheneinheiten-umrechnen"],
+          "trap_note": "Längeneinheiten (Umrechnungszahl 10 bzw. 1000) nicht mit Flächeneinheiten (Umrechnungszahl 100) verwechseln.",
+          "subtasks": [
+            {"label": "a", "prompt": "539 km² (in ha)", "expression": "539 km²", "answer": ""},
+            {"label": "b", "prompt": "400 cm (in m)", "expression": "400 cm", "answer": ""},
+            {"label": "c", "prompt": "28 000 m (in km)", "expression": "28 000 m", "answer": ""},
+            {"label": "d", "prompt": "30 000 cm² (in m²)", "expression": "30 000 cm²", "answer": ""},
+            {"label": "e", "prompt": "6700 ha (in km²)", "expression": "6700 ha", "answer": ""},
+            {"label": "f", "prompt": "3 dm (in mm)", "expression": "3 dm", "answer": ""},
+            {"label": "g", "prompt": "960 a (in m²)", "expression": "960 a", "answer": ""},
+            {"label": "h", "prompt": "85 000 mm (in dm)", "expression": "85 000 mm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Prüfe, ob Freds Behauptungen stimmen können.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "schaetzen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Mein Butterbrot ist 1 500 000 mm² groß.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Frankfurt hat eine Fläche von 248 000 000 m².", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Mein Zimmer ist 14 500 000 mm² groß.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Mein Bett ist 20 000 cm² groß.", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Erfinde selbst Aufgaben mit ungewöhnlichen Größenangaben. Du kannst sogar eine ganze Geschichte schreiben.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.2-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Auf einem 30 Ar großen Grundstück sollen zehn Reihenhäuser mit Garten gebaut werden, die alle die gleiche Grundfläche haben. Wie viele Quadratmeter stehen für jedes Haus mit Garten zur Verfügung?",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "sachaufgabe", "division"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-weiter-17",
+          "number": "17",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Eine Solaranlage besteht aus 20 000 einzelnen Solarmodulen zur Erzeugung von Strom. Jedes Solarmodul ist etwa 2 m² groß. Wie viele Hektar groß ist die gesamte Anlage?",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "sachaufgabe", "multiplikation"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-weiter-18",
+          "number": "18",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Ein Tierpark vergrößert sich um 2 ha. Wege und Grünanlagen sollen die Hälfte einnehmen, auf der restlichen Fläche sollen neue Gehege für Löwen, Elefanten und Kängurus entstehen. 5 Kängurus brauchen laut Gesetz mindestens 3 a Fläche, jedes weitere Känguru 30 m² zusätzlich. Ein Löwe braucht 150 m², ein Elefant 5 a. Welche neuen Gehege könnte man anlegen? Wie viele Tiere können darin leben?",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.2-weiter-19",
+          "number": "19",
+          "tier": "weiterfuehrend",
+          "page": 127,
+          "image": "IMG_1950.HEIC",
+          "prompt": "Ausblick: Vervollständige die Pyramide im Heft. (Basis: 1 mm², 1 cm², 1 dm², 1 m² schräg gestapelt)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "ausblick", "rechenpyramide"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "4.3",
+      "title": "Flächeninhalt eines Rechtecks",
+      "pages": "128-131",
+      "images": ["IMG_1951.HEIC", "IMG_1952.HEIC", "IMG_1953.HEIC", "IMG_1954.HEIC"],
+      "wissen": [
+        {
+          "title": "Flächeninhalt eines Rechtecks",
+          "summary": "Der Flächeninhalt eines Rechtecks ist das Produkt aus der Länge a und der Breite b des Rechtecks: Flächeninhalt = Länge mal Breite, A = a · b. Für den Flächeninhalt eines Quadrats mit Seitenlänge a gilt: A = a · a.",
+          "terms": ["Flächeninhalt", "A = a · b", "Quadrat", "A = a · a", "Umkehroperation"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Flächeninhalt berechnen",
+          "prompt": "Berechne den Flächeninhalt eines Rechtecks mit den Seitenlängen a = 5 cm und b = 2 cm.",
+          "solution": "Den Flächeninhalt eines Rechtecks berechnest du, indem du die Länge mit der Breite multiplizierst. Das Ergebnis ist ein Flächeninhalt, deshalb brauchst du die Einheit cm². A = 5 cm · 2 cm = (5 · 2) cm² = 10 cm². Das Rechteck hat einen Flächeninhalt von 10 cm²."
+        },
+        {
+          "title": "Beispiel 2: Seitenlänge berechnen",
+          "prompt": "Ein Rechteck hat den Flächeninhalt A = 24 cm². Eine Seite hat die Länge a = 4 cm. Berechne die Breite b.",
+          "solution": "Für den Flächeninhalt rechnest du Länge mal Breite. Die Seitenlänge b kannst du mit der Umkehroperation berechnen. A = 4 cm · b = 24 cm², 24 cm² : 4 cm = 6 cm. Die Seitenlänge b beträgt 6 cm."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "4.3-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Berechne den Flächeninhalt des Rechtecks. (Hinweis zu 1: Hier findest du die Maßzahlen der Lösungen: 35, 377, 4000, 18, 225, 600)",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 5 cm, b = 7 cm", "expression": "5 cm · 7 cm", "answer": ""},
+            {"label": "b", "prompt": "a = 13 m, b = 29 m", "expression": "13 m · 29 m", "answer": ""},
+            {"label": "c", "prompt": "a = 3 km, b = 6 km", "expression": "3 km · 6 km", "answer": ""},
+            {"label": "d", "prompt": "a = 20 m, b = 30 m", "expression": "20 m · 30 m", "answer": ""},
+            {"label": "e", "prompt": "a = 15 m, b = 15 m", "expression": "15 m · 15 m", "answer": ""},
+            {"label": "f", "prompt": "a = 50 km, b = 80 km", "expression": "50 km · 80 km", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Miss die benötigten Seitenlängen und berechne den Flächeninhalt der Rechtecke. (Rechtecke A bis F)",
+          "has_diagram": true,
+          "skill_tags": ["messen", "flaecheninhalt-rechteck"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.3-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Berechne den Flächeninhalt der Rechtecke mit den angegebenen Seitenlängen. Wandle die Seitenlängen vorher in eine gemeinsame Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "laengeneinheiten-umrechnen"],
+          "trap_note": "Seitenlängen vor dem Multiplizieren unbedingt in dieselbe Einheit umwandeln.",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 5 cm, b = 8 mm", "expression": "5 cm · 8 mm", "answer": ""},
+            {"label": "b", "prompt": "a = 120 cm, b = 2 m", "expression": "120 cm · 2 m", "answer": ""},
+            {"label": "c", "prompt": "a = 6 km, b = 500 m", "expression": "6 km · 500 m", "answer": ""},
+            {"label": "d", "prompt": "a = 30 cm, b = 5 dm", "expression": "30 cm · 5 dm", "answer": ""},
+            {"label": "e", "prompt": "a = 7 m, b = 11 dm", "expression": "7 m · 11 dm", "answer": ""},
+            {"label": "f", "prompt": "a = 1 m, b = 1 cm", "expression": "1 m · 1 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Sachaufgaben zum Flächeninhalt von Rechtecken:",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Ein Zimmer ist 6 m breit und 12 m lang. Berechne die Grundfläche des Zimmers.", "expression": "6 m · 12 m", "answer": ""},
+            {"label": "b", "prompt": "Ein Schwimmbecken ist 110 m lang und 30 m breit. Berechne die Grundfläche des Beckens.", "expression": "110 m · 30 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Flächeninhalt eines Quadrats: Zeichne ein Quadrat mit der Seitenlänge 3 cm. Berechne den Flächeninhalt. Erkläre, wie du dabei vorgehen kannst.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-quadrat", "zeichnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.3-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Berechne den Flächeninhalt eines Quadrats mit der Seitenlänge a.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-quadrat"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 4 cm", "expression": "4 cm · 4 cm", "answer": ""},
+            {"label": "b", "prompt": "a = 7 cm", "expression": "7 cm · 7 cm", "answer": ""},
+            {"label": "c", "prompt": "a = 10 km", "expression": "10 km · 10 km", "answer": ""},
+            {"label": "d", "prompt": "a = 20 dm", "expression": "20 dm · 20 dm", "answer": ""},
+            {"label": "e", "prompt": "a = 16 m", "expression": "16 m · 16 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 129,
+          "image": "IMG_1952.HEIC",
+          "prompt": "Berechne die fehlende Seitenlänge des Rechtecks.",
+          "has_diagram": false,
+          "skill_tags": ["seitenlaenge-berechnen", "umkehroperation"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "A = 36 cm², a = 4 cm", "expression": "36 cm² : 4 cm", "answer": ""},
+            {"label": "b", "prompt": "A = 44 mm², a = 11 mm", "expression": "44 mm² : 11 mm", "answer": ""},
+            {"label": "c", "prompt": "A = 35 m², a = 5 m", "expression": "35 m² : 5 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "Berechne die fehlende Seitenlänge des abgebildeten Rechtecks.",
+          "has_diagram": true,
+          "skill_tags": ["seitenlaenge-berechnen", "umkehroperation"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "A = 56 cm², a = 8 cm, b = ?", "expression": "56 cm² : 8 cm", "answer": ""},
+            {"label": "b", "prompt": "A = 32 cm², b = 4 cm, a = ?", "expression": "32 cm² : 4 cm", "answer": ""},
+            {"label": "c", "prompt": "A = 48 cm², a = 12 cm, b = ?", "expression": "48 cm² : 12 cm", "answer": ""},
+            {"label": "d", "prompt": "A = 25 cm², b = 5 cm, a = ?", "expression": "25 cm² : 5 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "Ein Rechteck ist 10 cm breit. Es hat den angegebenen Flächeninhalt. Berechne die Länge der anderen Seite.",
+          "has_diagram": false,
+          "skill_tags": ["seitenlaenge-berechnen", "flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "A = 220 cm²", "expression": "220 cm² : 10 cm", "answer": ""},
+            {"label": "b", "prompt": "A = 1300 cm²", "expression": "1300 cm² : 10 cm", "answer": ""},
+            {"label": "c", "prompt": "A = 5 dm²", "expression": "500 cm² : 10 cm", "answer": ""},
+            {"label": "d", "prompt": "A = 6 m²", "expression": "60 000 cm² : 10 cm", "answer": ""},
+            {"label": "e", "prompt": "A = 1 a", "expression": "1 000 000 cm² : 10 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-basis-10",
+          "number": "10",
+          "tier": "basis",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "Ein Quadrat hat den angegeben Flächeninhalt. Berechne die Länge einer Seite. Beispiel: A = 25 cm². Die gesuchte Länge ist 5 cm, denn 5 cm · 5 cm = 25 cm².",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-quadrat", "quadratzahlen", "seitenlaenge-berechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "A = 36 m²", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "A = 81 km²", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "A = 400 mm²", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "A = 225 dm²", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "A = 144 cm²", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "Seitenlängen zu gegebenem Flächeninhalt finden:",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "faktorisieren"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib die Seitenlängen von vier Rechtecken an, die alle einen Flächeninhalt von 36 cm² haben.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Gib die Seitenlängen von möglichst vielen verschiedenen Rechtecken an, die alle einen Flächeninhalt von 48 cm² haben.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "In der Tabelle sind die Länge, Breite und der Flächeninhalt von Rechtecken eingetragen. Ergänze die Tabelle im Heft so, dass kein Rechteck doppelt vorkommt.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt-rechteck", "seitenlaenge-berechnen", "tabelle"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 12 m, b = 6 m, A = ?", "expression": "12 m · 6 m", "answer": ""},
+            {"label": "b", "prompt": "a = 6 km, b = ?, A = 48 km²", "expression": "48 km² : 6 km", "answer": ""},
+            {"label": "c", "prompt": "a = 80 cm, b = 2 m, A = ?", "expression": "80 cm · 200 cm", "answer": ""},
+            {"label": "d", "prompt": "a = ?, b = 5 cm, A = 4 dm²", "expression": "400 cm² : 5 cm", "answer": ""},
+            {"label": "e", "prompt": "a = ?, b = ?, A = 64 km²", "expression": "", "answer": ""},
+            {"label": "f", "prompt": "a = ?, b = ?, A = 64 km² (andere Maße)", "expression": "", "answer": ""},
+            {"label": "g", "prompt": "a = ?, b = ?, A = 64 km² (andere Maße)", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "Orientiere dich bei deinen Rechnungen an den Beispielen 1 und 2.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "flaecheninhalt-quadrat", "seitenlaenge-berechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne den Flächeninhalt eines Rechtecks mit der Länge 12 cm und der Breite 6 cm.", "expression": "12 cm · 6 cm", "answer": ""},
+            {"label": "b", "prompt": "Berechne den Flächeninhalt eines Quadrats mit der Seitenlänge 12 cm.", "expression": "12 cm · 12 cm", "answer": ""},
+            {"label": "c", "prompt": "Ein Rechteck hat den Flächeninhalt 72 cm². Eine Seite ist 8 cm lang. Berechne die Länge der anderen Seite.", "expression": "72 cm² : 8 cm", "answer": ""},
+            {"label": "d", "prompt": "Wie oft passt ein Quadrat mit der Seitenlänge 1 cm in ein Rechteck mit a = 15 cm und b = 1 m? Begründe deine Antwort.", "expression": "15 cm · 100 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-stolper-14",
+          "number": "14",
+          "tier": "stolper",
+          "page": 130,
+          "image": "IMG_1953.HEIC",
+          "prompt": "Stolperstelle: Jana ist sich bei ihren Aufgaben nicht sicher. Verbessere die Fehler und erkläre Jana, worauf sie achten muss.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "fehler-finden", "einheiten"],
+          "trap_note": "a) Falsche Einheit (cm statt cm²); b) Unterschiedliche Einheiten (cm und m) direkt multipliziert; c) Einheiten in der Zwischenrechnung weggelassen.",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne den Flächeninhalt eines Rechtecks mit a = 5 cm und b = 8 cm. Janas Lösung: A = 5 cm · 8 cm = 40 cm", "expression": "5 cm · 8 cm", "answer": ""},
+            {"label": "b", "prompt": "Berechne den Flächeninhalt eines Rechtecks mit a = 150 cm und b = 3 m. Janas Lösung: A = 150 cm · 3 m = 450 m²", "expression": "150 cm · 3 m", "answer": ""},
+            {"label": "c", "prompt": "Ein Rechteck ist 6 cm lang und hat einen Flächeninhalt von 18 cm². Jana berechnet die Länge der zweiten Seite: 18 : 6 = 3 cm", "expression": "18 cm² : 6 cm", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 131,
+          "image": "IMG_1954.HEIC",
+          "prompt": "Ein Fußballfeld kann folgende Maße haben: Länge zwischen 90 m und 120 m, Breite zwischen 45 m und 90 m. Bestimme den Flächeninhalt des größtmöglichen und des kleinstmöglichen Fußballfeldes.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.3-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 131,
+          "image": "IMG_1954.HEIC",
+          "prompt": "Frau Maier will einen Garten mit einem Flächeninhalt von 100 m² anlegen. Gib verschiedene Möglichkeiten an, welche Länge und Breite sie wählen kann. Welche Möglichkeit würdest du empfehlen?",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.3-weiter-17",
+          "number": "17",
+          "tier": "weiterfuehrend",
+          "page": 131,
+          "image": "IMG_1954.HEIC",
+          "prompt": "Miss die Länge und Breite einer Seite deines Buchs „Fundamente der Mathematik“.",
+          "has_diagram": false,
+          "skill_tags": ["messen", "flaecheninhalt-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne den Flächeninhalt einer Seite.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welchen Flächeninhalt haben alle Blätter des Buchs zusammen?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-18",
+          "number": "18",
+          "tier": "weiterfuehrend",
+          "page": 131,
+          "image": "IMG_1954.HEIC",
+          "prompt": "Flächengleiche Rechtecke und Quadrate:",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "flaecheninhalt-quadrat", "seitenlaenge-berechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Ein Rechteck mit der Länge 6 cm und der Breite 12 cm hat denselben Flächeninhalt wie ein anderes Rechteck mit der Länge 8 cm. Berechne die Breite dieses Rechtecks.", "expression": "(6 cm · 12 cm) : 8 cm", "answer": ""},
+            {"label": "b", "prompt": "Ein Quadrat mit der Seitenlänge 12 cm hat denselben Flächeninhalt wie ein Rechteck mit der Länge 9 cm. Berechne die Breite des Rechtecks.", "expression": "(12 cm · 12 cm) : 9 cm", "answer": ""},
+            {"label": "c", "prompt": "Ein Rechteck hat die Seitenlängen 9 m und 4 m. Berechne die Seitenlänge eines Quadrats, das denselben Flächeninhalt wie das Rechteck hat.", "expression": "9 m · 4 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-19",
+          "number": "19",
+          "tier": "weiterfuehrend",
+          "page": 131,
+          "image": "IMG_1954.HEIC",
+          "prompt": "Ein Rechteck hat die Länge 6 cm und die Breite 4 cm. Bestimme den Flächeninhalt, wenn man",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "veraenderung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "die Länge um 2 cm verkürzt und die Breite um 2 cm verlängert,", "expression": "(6 cm - 2 cm) · (4 cm + 2 cm)", "answer": ""},
+            {"label": "b", "prompt": "die Länge und die Breite verdoppelt,", "expression": "(2 · 6 cm) · (2 · 4 cm)", "answer": ""},
+            {"label": "c", "prompt": "die Länge und die Breite halbiert,", "expression": "(6 cm : 2) · (4 cm : 2)", "answer": ""},
+            {"label": "d", "prompt": "die Länge verdoppelt und die Breite halbiert.", "expression": "(2 · 6 cm) · (4 cm : 2)", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.3-weiter-20",
+          "number": "20",
+          "tier": "weiterfuehrend",
+          "page": 131,
+          "image": "IMG_1954.HEIC",
+          "prompt": "Ausblick: Untersuche, ob die folgenden Aussagen für alle Rechtecke richtig oder falsch sind. Begründe deine Antwort mithilfe von eigenen Beispielen und Zeichnungen.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "begruenden", "veraenderung", "ausblick"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Verdoppelt man die Länge eines Rechtecks und ändert die Breite nicht, so verdoppelt sich der Flächeninhalt des Rechtecks.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Verdoppelt man die Länge und die Breite eines Rechtecks, so vervierfacht sich der Flächeninhalt des Rechtecks.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Halbiert man die Länge und die Breite eines Rechtecks, so halbiert sich der Flächeninhalt des Rechtecks.", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "4.4",
+      "title": "Flächeninhalt von zusammengesetzten Figuren",
+      "pages": "132-133",
+      "images": ["IMG_1955.HEIC", "IMG_1956.HEIC"],
+      "wissen": [],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Flächeninhalt eines Schwimmbeckens (L-Form)",
+          "prompt": "Berechne die Grundfläche des Schwimmbeckens (obere Breite 30 m, Einschnitt 20 m tief und 20 m hoch, untere Breite 50 m).",
+          "solution": "1. Möglichkeit: Zerlegen. Zerlege die Fläche in zwei Rechtecke. Flächeninhalt des 1. Rechtecks: A = 30 m · 20 m = 600 m². Flächeninhalt des 2. Rechtecks: A = 50 m · 20 m = 1000 m². Gesamtfläche: A = 600 m² + 1000 m² = 1600 m². 2. Möglichkeit: Ergänzen. Ergänze die Fläche durch das rote Quadrat zu einem Rechteck. Flächeninhalt des gesamten Rechtecks: A = 50 m · 40 m = 2000 m². Flächeninhalt des roten Quadrats: A = 20 m · 20 m = 400 m². Gesamtfläche: A = 2000 m² - 400 m² = 1600 m²."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "4.4-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 133,
+          "image": "IMG_1956.HEIC",
+          "prompt": "Berechne den Flächeninhalt. Zerlege die Flächen dazu in geeignete Rechtecke. Zwei Kästchenlängen entsprechen 1 cm. (Figuren A, B, C)",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "zerlegen", "flaecheninhalt"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.4-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 133,
+          "image": "IMG_1956.HEIC",
+          "prompt": "Bestimme den Flächeninhalt der Figur, indem du zu einem Rechteck ergänzt. (Maße in cm) (Hinweis zu 2: Die Summe der Flächeninhalte ist 2300 cm².)",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "ergaenzen", "flaecheninhalt"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Rechteck 40 cm · 30 cm mit innerem Ausschnitt 20 cm · 10 cm", "expression": "40 cm · 30 cm - 20 cm · 10 cm", "answer": ""},
+            {"label": "b", "prompt": "U-förmige Figur (Breite 30 cm, Höhe 25 cm, Schenkel je 10 cm breit, Steg 10 cm hoch)", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Figur mit Breite 40 cm, Gesamthöhe 20 cm und vier ausgeschnittenen Ecken à 5 cm · 5 cm", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.4-weiter-3",
+          "number": "3",
+          "tier": "weiterfuehrend",
+          "page": 133,
+          "image": "IMG_1956.HEIC",
+          "prompt": "Bestimme den Flächeninhalt der Figuren möglichst geschickt. (Alle Maße in m.)",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "zerlegen", "ergaenzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Stufenpyramide mit Breite 75 m, Stufenhöhe 15 m, oberste Breite 15 m", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Symmetrische Figur mit zwei inneren 2 m · 2 m Ausschnitten", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.4-stolper-4",
+          "number": "4",
+          "tier": "stolper",
+          "page": 133,
+          "image": "IMG_1956.HEIC",
+          "prompt": "Stolperstelle: Prüfe, welche Fehler in der Rechnung gemacht wurden. (1. Rechteck: A = 6 cm · 5 cm = 30 cm², 2. Rechteck: A = 15 cm · 4 cm = 60 cm², Insgesamt: A = 30 cm² + 60 cm² = 90 cm²; Skizze: L-Form, linke Höhe 6, obere Breite 5, untere Breite 15, rechte Höhe 4, alle Maße in cm.)",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "fehler-finden"],
+          "trap_note": "Das überlappende 5 cm · 4 cm Rechteck in der Ecke wurde doppelt gezählt (bzw. bei der Breite des 2. Rechtecks wurden 15 cm statt 15 cm - 5 cm = 10 cm verwendet).",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.4-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 133,
+          "image": "IMG_1956.HEIC",
+          "prompt": "Ausblick: Wohnungsgrundriss",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "sachaufgabe", "ausblick"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Carolins Familie wohnt in einer Drei-Zimmer-Wohnung. Berechne den Flächeninhalt der einzelnen Zimmer und der gesamten Wohnung. (Alle Maße in m.)", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Berechne die Flächeninhalte einzelner Zimmer in deinem Zuhause. Wie groß ist der Flächeninhalt eurer gesamten Wohnfläche?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "4.5",
+      "title": "Umfang",
+      "pages": "134-136",
+      "images": ["IMG_1957.HEIC", "IMG_1958.HEIC", "IMG_1959.HEIC"],
+      "wissen": [
+        {
+          "title": "Umfang eines Rechtecks",
+          "summary": "Wenn man einmal den Rand der Fläche abläuft, so ist der zurückgelegte Weg genau der Umfang u der Fläche. Für den Umfang u eines Rechtecks mit den Seitenlängen a und b gilt: Umfang = 2-mal Länge + 2-mal Breite, u = 2 · a + 2 · b oder u = (a + b) · 2.",
+          "terms": ["Umfang u", "u = 2 · a + 2 · b", "u = (a + b) · 2"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Umfang berechnen",
+          "prompt": "Berechne den Umfang eines Rechtecks mit den Seitenlängen a = 5 cm und b = 3 cm.",
+          "solution": "Den Umfang eines Rechtecks kannst du mit der Formel „2-mal Länge + 2-mal Breite“ berechnen. u = 2 · 5 cm + 2 · 3 cm = 10 cm + 6 cm = 16 cm."
+        },
+        {
+          "title": "Beispiel 2: Seitenlängen berechnen",
+          "prompt": "Ein Rechteck hat den Umfang u = 16 cm. Die Seite a ist 5 cm lang. Bestimme die Länge der Seite b.",
+          "solution": "Die Seite a kommt zweimal vor: 2 · 5 cm = 10 cm. Für die anderen zwei Seiten verbleiben: 16 cm - 10 cm = 6 cm. Also musst du durch 2 teilen: 6 cm : 2 = 3 cm. So schreibst du alles in einer Rechnung: b = (16 cm - 2 · 5 cm) : 2 = 3 cm."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "4.5-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 134,
+          "image": "IMG_1957.HEIC",
+          "prompt": "Berechne den Umfang eines Rechtecks mit den Seitenlängen a und b.",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 5 cm, b = 7 cm", "expression": "2 · 5 cm + 2 · 7 cm", "answer": ""},
+            {"label": "b", "prompt": "a = 13 m, b = 29 m", "expression": "2 · 13 m + 2 · 29 m", "answer": ""},
+            {"label": "c", "prompt": "a = 3 km, b = 6 km", "expression": "2 · 3 km + 2 · 6 km", "answer": ""},
+            {"label": "d", "prompt": "a = 1 mm, b = 6 mm", "expression": "2 · 1 mm + 2 · 6 mm", "answer": ""},
+            {"label": "e", "prompt": "a = 2,5 cm, b = 2 cm", "expression": "2 · 2,5 cm + 2 · 2 cm", "answer": ""},
+            {"label": "f", "prompt": "a = 1,25 m, b = 4 m", "expression": "2 · 1,25 m + 2 · 4 m", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 134,
+          "image": "IMG_1957.HEIC",
+          "prompt": "Zeichne drei verschiedene Rechtecke, die einen Umfang von 12 cm haben. Gib jeweils die Seitenlängen dieser Rechtecke an. Vergleiche anschließend mit deinem Nachbarn.",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "zeichnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.5-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 135,
+          "image": "IMG_1958.HEIC",
+          "prompt": "Umfang eines Quadrats:",
+          "has_diagram": false,
+          "skill_tags": ["umfang-quadrat", "zeichnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne ein Quadrat mit der Seitenlänge 3 cm und ein Quadrat mit der Seitenlänge 5 cm. Berechne jeweils den Umfang. Wie kannst du den Umfang eines Quadrats mit der Seitenlänge a möglichst einfach berechnen?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Berechne den Umfang eines Quadrats mit der Seitenlänge a = 4 cm (a = 9 m; a = 1,5 cm).", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 135,
+          "image": "IMG_1958.HEIC",
+          "prompt": "Berechne den Umfang der Figur.",
+          "has_diagram": true,
+          "skill_tags": ["umfang-vieleck"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Trapez mit Seitenlängen 10 cm, 5 cm, 4 cm, 5 cm", "expression": "10 cm + 5 cm + 4 cm + 5 cm", "answer": ""},
+            {"label": "b", "prompt": "Fünfeck mit Seitenlängen je 4 cm", "expression": "5 · 4 cm", "answer": ""},
+            {"label": "c", "prompt": "L-förmige Figur mit äußeren Maßen 10 cm, 4 cm, 3 cm, 2 cm", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 135,
+          "image": "IMG_1958.HEIC",
+          "prompt": "Berechne die Länge der anderen Seite b des Rechtecks. (Hinweis zu 5: Hier findest du die Maßzahlen der Lösungen: 23, 17, 2, 6)",
+          "has_diagram": false,
+          "skill_tags": ["seitenlaenge-berechnen", "umfang-rechteck"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "u = 10 cm, a = 3 cm", "expression": "(10 cm - 2 · 3 cm) : 2", "answer": ""},
+            {"label": "b", "prompt": "u = 36 m, a = 12 m", "expression": "(36 m - 2 · 12 m) : 2", "answer": ""},
+            {"label": "c", "prompt": "u = 84 mm, a = 25 mm", "expression": "(84 mm - 2 · 25 mm) : 2", "answer": ""},
+            {"label": "d", "prompt": "u = 110 km, a = 32 km", "expression": "(110 km - 2 · 32 km) : 2", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 135,
+          "image": "IMG_1958.HEIC",
+          "prompt": "Ein Rechteck ist 8 m lang und hat einen Umfang von 34 m. Welche Lösungen für die Breite b des Rechtecks sind korrekt? Begründe. Anna: b = 18 m, Paul: b = 90 dm, Sven: b = 26 m, Celina: b = 9 cm, Maja: b = 9 m",
+          "has_diagram": false,
+          "skill_tags": ["seitenlaenge-berechnen", "umfang-rechteck", "laengeneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.5-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 135,
+          "image": "IMG_1958.HEIC",
+          "prompt": "Übertrage die Tabelle in dein Heft und vervollständige sie. (Hinweis zu 7: u ist der Umfang eines Rechtecks mit den Seitenlängen a und b.)",
+          "has_diagram": true,
+          "skill_tags": ["umfang-rechteck", "seitenlaenge-berechnen", "tabelle"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 7 cm, b = 9 cm, u = ?", "expression": "2 · 7 cm + 2 · 9 cm", "answer": ""},
+            {"label": "b", "prompt": "a = 6 m, b = ?, u = 20 m", "expression": "(20 m - 2 · 6 m) : 2", "answer": ""},
+            {"label": "c", "prompt": "a = ?, b = 5 cm, u = 20 cm", "expression": "(20 cm - 2 · 5 cm) : 2", "answer": ""},
+            {"label": "d", "prompt": "a = 7 m, b = ?, u = 20 m", "expression": "(20 m - 2 · 7 m) : 2", "answer": ""},
+            {"label": "e", "prompt": "a = ?, b = 8 cm, u = 20 cm", "expression": "(20 cm - 2 · 8 cm) : 2", "answer": ""},
+            {"label": "f", "prompt": "a = 25 cm, b = ?, u = 1 m", "expression": "(100 cm - 2 · 25 cm) : 2", "answer": ""},
+            {"label": "g", "prompt": "a = 10 cm, b = ?, u = 1 m", "expression": "(100 cm - 2 · 10 cm) : 2", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 135,
+          "image": "IMG_1958.HEIC",
+          "prompt": "Ein Rechteck ist 8 m lang und hat einen Umfang von 48 m. Welche Lösungen für die Breite b des Rechtecks sind korrekt? Begründe. Anna: b = 6 m, Paul: b = 160 dm, Sven: b = 32 m, Maria: b = 40 m, Maja: b = 16 m",
+          "has_diagram": false,
+          "skill_tags": ["seitenlaenge-berechnen", "umfang-rechteck", "laengeneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.5-stolper-9",
+          "number": "9",
+          "tier": "stolper",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Stolperstelle: Erkläre, was die Schüler falsch gemacht haben. Gib die richtige Lösung an.",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "umfang-quadrat", "fehler-finden"],
+          "trap_note": "a) Klammern vergessen (Punkt vor Strich); b) Nur 3 Seiten statt 4 addiert; c) Vergessen, die Seite a zweimal abzuziehen und danach durch 2 zu teilen.",
+          "subtasks": [
+            {"label": "a", "prompt": "Sarah hat den Umfang eines Rechtecks mit a = 4 cm und b = 5 cm berechnet: u = 4 cm + 5 cm · 2 = 18 cm", "expression": "2 · (4 cm + 5 cm)", "answer": ""},
+            {"label": "b", "prompt": "Emil berechnet den Umfang eines Quadrats mit der Seitenlänge 6 cm: u = 6 cm + 6 cm + 6 cm = 18 cm", "expression": "4 · 6 cm", "answer": ""},
+            {"label": "c", "prompt": "Maike berechnet die Seitenlänge b eines Rechtecks mit a = 8 cm und Umfang 20 cm: b = 20 cm - 8 cm = 12 cm", "expression": "(20 cm - 2 · 8 cm) : 2", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Beantworte die Fragen. Entnimm die erforderlichen Maße der Zeichnung. (Figuren 1 bis 4 auf Kästchengitter)",
+          "has_diagram": true,
+          "skill_tags": ["umfang-vieleck", "vergleichen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Welche der Figuren hat den größten Umfang? Begründe.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welche der Figuren haben den gleichen Umfang? Begründe.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Ein Quadrat hat eine Seitenlänge von 5 cm. Ein Rechteck hat eine Breite von 2 cm und den gleichen Umfang wie das Quadrat. Gib die Länge dieses Rechtecks an.",
+          "has_diagram": false,
+          "skill_tags": ["umfang-quadrat", "umfang-rechteck", "seitenlaenge-berechnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.5-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Berechne den Umfang und den Flächeninhalt",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "flaecheninhalt-rechteck", "umfang-quadrat", "flaecheninhalt-quadrat"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "eines Rechtecks mit den Seitenlängen 16 cm und 9 cm,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "eines Quadrats mit der Seitenlänge 12 cm.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Verknüpfung von Umfang und Flächeninhalt:",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "flaecheninhalt-rechteck", "seitenlaenge-berechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Ein Rechteck hat den Umfang 32 cm. Eine Seite ist 7 cm lang. Berechne den Flächeninhalt des Rechtecks.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Ein Rechteck hat den Flächeninhalt 110 cm². Eine Seite ist 10 cm lang. Berechne den Umfang des Rechtecks.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Ein Quadrat hat den Umfang 44 cm. Berechne den Flächeninhalt des Quadrats.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-weiter-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Familie Sommer will einen rechteckigen Auslauf für ihre Zwergkaninchen anlegen. Der Auslauf soll 3 m lang und 2 m breit sein. Wie viel Meter Zaun benötigt man, wenn eine der längeren Seiten des Auslaufs an eine Schuppenwand grenzt?",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.5-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Herr Mähler hat 400 m Zaun, um auf einer freien Rasenfläche ein Rechteck mit größtmöglichem Flächeninhalt einzuzäunen. Er hat dazu eine Länge von 120 m und eine Breite von 80 m gewählt. Kannst du Herrn Mähler helfen, ein Rechteck mit größerem Flächeninhalt zu finden?",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "flaecheninhalt-rechteck", "optimierung", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.5-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Ist die Behauptung immer wahr? Begründe deine Entscheidung.",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "veraenderung", "begruenden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wenn man die Seitenlängen a und b eines Rechtecks verdoppelt, so verdoppelt sich auch der Umfang u des Rechtecks.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wenn man den Umfang u eines Rechtecks verdoppelt, dann verdoppeln sich auch dessen Seitenlängen a und b.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.5-weiter-17",
+          "number": "17",
+          "tier": "weiterfuehrend",
+          "page": 136,
+          "image": "IMG_1959.HEIC",
+          "prompt": "Ausblick: Das Bild zeigt den Grundriss eines Parks im Maßstab 1 : 10 000. Entlang des äußeren Randes soll eine Hecke gepflanzt werden. Wie viel Meter Hecke müssen gepflanzt werden?",
+          "has_diagram": true,
+          "skill_tags": ["umfang-vieleck", "massstab", "messen", "ausblick"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "4-streifzug",
+      "title": "Streifzug: Modellieren",
+      "pages": "137-138",
+      "images": ["IMG_1960.HEIC", "IMG_1961.HEIC"],
+      "wissen": [
+        {
+          "title": "Modellieren von Flächen mit krummliniger Begrenzung",
+          "summary": "Problem: Den Flächeninhalt von Figuren mit krummliniger Begrenzung kann man nicht direkt bestimmen, weil dafür keine Formel bekannt ist. Idee: Man kann ein Rechteck über die Fläche legen, das ungefähr denselben Flächeninhalt wie die ursprüngliche Fläche hat. Das Rechteck ist ein Modell für die Fläche. Der Flächeninhalt des Rechtecks ist ein Näherungswert für den Flächeninhalt der ursprünglichen Fläche.",
+          "terms": ["Modell", "Näherungswert", "Maßstab"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1: Näherungswert für einen Flächeninhalt bestimmen",
+          "prompt": "Bestimme einen Näherungswert für den Flächeninhalt des Stadtparks. (Maßstab: 1 cm entspricht 60 m)",
+          "solution": "Lösung Modell 1: Zeichne möglichst genau ein Rechteck um den Stadtpark. Miss die Länge und die Breite des Rechtecks und gib sie im Maßstab an: Länge auf der Karte 6 cm, in Wirklichkeit 360 m. Breite auf der Karte 4,5 cm, in Wirklichkeit 270 m. A = 360 m · 270 m = 97 200 m² ≈ 10 ha. Der Näherungswert ist zu groß, da das Rechteck größer als die Fläche des Parks ist. Lösung Modell 2: Zeichne das Rechteck so, dass die überstehenden Teile ungefähr so groß sind wie die fehlenden Teile. Miss wieder und rechne dann: A = 300 m · 210 m = 63 000 m² ≈ 6 ha. Dieser Näherungswert ist besser als bei Modell 1."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "4-streifzug-1",
+          "number": "1",
+          "tier": "streifzug",
+          "page": 138,
+          "image": "IMG_1961.HEIC",
+          "prompt": "Bestimme einen Näherungswert für den Flächeninhalt des Sees (Maßstab: 1 cm entspricht 2 km). Verwende eine Klarsichtfolie, um ein Modell-Rechteck zu zeichnen. Vergleiche deinen Näherungswert mit den Näherungswerten deiner Mitschüler.",
+          "has_diagram": true,
+          "skill_tags": ["modellieren", "naeherungswert", "massstab"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-streifzug-2",
+          "number": "2",
+          "tier": "streifzug",
+          "page": 138,
+          "image": "IMG_1961.HEIC",
+          "prompt": "Näherungswerte am eigenen Körper:",
+          "has_diagram": false,
+          "skill_tags": ["modellieren", "naeherungswert"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne deine Hand ins Heft. Bestimme einen Näherungswert für den Flächeninhalt deiner Hand.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Bestimme Näherungswerte für den Flächeninhalt deines Fußes, deines Gesichts oder sogar für den Oberflächeninhalt deines ganzen Körpers. Arbeitet zusammen.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-streifzug-3",
+          "number": "3",
+          "tier": "streifzug",
+          "page": 138,
+          "image": "IMG_1961.HEIC",
+          "prompt": "Klassenraum-Experiment:",
+          "has_diagram": false,
+          "skill_tags": ["modellieren", "flaecheninhalt", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viele Schüler können auf einem Quadratmeter stehen? Probiert es aus.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Bestimme die Grundfläche deines Klassenzimmers und die Anzahl der Personen, die in ein Klassenzimmer passen.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Finde heraus, wie viele Schüler auf dem Boden des Klassenzimmers liegen könnten.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-streifzug-4",
+          "number": "4",
+          "tier": "streifzug",
+          "page": 138,
+          "image": "IMG_1961.HEIC",
+          "prompt": "Sucht in eurem Atlas verschiedene Seen, Länder ... Bestimmt Näherungswerte für die Flächeninhalte.",
+          "has_diagram": false,
+          "skill_tags": ["modellieren", "naeherungswert", "massstab"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-streifzug-5",
+          "number": "5",
+          "tier": "streifzug",
+          "page": 138,
+          "image": "IMG_1961.HEIC",
+          "prompt": "Münzen untersuchen:",
+          "has_diagram": true,
+          "skill_tags": ["modellieren", "naeherungswert", "umfang"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne den Umriss einer 2-€-Münze ins Heft. Bestimme einen Näherungswert für den Flächeninhalt der Münze. Bestimme auch den Flächeninhalt anderer Münzen.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Auch für den Umfang von krummlinigen Figuren kann man Näherungswerte bestimmen. Ermittle den Umfang einer 2-€-Münze und beschreibe, wie du vorgegangen bist.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-streifzug-6",
+          "number": "6",
+          "tier": "streifzug",
+          "page": 138,
+          "image": "IMG_1961.HEIC",
+          "prompt": "Forschungsauftrag: Findet auf eurem Schulgelände, im Schulhaus oder in der Umgebung verschiedene Flächen, die nicht rechteckig sind. Bestimmt einen Näherungswert für diese Flächeninhalte durch Messen und Rechnen. Vergleicht eure Ergebnisse und diskutiert die Genauigkeit eurer Ergebnisse.",
+          "has_diagram": false,
+          "skill_tags": ["modellieren", "naeherungswert", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "4.6",
+      "title": "Vermischte Aufgaben",
+      "pages": "139-141",
+      "images": ["IMG_1962.HEIC", "IMG_1963.HEIC", "IMG_1964.HEIC", "IMG_1965.HEIC", "IMG_1966.HEIC"],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "4.6-vermischt-1",
+          "number": "1",
+          "tier": "vermischt",
+          "page": 139,
+          "image": "IMG_1962.HEIC",
+          "prompt": "Übertrage die Vierecke in dein Heft. Unterteile das linke Viereck so, dass du die einzelnen Teile der Figur in das Rechteck legen könntest. Zeichne die einzelnen Teile in das Rechteck. (Tipp zu 1: Wenn du mit mehreren Farben arbeitest, kannst du besonders gut erkennen, wohin die einzelnen Teile passen.)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "zerlegen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Parallelogramm und Rechteck", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Gedrehtes Quadrat/Raute und Rechteck", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.6-vermischt-2",
+          "number": "2",
+          "tier": "vermischt",
+          "page": 139,
+          "image": "IMG_1962.HEIC",
+          "prompt": "Zeichne die angegebenen Punkte in ein Koordinatensystem und verbinde diese jeweils in der angegebenen Reihenfolge zu einer Figur. Bestimme den Flächeninhalt und den Umfang jeder Figur, wenn die Einheit im Koordinatensystem 1 km beträgt. Sortiere die Figuren zuerst nach ihrem Flächeninhalt, dann nach ihrem Umfang. Bleibt die Reihenfolge gleich? Figur 1: A(0|0), B(4|0), C(4|4), D(0|4); Figur 2: E(2|3), F(8|3), G(8|6), H(2|6); Figur 3: I(2|7), J(2|5), K(7|5), L(7|3), M(9|3), N(9|7)",
+          "has_diagram": false,
+          "skill_tags": ["koordinatensystem", "flaecheninhalt", "umfang", "vergleichen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.6-vermischt-3",
+          "number": "3",
+          "tier": "vermischt",
+          "page": 139,
+          "image": "IMG_1962.HEIC",
+          "prompt": "Aus vier 1-cm²-Quadraten lassen sich Figuren legen, bei denen jedes Quadrat mindestens eine Seite mit einem anderen gemeinsam hat. (Tipp zu 3: Arbeitet zu zweit oder in Gruppen, damit ihr keine Figur vergesst.)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "umfang", "tetrominos"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne alle Möglichkeiten und ordne die Figuren dem Umfang nach.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Schneide nun die Figuren aus a), die kein Rechteck sind, je fünfmal aus.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Lege mit diesen Figuren möglichst kleine Quadrate und Rechtecke. Gib den Flächeninhalt und Umfang der Quadrate und Rechtecke an.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Lege mit diesen Figuren die folgenden zwei Flächen. Bestimme ihren Umfang und Flächeninhalt.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.6-vermischt-4",
+          "number": "4",
+          "tier": "vermischt",
+          "page": 139,
+          "image": "IMG_1962.HEIC",
+          "prompt": "Herr Maler will eine Wand im Wohnzimmer (siehe Skizze) neu streichen. Eine Dose Farbe reicht für 5 m². Wie viele Dosen muss Herr Maler einkaufen?",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.6-vermischt-5",
+          "number": "5",
+          "tier": "vermischt",
+          "page": 140,
+          "image": "IMG_1964.HEIC",
+          "prompt": "Familie Blum beabsichtigt, ihr quadratisches Grundstück mit einer Seitenlänge von 36 m mit Maschendraht einzuzäunen. Das Eingangstor soll 3 m breit sein. Maschendraht gibt es in Rollen zu 15 m (21 € je Rolle) und 25 m (33 € je Rolle). Wie viele Rollen Maschendraht von welcher Länge sollte Familie Blum einkaufen? Begründe.",
+          "has_diagram": false,
+          "skill_tags": ["umfang-quadrat", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.6-vermischt-6",
+          "number": "6",
+          "tier": "vermischt",
+          "page": 140,
+          "image": "IMG_1964.HEIC",
+          "prompt": "Familie Hurzel aus Limburg hat ein rechteckiges Grundstück gekauft, das 486 m² groß ist. Es liegt direkt an einer Straße und erstreckt sich 27 m nach hinten.",
+          "has_diagram": false,
+          "skill_tags": ["seitenlaenge-berechnen", "umfang-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie lang ist die Grundstücksseite, die an der Straße liegt?", "expression": "486 m² : 27 m", "answer": ""},
+            {"label": "b", "prompt": "Welchen Umfang hat das Grundstück?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "In Limburg kostet 1 m² Grundstück 280 €. Wie viel musste Familie Hurzel für das Grundstück bezahlen?", "expression": "486 · 280 €", "answer": ""},
+            {"label": "d", "prompt": "Herr Hurzel möchte an der Grundstücksgrenze einen Zaun errichten und dabei alle 3 m einen Zaunpfosten setzen. Wie viele Zaunpfosten muss er mindestens kaufen, wenn auch in jeder Ecke des Grundstücks ein Pfosten stehen muss?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.6-vermischt-7",
+          "number": "7",
+          "tier": "vermischt",
+          "page": 140,
+          "image": "IMG_1964.HEIC",
+          "prompt": "Ein Rasentennisplatz wie in Wimbledon hat die im Bild angegebenen Maße (Gesamtlänge 2 · 11,89 m = 23,78 m, Einzelbreite 8,23 m, Doppelbreite 10,97 m, Aufschlagfeld 6,40 m). Teilaufgaben: 1. Berechne die Fläche des gesamten Platzes für Einzel- (8,23 m breit) und Doppel-Tennisspielfelder (10,97 m breit). 2. Mit einer Spraydose des Tennisplatzmarkierungssprays „Strahlweiß“ können ca. 180 m Linien geweißt werden. Wie viele Dosen benötigt der Verein „Blau-Weiß“ für seine 7 Plätze? 3. Ist es möglich, alle Begrenzungslinien so abzulaufen, dass man jede Linie nur genau einmal entlang läuft? Kannst du auch eine Begründung für deine Antwort angeben? 4. Wie viele Grashalme stehen auf einem Rasentennisplatz ungefähr?",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt-rechteck", "umfang", "sachaufgabe", "schaetzen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4.6-vermischt-8",
+          "number": "8",
+          "tier": "vermischt",
+          "page": 140,
+          "image": "IMG_1964.HEIC",
+          "prompt": "Eine Reinigungsfirma wird während der Sommerferien alle Fenster der Schule putzen. Das Reinigen einer Fensterfläche von 10 m² kostet 18 €.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Bestimme die Gesamtfläche der Fenster deines Klassenraumes.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Was kostet es, die Fenster deines Klassenraumes reinigen zu lassen?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Zählt die Fenster eurer Schule und schätzt ab, welche Fläche gereinigt werden muss und wie teuer dies wird.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Ein guter Fensterputzer schafft pro Stunde 15-20 m². Wie viele Fensterputzer muss die Reinigungsfirma in deine Schule mitbringen, damit alle Fenster an einem Arbeitstag (8 h) gereinigt werden können?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.6-vermischt-9",
+          "number": "9",
+          "tier": "vermischt",
+          "page": 141,
+          "image": "IMG_1965.HEIC",
+          "prompt": "Sind folgende Behauptungen richtig oder falsch? Gib jeweils eine Begründung an.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "umfang-rechteck", "begruenden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wenn man den Umfang eines Rechtecks kennt, kennt man auch dessen Flächeninhalt.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Der Umfang einer Fläche wird immer in m angegeben.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Der Umfang einer Fläche kann in m angegeben werden.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Wenn du ein Rechteck in zwei Teile zerschneidest, so ist die Summe der Umfänge dieser beiden Teile immer größer als der Umfang des Rechtecks.", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "Der Flächeninhalt eines Rechtecks ändert sich nicht, wenn man die Länge verdoppelt und die Breite halbiert.", "expression": "", "answer": ""},
+            {"label": "f", "prompt": "Der Umfang eines Rechtecks ändert sich nicht, wenn man die Länge verdoppelt und die Breite halbiert.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.6-vermischt-10",
+          "number": "10",
+          "tier": "vermischt",
+          "page": 141,
+          "image": "IMG_1965.HEIC",
+          "prompt": "Der US-Bundesstaat Wyoming erstreckt sich auf einer Breite von 450 km und einer Länge von 580 km. Der Grenzverlauf entspricht ungefähr einem Rechteck.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt-rechteck", "modellieren", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne den Flächeninhalt von Wyoming.", "expression": "450 km · 580 km", "answer": ""},
+            {"label": "b", "prompt": "Ermittle mithilfe der Grafik näherungsweise den Flächeninhalt der USA. (Hawaii und Alaska sind nicht maßstabsgerecht dargestellt und haben einen Flächeninhalt von rund 28 000 km² und 1 700 000 km²).", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Im Jahr 2011 hatten die USA 312 Millionen Einwohner, dies entspricht einer Bevölkerungsdichte von 32 Einwohnern pro Quadratkilometer. Vergleiche damit dein unter b) ermitteltes Ergebnis.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Welche Bevölkerungsdichte hat dein Bundesland Hessen? Welche Fläche in Quadratmetern steht dir theoretisch allein zur Verfügung?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4.6-vermischt-11",
+          "number": "11",
+          "tier": "vermischt",
+          "page": 141,
+          "image": "IMG_1965.HEIC",
+          "prompt": "Bäuerin Kluge hat 120 Hühner, für die sie einen rechteckigen Auslauf bauen möchte. Der Auslauf soll 550 cm lang und 450 cm breit sein.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "umfang-rechteck", "flaecheneinheiten-umrechnen", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Bei der Bodentierhaltung sind nach der Richtlinie der Europäischen Union maximal 70 Hühner auf 10 m² erlaubt. Hält sich Bäuerin Kluge an diese Richtlinie?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viel Meter Maschendraht muss Frau Kluge für die Einzäunung des Auslaufs kaufen?", "expression": "2 · 550 cm + 2 · 450 cm", "answer": ""},
+            {"label": "c", "prompt": "Wie verändert sich der Flächeninhalt des Auslaufs, wenn Frau Kluge mit dem gekauften Maschendraht eine quadratische Auslauffläche einzäunt?", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Wie viel Meter Maschendraht benötigt sie, wenn die kürzere Seite der Auslauffläche an eine Stallwand grenzt?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "4-pruefe",
+      "title": "Prüfe dein neues Fundament",
+      "pages": "142-143",
+      "images": ["IMG_1967.HEIC", "IMG_1968.HEIC"],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "4-pruefe-1",
+          "number": "1",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Beantworte die Fragen. Begründe jeweils deine Entscheidung. (Figuren 1 bis 5 auf Kästchengitter)",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt", "kaestchen-zaehlen", "vergleichen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Welche der Figuren hat den größten Flächeninhalt?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welche der Figuren hat den kleinsten Flächeninhalt?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Welche Figuren haben den gleichen Flächeninhalt?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-2",
+          "number": "2",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Beantworte die Fragen. Begründe jeweils deine Entscheidung. (Figuren 1 bis 4 auf Kästchengitter)",
+          "has_diagram": true,
+          "skill_tags": ["umfang-vieleck", "vergleichen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Welche der Figuren hat den größten Umfang?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welche der Figuren hat den kleinsten Umfang?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Welche Figuren haben den gleichen Umfang?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-3",
+          "number": "3",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Rechne in die in Klammern stehende Einheit um.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "2 m² (cm²)", "expression": "2 m²", "answer": ""},
+            {"label": "b", "prompt": "300 cm² (dm²)", "expression": "300 cm²", "answer": ""},
+            {"label": "c", "prompt": "1 ha (m²)", "expression": "1 ha", "answer": ""},
+            {"label": "d", "prompt": "200 m² (a)", "expression": "200 m²", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-4",
+          "number": "4",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Ordne der Größe nach: 20 dm², 50 000 mm², 1 m², 4000 cm², 300 dm²",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "ordnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-pruefe-5",
+          "number": "5",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Berechne den Flächeninhalt und den Umfang des Rechtecks mit den Seitenlängen a und b.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "umfang-rechteck", "laengeneinheiten-umrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "a = 4 cm, b = 12 cm", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "a = b = 9 mm", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "a = 2 m, b = 150 cm", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-6",
+          "number": "6",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Übertrage die Tabelle in dein Heft und berechne jeweils die fehlenden Größen für ein Rechteck mit folgenden Maßen.",
+          "has_diagram": true,
+          "skill_tags": ["flaecheninhalt-rechteck", "umfang-rechteck", "seitenlaenge-berechnen", "tabelle"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Breite 3 m, Länge 5 m, A = ?, u = ?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Breite = ?, Länge 4 cm, A = 16 cm², u = ?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Breite 2 cm, Länge = ?, A = ?, u = 120 mm", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Breite = ?, Länge 5 dm, A = 1000 cm², u = ?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-7",
+          "number": "7",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Zeichne zwei verschiedene Rechtecke mit einem Flächeninhalt von 6 cm². Gib den Umfang jedes dieser Rechtecke an.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheninhalt-rechteck", "umfang-rechteck", "zeichnen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-pruefe-8",
+          "number": "8",
+          "tier": "pruefe",
+          "page": 142,
+          "image": "IMG_1967.HEIC",
+          "prompt": "Prüfe, ob die Größe der Fläche stimmen kann.",
+          "has_diagram": false,
+          "skill_tags": ["flaecheneinheiten-umrechnen", "schaetzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Hessen 81 000 000 m²", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Tischplatte 700 000 mm²", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Ein-Zimmer-Wohnung 40 000 cm²", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Fußballfeld 63 a", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-9",
+          "number": "9",
+          "tier": "pruefe",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Wie verändert sich",
+          "has_diagram": false,
+          "skill_tags": ["umfang-rechteck", "flaecheninhalt-quadrat", "veraenderung", "begruenden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "der Umfang eines Rechtecks, wenn alle Seitenlängen des Rechtecks um 3 cm verlängert werden? Begründe.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "der Flächeninhalt eines Quadrats, wenn alle Seitenlängen verdoppelt werden? Begründe.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-10",
+          "number": "10",
+          "tier": "pruefe",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Gebäudegrundrisse (Maße in Meter):",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "flaecheninhalt", "umfang"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Berechne den Flächeninhalt des Gebäudegrundrisses. Die Maße sind in Meter angegeben.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welcher Grundriss hat den größeren Umfang?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-11",
+          "number": "11",
+          "tier": "pruefe",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Familie Knettel möchte im Flur einen Teppichboden auslegen.",
+          "has_diagram": true,
+          "skill_tags": ["zusammengesetzte-figuren", "flaecheninhalt", "umfang", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viel Quadratmeter Teppich werden benötigt?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viele Meter Fußleisten müssen besorgt werden, wenn jede Tür 80 cm breit ist?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Es wird Teppichboden in 4 m und 5 m Breite angeboten. Welche Stücke würdest du kaufen? Begründe.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-wiederholung-1",
+          "number": "1",
+          "tier": "wiederholung",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Berechne im Kopf.",
+          "has_diagram": false,
+          "skill_tags": ["kopfrechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "590 - 240", "expression": "590 - 240", "answer": ""},
+            {"label": "b", "prompt": "395 - 85", "expression": "395 - 85", "answer": ""},
+            {"label": "c", "prompt": "999 : 9", "expression": "999 : 9", "answer": ""},
+            {"label": "d", "prompt": "20 + 55 · 4", "expression": "20 + 55 · 4", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-wiederholung-2",
+          "number": "2",
+          "tier": "wiederholung",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Geometrische Figuren zeichnen:",
+          "has_diagram": false,
+          "skill_tags": ["zeichnen", "quadrat", "trapez"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeichne ein Quadrat.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zeichne ein Trapez, das keine Raute ist.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "4-pruefe-wiederholung-3",
+          "number": "3",
+          "tier": "wiederholung",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Wie lang ist eine gerade Linie zwischen A und B? (Linealabbildung)",
+          "has_diagram": true,
+          "skill_tags": ["messen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-pruefe-wiederholung-4",
+          "number": "4",
+          "tier": "wiederholung",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Korrigiere die Rechnung: 208 + 692 = 800",
+          "has_diagram": false,
+          "skill_tags": ["schriftliche-addition", "fehler-finden"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "4-pruefe-wiederholung-5",
+          "number": "5",
+          "tier": "wiederholung",
+          "page": 143,
+          "image": "IMG_1968.HEIC",
+          "prompt": "Schreibe als Zahl: Zweihundertfünfzigtausendsechs.",
+          "has_diagram": false,
+          "skill_tags": ["zahlen-schreiben"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "4-zusammenfassung",
+      "title": "Zusammenfassung",
+      "pages": "144",
+      "images": ["IMG_1969.HEIC"],
+      "wissen": [
+        {
+          "title": "Flächeninhalt und Umfang von Figuren",
+          "summary": "Der Flächeninhalt A gibt an, wie groß eine Fläche ist. Den Flächeninhalt kannst du messen, indem du die Fläche mit gleich großen Teilflächen (zum Beispiel Quadraten mit der Seitenlänge 1 cm) vollständig auslegst. Der Umfang u einer ebenen Figur ist die Gesamtlänge seiner äußeren Umrandung. Der Umfang u eines Vielecks ergibt sich als Summe der Längen aller Seiten des Vielecks.",
+          "terms": ["Flächeninhalt A", "Umfang u", "Vieleck"]
+        },
+        {
+          "title": "Flächeneinheiten",
+          "summary": "Einheiten der Fläche: Quadratkilometer (km²), Hektar (ha), Ar (a), Quadratmeter (m²), Quadratdezimeter (dm²), Quadratzentimeter (cm²), Quadratmillimeter (mm²). Umrechnungszahl: 100. 1 km² = 100 ha, 1 ha = 100 a, 1 a = 100 m², 1 m² = 100 dm², 1 dm² = 100 cm², 1 cm² = 100 mm². Zudem gilt: 1 km² = 1 000 000 m².",
+          "terms": ["km²", "ha", "a", "m²", "dm²", "cm²", "mm²", "Umrechnungszahl 100"]
+        },
+        {
+          "title": "Flächeninhalt und Umfang von Rechtecken und Quadraten",
+          "summary": "Flächeninhalt A eines Rechtecks: A = a · b. Umfang u eines Rechtecks: u = 2 · a + 2 · b. Flächeninhalt A eines Quadrats: A = a · a = a². Umfang u eines Quadrats: u = 4 · a.",
+          "terms": ["A = a · b", "u = 2 · a + 2 · b", "A = a · a = a²", "u = 4 · a"]
+        },
+        {
+          "title": "Flächenberechnung bei zusammengesetzten Flächen",
+          "summary": "Zerlegungsmethode: Figur in Teilrechtecke zerlegen und Teilflächen addieren (z. B. A = 4 cm · 2 cm + 1 cm · 2 cm = 8 cm² + 2 cm² = 10 cm²). Ergänzungsmethode: Figur zu einem größeren Rechteck ergänzen und fehlendes Rechteck subtrahieren (z. B. A = 4 cm · 4 cm - 3 cm · 2 cm = 16 cm² - 6 cm² = 10 cm²).",
+          "terms": ["Zerlegungsmethode", "Ergänzungsmethode"]
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    }
+  ]
+}

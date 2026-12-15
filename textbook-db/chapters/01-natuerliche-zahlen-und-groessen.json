@@ -1,0 +1,3911 @@
+{
+  "chapter_number": 1,
+  "slug": "01-natuerliche-zahlen-und-groessen",
+  "title": "Natürliche Zahlen und Größen",
+  "pages": "8-42",
+  "images": [
+    "IMG_1831.HEIC",
+    "IMG_1832.HEIC",
+    "IMG_1833.HEIC",
+    "IMG_1834.HEIC",
+    "IMG_1835.HEIC",
+    "IMG_1836.HEIC",
+    "IMG_1837.HEIC",
+    "IMG_1838.HEIC",
+    "IMG_1839.HEIC",
+    "IMG_1840.HEIC",
+    "IMG_1841.HEIC",
+    "IMG_1842.HEIC",
+    "IMG_1843.HEIC",
+    "IMG_1844.HEIC",
+    "IMG_1845.HEIC",
+    "IMG_1846.HEIC",
+    "IMG_1847.HEIC",
+    "IMG_1848.HEIC",
+    "IMG_1849.HEIC",
+    "IMG_1850.HEIC",
+    "IMG_1851.HEIC",
+    "IMG_1852.HEIC",
+    "IMG_1853.HEIC",
+    "IMG_1854.HEIC",
+    "IMG_1855.HEIC",
+    "IMG_1856.HEIC",
+    "IMG_1857.HEIC",
+    "IMG_1858.HEIC",
+    "IMG_1859.HEIC",
+    "IMG_1860.HEIC",
+    "IMG_1861.HEIC",
+    "IMG_1862.HEIC",
+    "IMG_1863.HEIC",
+    "IMG_1864.HEIC",
+    "IMG_1865.HEIC"
+  ],
+  "app_topics": [
+    "01-einheiten-ohne-komma"
+  ],
+  "sections": [
+    {
+      "section_id": "1.1",
+      "title": "Daten erheben und auswerten",
+      "pages": "8-11",
+      "images": [
+        "IMG_1831.HEIC",
+        "IMG_1832.HEIC",
+        "IMG_1833.HEIC",
+        "IMG_1834.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Daten erheben und darstellen",
+          "summary": "Mit einem Fragebogen kann man Daten erheben (Zahl, Kreuz bei „w“ oder „m“, Mehrfachkreuze oder Textform). Abzählbare Daten lassen sich mit einer Strichliste oder einer Häufigkeitstabelle zusammenfassen und in einem Säulendiagramm übersichtlich darstellen. Die Spalten der Häufigkeitstabelle und die Achsen des Diagramms sollten gleich benannt werden.",
+          "terms": [
+            "Fragebogen",
+            "Strichliste",
+            "Häufigkeitstabelle",
+            "Säulendiagramm",
+            "Balkendiagramm"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "In einer 5. Klasse wird eine Umfrage durchgeführt. Gregor fragt seine Mitschüler nach der Anzahl ihrer Geschwister und notiert die Antworten: 0, 2, 1, 1, 2, 0, 3, 2, 1, 1, 2, 4, 0, 0, 1, 1, 1, 2, 0, 3, 0, 0, 1, 0, 2, 1, 1. Erstelle a) eine Strichliste, b) eine Häufigkeitstabelle sowie c) ein Säulendiagramm.",
+          "solution": "a) Strichliste Anzahl der Geschwister: keine 8 Striche, ein 11 Striche, zwei 6 Striche, drei 2 Striche, vier 1 Strich. b) Häufigkeitstabelle: keine -> 8, ein -> 11, zwei -> 6, drei -> 2, vier -> 1. c) Im Säulendiagramm wird die Skala nach oben beschriftet (1 Kästchen = 1 Einheit, bis mindestens 11) und für jede Geschwisteranzahl eine Säule in der richtigen Höhe gezeichnet."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.1-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 9,
+          "image": "IMG_1832.HEIC",
+          "prompt": "Nina hat in ihrer Klasse nach Lieblingstieren gefragt. Die Antworten hat sie in einem Säulendiagramm dargestellt (Pferd: 6, Hund: 10, Katze: 4, Hamster: 6, andere: 5).",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagramm-ablesen",
+            "haeufigkeitstabelle"
+          ],
+          "trap_note": "Hinweis: Angaben, die nur selten vorkommen, kann man unter „andere“ zusammenfassen.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Lies in dem Säulendiagramm ab, wie häufig jedes Tier in der Klasse genannt wurde.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Stelle die Antworten in einer Häufigkeitstabelle dar.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 9,
+          "image": "IMG_1832.HEIC",
+          "prompt": "Janno hat seine Mitschüler nach ihrem Alter befragt. Die Ergebnisse hat er in einer Häufigkeitstabelle eingetragen (Alter 9: 3, 10: 14, 11: 9, 12: 4). Zeichne dazu ein Säulendiagramm.",
+          "has_diagram": true,
+          "skill_tags": [
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.1-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 9,
+          "image": "IMG_1832.HEIC",
+          "prompt": "So kommen die Kinder der Klasse 5b morgens zur Schule (Strichliste: zu Fuß 7, mit dem Fahrrad 5, mit dem Bus 11, mit dem Auto 6):",
+          "has_diagram": true,
+          "skill_tags": [
+            "strichliste",
+            "haeufigkeitstabelle",
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Erstelle zu der Strichliste eine Häufigkeitstabelle.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne ein Säulendiagramm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 9,
+          "image": "IMG_1832.HEIC",
+          "prompt": "Lars hat seine Mitschüler nach ihrer Lieblingsfarbe befragt. Folgende Antworten hat er erhalten: Rot, Blau, Rot, Lila, Gelb, Grün, Gelb, Gelb, Blau, Rot, Lila, Grün, Gelb, Rot, Gelb, Blau, Rot, Gelb, Lila, Gelb, Rot, Gelb, Lila, Blau, Blau, Grün, Gelb. Fertige a) eine Strichliste, b) eine Häufigkeitstabelle und c) ein Säulendiagramm an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "strichliste",
+            "haeufigkeitstabelle",
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "Hinweis zu 4 (Selbstkontrolle im Apfel): Häufigkeiten der Farben: 4, 9, 3, 6, 5.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Fertige eine Strichliste an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Fertige eine Häufigkeitstabelle an.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Fertige ein Säulendiagramm an.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 9,
+          "image": "IMG_1832.HEIC",
+          "prompt": "Das Diagramm zeigt die Herkunftsländer der Schüler einer Schule (DE Deutschland, GR Griechenland, IT Italien, RO Rumänien, TR Türkei, andere). Lies die Anzahl der Schüler aus den unterschiedlichen Herkunftsländern ab und erstelle eine Häufigkeitstabelle.",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagramm-ablesen",
+            "haeufigkeitstabelle"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.1-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 9,
+          "image": "IMG_1832.HEIC",
+          "prompt": "Wirf einen Würfel 50 Mal. Zähle, wie oft jede Zahl vorkommt. Erstelle eine Strichliste, eine Häufigkeitstabelle und ein Säulendiagramm.",
+          "has_diagram": false,
+          "skill_tags": [
+            "strichliste",
+            "haeufigkeitstabelle",
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.1-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 10,
+          "image": "IMG_1833.HEIC",
+          "prompt": "Claudia hat von ihrem Onkel ein Tierlexikon geschenkt bekommen und Informationen über ihre Lieblingstiere gesammelt (Tabelle: Pferd 1200 kg / 30 Jahre, Katze 4 kg / 15 Jahre, Giraffe 2000 kg / 25 Jahre, Känguru 70 kg / 20 Jahre, Tiger 280 kg / 25 Jahre).",
+          "has_diagram": true,
+          "skill_tags": [
+            "saeulendiagramm-zeichnen",
+            "daten-darstellen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Die Tabelle zeigt, wie alt die einzelnen Tierarten werden können. Stelle die Lebenserwartung der Tiere in einem Säulendiagramm dar.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Kann man das Gewicht der Tiere ebenfalls übersichtlich in einem Säulendiagramm darstellen? Begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wann sollte man die Daten in einer Tabelle, wann in einem Diagramm darstellen?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 10,
+          "image": "IMG_1833.HEIC",
+          "prompt": "Bei der Wahl zum Klassensprecher werden die Stimmen gezählt. Wer mehr als die Hälfte aller Stimmen erhält, ist gewählt. In der Klasse 5c ergab sich die nebenstehende Stimmenverteilung (Sabine: 14, Matthias: 8, Ismael: 6).",
+          "has_diagram": true,
+          "skill_tags": [
+            "strichliste",
+            "daten-auswerten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie viele Stimmen erhielt jeder Bewerber?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele Schüler haben ihre Stimme abgegeben?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wurde Sabine zur Klassensprecherin gewählt?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-stolper-9",
+          "number": "9",
+          "tier": "stolperstelle",
+          "page": 10,
+          "image": "IMG_1833.HEIC",
+          "prompt": "Stolperstelle: In Teilen Australiens gibt es nur zwei Jahreszeiten: Die Trockenzeit von Mai bis Oktober und die Regenzeit von November bis April. Als Hausaufgabe sollten die Schüler die Regenmenge während der Regenzeit in der Stadt Brisbane an der Ostküste Australiens in einem Säulendiagramm darstellen. So sah Pedros Diagramm aus (Hochachse beginnt bei 70 statt 0; Tabelle: Nov. 90, Dez. 140, Jan. 150, Feb. 145, Mär. 135, Apr. 90 in mm).",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagramm-fehler-erkennen",
+            "skala"
+          ],
+          "trap_note": "Klassische Diagramm-Falle: Abgeschnittene Hochachse (beginnt bei 70 statt 0) verzerrt das Verhältnis der Säulenhöhen.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Vergleiche das Diagramm und die Tabelle. Hat Pedro richtig gezeichnet?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Als Pedro die Hausaufgabe seiner Klasse vorstellt, behauptet er: „Man sieht: Im Januar regnet es ungefähr vier Mal so viel wie im November oder im April.“ Ist Pedros Behauptung richtig? Nimm Stellung und begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 11,
+          "image": "IMG_1834.HEIC",
+          "prompt": "Balkendiagramm: Ein Diagramm, in dem die Säulen waagerecht dargestellt werden, heißt Balkendiagramm. In folgendem Balkendiagramm ist die Anzahl der Schüler der fünften Klassen des Mariengymnasiums dargestellt (5a, 5b, 5c, 5d).",
+          "has_diagram": true,
+          "skill_tags": [
+            "balkendiagramm",
+            "diagramm-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie vielen Schülern entspricht ein ausgefülltes Kästchen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele Schüler sind in jeder Klasse?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Zeichne für eure Klasse und die Parallelklassen ein passendes Balkendiagramm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.1-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 11,
+          "image": "IMG_1834.HEIC",
+          "prompt": "Führe in deiner Klasse eine eigene Umfrage durch. Erstelle dazu jeweils eine Strichliste, eine Tabelle und ein Diagramm. Hier sind einige Anregungen für deine Frage: Wie alt bist du? Was ist dein Lieblingsfach? Wie viele Geschwister hast du? Wie groß bist du? – Kleiner als 120 cm, 120 bis 129 cm, 130 bis 139 cm, 140 bis 149 cm oder 150 cm oder größer? Wie lange dauert dein Schulweg? – Weniger als 10 Minuten, 10 bis 19 Minuten, 20 bis 29 Minuten, 30 Minuten oder länger?",
+          "has_diagram": false,
+          "skill_tags": [
+            "umfrage",
+            "strichliste",
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.1-ausblick-12",
+          "number": "12",
+          "tier": "ausblick",
+          "page": 11,
+          "image": "IMG_1834.HEIC",
+          "prompt": "Ausblick: Die TNS-Emnid Medien- und Sozialforschung ist eines der größten Meinungsforschungsinstitute in Deutschland. In einer aktuellen Umfrage wurden 1000 Jugendliche im Alter von 10 bis 18 Jahren nach ihrem täglichen Medienkonsum befragt. Das Diagramm zeigt die Ergebnisse (Jungen und Mädchen: Handy, Computer, TV, Radio, Zeitschriften, Bücher in Minuten).",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagramm-ablesen",
+            "daten-vergleichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Erstelle eine Tabelle für Jungen und Mädchen, in die du die ungefähren Minutenangaben aus dem Diagramm einträgst.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Stimmt die Behauptung, dass Jungen viel mehr Zeit mit neuen Medien (Handy und Computer) verbringen als Mädchen? Begründe deine Antwort.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Wie viel Zeit verbringst du mit den oben genannten Medien am Tag? Schätze die Zeitangaben in Minuten und zeichne ein eigenes Säulendiagramm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.1-streifzug",
+      "title": "Streifzug: Befragungen planen, durchführen und auswerten",
+      "pages": "12",
+      "images": [
+        "IMG_1835.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Fünf Schritte einer Befragung",
+          "summary": "Eine gute Befragung teilt sich in fünf Schritte auf: 1. Planen (Fragen ausformulieren, Fragebogen erstellen, Ort und Personen festlegen), 2. Durchführen, 3. Auswerten (Strichlisten und Häufigkeitstabellen), 4. Darstellen (Diagramme), 5. Folgern (Schlussfolgerungen ziehen).",
+          "terms": [
+            "Planen",
+            "Durchführen",
+            "Auswerten",
+            "Darstellen",
+            "Folgern"
+          ]
+        }
+      ],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "1.1-streifzug-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 12,
+          "image": "IMG_1835.HEIC",
+          "prompt": "Führe eine Umfrage zum Thema „Interessen deiner Mitschüler“ durch.",
+          "has_diagram": false,
+          "skill_tags": [
+            "umfrage",
+            "fragebogen",
+            "daten-auswerten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Überlege dir, welche Themen du selbst interessant findest. Zu bestimmten Fragen kannst du auch Antwortmöglichkeiten vorgeben, zum Beispiel bei Freizeitsport pro Woche die Antworten „weniger als 1 Stunde“, „1 bis 3 Stunden“ und „mehr als 3 Stunden“. Wähle drei verschiedene Themen für deine Umfrage.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Entwirf einen Umfragebogen und befrage damit deine Mitschüler.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Fasse die Antworten mithilfe von Strichlisten und Häufigkeitstabellen zusammen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "d",
+              "prompt": "Zeichne für die Daten passende Diagramme und stelle deine Ergebnisse auf einem DIN-A4-Blatt zusammen.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "e",
+              "prompt": "Überlege dir, welche Fragen du bei einer weiteren Umfrage stellen würdest, um noch genauere Informationen zu erhalten.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.2",
+      "title": "Natürliche Zahlen – große Zahlen",
+      "pages": "13-15",
+      "images": [
+        "IMG_1836.HEIC",
+        "IMG_1837.HEIC",
+        "IMG_1838.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Natürliche Zahlen",
+          "summary": "Zum Zählen nimmt man die natürlichen Zahlen 0, 1, 2, 3, ... (kurz ℕ).",
+          "terms": [
+            "natürliche Zahlen",
+            "ℕ",
+            "Vorgänger",
+            "Nachfolger"
+          ]
+        },
+        {
+          "title": "Stellenwerttafel",
+          "summary": "Natürliche Zahlen werden mit den Ziffern 0, 1, 2, 3, 4, 5, 6, 7, 8 und 9 geschrieben. Der Wert einer Stelle ist immer das Zehnfache der vorhergehenden Stelle (Zehnersystem). Stellen von rechts nach links: Einer, Zehner, Hunderter, Tausender, 10 Tausender, 100 Tausender, Millionen, 10 Millionen, 100 Millionen, Milliarden, 10 Milliarden, 100 Milliarden, Billionen, 10 Billionen, 100 Billionen. Zum Lesen großer Zahlen teilt man sie von rechts nach links in Dreierpäckchen ein.",
+          "terms": [
+            "Ziffer",
+            "Zehnersystem",
+            "Stellenwerttafel",
+            "Dreierpäckchen"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Trage die Zahlen in eine Stellenwerttafel ein und lies sie laut vor: 23 432 411, 235 731, 567 345 und 236 911.",
+          "solution": "Trage bei jeder Zahl zuerst die Einer (E), dann die Zehner (Z), die Hunderter (H)... ein. Lies dann laut in „Dreierpäckchen“: 23 Millionen 432 Tausend 411; 235 Tausend 731; 567 Tausend 345; 236 Tausend 911."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Ordne die Zahlen nach ihrer Größe: 23 432 411, 235 731, 567 345 und 236 911.",
+          "solution": "23 432 411 ist die größte Zahl, da diese Zahl die meisten Stellen hat. Bei Zahlen mit gleich vielen Stellen vergleichst du stellenweise von links nach rechts. Ergebnis: 23 432 411 > 567 345 > 236 911 > 235 731."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.2-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 14,
+          "image": "IMG_1837.HEIC",
+          "prompt": "Trage die Zahlen in eine Stellenwerttafel ein und lies sie laut vor.",
+          "has_diagram": false,
+          "skill_tags": [
+            "stellenwerttafel",
+            "grosse-zahlen-lesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "2345", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "23 902", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "93 986", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "200 700", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "1 923 000", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "73 001 002", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "387 248 292", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "18 723 897 402", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 14,
+          "image": "IMG_1837.HEIC",
+          "prompt": "Schreibe die Zahl in „Dreierpäckchen“ und lies sie laut vor.",
+          "has_diagram": false,
+          "skill_tags": [
+            "dreierpaeckchen",
+            "grosse-zahlen-lesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "82054", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "504500431", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "94078540025", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "295405899003", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 14,
+          "image": "IMG_1837.HEIC",
+          "prompt": "Überlege, wie viele Ziffern die Zahl hat. Schreibe die Zahl dann mit Ziffern.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlwort-in-ziffern",
+            "stellenwert"
+          ],
+          "trap_note": "Hinweis zu 3: Insgesamt sind es 53 Ziffern.",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "85 Tausend", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "57 Millionen", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "11 Milliarden", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "3 Millionen 714 Tausend", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "152 Milliarden 10 Millionen", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "1 Milliarde 3 Tausend", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 14,
+          "image": "IMG_1837.HEIC",
+          "prompt": "Gib Vorgänger und Nachfolger der Zahl an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "vorgaenger",
+            "nachfolger"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "33", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "342", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "2334", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "10 000", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "99 999", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "521 099", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 14,
+          "image": "IMG_1837.HEIC",
+          "prompt": "Statt „5 ist größer als 3“ kannst du auch „5 > 3“ schreiben. Statt „3 ist kleiner als 5“ kannst du auch „3 < 5“ schreiben. Setze für □ die Zeichen < oder > ein.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-vergleichen",
+            "relationszeichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "14 □ 27", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "57 □ 23", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "98 □ 89", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "512 □ 453", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 14,
+          "image": "IMG_1837.HEIC",
+          "prompt": "Setze zwischen die Zahlen das richtige Zeichen < oder > ein.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-vergleichen",
+            "relationszeichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "8 251 □ 8 152", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "13 581 □ 13 858", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "25 987 □ 25 897", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "248 972 □ 2 243 487", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "330 200 □ 34 900", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "10 000 000 □ 9 999 999", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Vergleiche die Zahlen. Begründe deine Wahl.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-vergleichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "234 und 512", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "2345 und 1234", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "4893 und 1893", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "12 344 234 und 12 398 123", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "47 289 987 012 und 87 234 692", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "3 284 762 341 233 und 100 000 000 000 000", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Mit Größer- oder Kleinerzeichen lassen sich auch mehrere Zahlen vergleichen. Beispiel: 1 < 2 < 3 < 4 oder 4 > 3 > 2 > 1. Ordne die Zahlen der Größe nach. Überlege dir, mit welcher Zahl du anfängst.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-ordnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "13, 3, 40, 36, 24", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "625, 135, 745, 243, 540", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "6001, 6006, 6500, 6606, 6000", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "35 732, 36 732, 35 351, 35 731, 35 761", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.2-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Stellenwerte, Zahlwörter und Ordnen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "stellenwert",
+            "zahlwort-in-ziffern",
+            "zahlen-ordnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welchen Wert hat die Ziffer 5, wenn sie an der 3. oder 7. oder 9. Stelle einer Zahl steht?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schreibe als Zahl: vierzehn Millionen achthunderttausendelf, drei Milliarden zwölftausenddreihundertacht und siebenundsechzig Millionen vierundachtzigtausend",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Ordne die Zahlen 7428, 4857, 7425 und 5428 der Größe nach.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.2-stolper-10",
+          "number": "10",
+          "tier": "stolperstelle",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Stolperstelle: Prüfe ob die Lösungen richtig sind. Korrigiere alle Fehler.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlwort-in-ziffern",
+            "zahlen-ordnen",
+            "fehleranalyse"
+          ],
+          "trap_note": "Zahlendreher bei Zahlwörtern (fünfundsechzig = 65, nicht 56) und falsches Relationszeichen (< statt >).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Schreibe dreihundertfünfundsechzig als Zahl. Lösung: 356",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Ordne 2060, 2065, 2006 und 2050 der Größe nach. Lösung: 2065 > 2060 > 2006 < 2050",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.2-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Unser Sonnensystem besteht neben der Sonne aus acht Planeten (Merkur, Venus, Erde, Mars, Jupiter, Saturn, Uranus, Neptun). Auf den Kärtchen findest du die mittlere Entfernung der Planeten zur Sonne in Millionen Kilometern (60, 4496, 778, 228, 108, 2896, 150, 1427). Ordne jedem Planeten die richtige Entfernung zu.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlen-ordnen",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.2-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Hanna sagt: „Ich bin 2004 geboren. Wenn ich den Vorgänger und den Nachfolger einer natürlichen Zahl zusammenzähle, so erhalte ich mein Geburtsjahr. Wäre ich ein Jahr später geboren, so könnte ich keine natürliche Zahl finden, deren Vorgänger und Nachfolger zusammengezählt 2005 ergeben.“",
+          "has_diagram": false,
+          "skill_tags": [
+            "vorgaenger",
+            "nachfolger",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Erkläre, warum auf diese Weise nicht die Zahl 2005 entstehen kann.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Warum ist das so?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.2-ausblick-13",
+          "number": "13",
+          "tier": "ausblick",
+          "page": 15,
+          "image": "IMG_1838.HEIC",
+          "prompt": "Ausblick: Welche Zahl erfüllt alle Bedingungen? 1. Sie hat 9 Ziffern. 2. Die Summe der einzelnen Ziffern ist 45. 3. Die Zahl ist kleiner als 200 000 000. 4. Der Nachfolger einer Ziffer steht immer rechts neben dieser Ziffer.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenraetsel",
+            "stellenwert"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "1.3",
+      "title": "Römische Zahlen",
+      "pages": "16-17",
+      "images": [
+        "IMG_1839.HEIC",
+        "IMG_1840.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Römische Zahlen lesen",
+          "summary": "Zahlzeichen: I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000. 1. Die Werte der einzelnen Zahlzeichen werden addiert. 2. Steht ein kleineres Zahlzeichen vor einem größeren Zahlzeichen, dann wird subtrahiert.",
+          "terms": [
+            "Additionssystem",
+            "I",
+            "V",
+            "X",
+            "L",
+            "C",
+            "D",
+            "M"
+          ]
+        },
+        {
+          "title": "Römische Zahlen schreiben",
+          "summary": "1. Die Zeichen I, X, C und M stehen höchstens dreimal hintereinander. 2. V, L und D dürfen nur einmal verwendet werden. 3. V, L und D dürfen nicht vor einem höheren Zeichen stehen. 4. Von einem Zahlzeichen darf man nur das nächstkleinere der Zeichen I, X oder C subtrahieren.",
+          "terms": [
+            "Subtraktionsregel"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Schreibe im Zehnersystem: a) VIII, b) XXVI, c) IX, d) XCIV.",
+          "solution": "a) VIII = V + I + I + I = 5 + 1 + 1 + 1 = 8; b) XXVI = X + X + V + I = 10 + 10 + 5 + 1 = 26; c) IX = X - I = 10 - 1 = 9; d) XCIV = C - X + V - I = 100 - 10 + 5 - 1 = 94."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Schreibe als römische Zahl: a) 38, b) 91.",
+          "solution": "a) 38 = 10 + 10 + 10 + 5 + 1 + 1 + 1 = XXXVIII; b) 91 = 90 + 1 = XCI."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.3-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 16,
+          "image": "IMG_1839.HEIC",
+          "prompt": "Schreibe im Zehnersystem.",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-lesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "V", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "VI", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "XI", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "IV", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "CX", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "MC", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "DLV", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "XVIII", "answer": "" },
+            { "label": "i", "prompt": "", "expression": "IX", "answer": "" },
+            { "label": "j", "prompt": "", "expression": "XIV", "answer": "" },
+            { "label": "k", "prompt": "", "expression": "XLIV", "answer": "" },
+            { "label": "l", "prompt": "", "expression": "CDLXX", "answer": "" },
+            { "label": "m", "prompt": "", "expression": "DXLIX", "answer": "" },
+            { "label": "n", "prompt": "", "expression": "MMCXCVII", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Schreibe als römische Zahl.",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-schreiben"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "2", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "7", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "10", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "12", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "36", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "151", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "1520", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "9", "answer": "" },
+            { "label": "i", "prompt": "", "expression": "14", "answer": "" },
+            { "label": "j", "prompt": "", "expression": "140", "answer": "" },
+            { "label": "k", "prompt": "", "expression": "405", "answer": "" },
+            { "label": "l", "prompt": "", "expression": "549", "answer": "" },
+            { "label": "m", "prompt": "", "expression": "2945", "answer": "" },
+            { "label": "n", "prompt": "", "expression": "3999", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Tafel: THOMAS MANN MDCCCLXXV – MCMLV; KATIA MANN MDCCCLXXXIII – MCMLXXX.",
+          "has_diagram": true,
+          "skill_tags": [
+            "roemische-zahlen-lesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Schreibe das Geburts- und Todesjahr von Thomas Mann in unserem Stellenwertsystem.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wann wurde Katia Mann geboren und wann starb sie?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-weiter-4",
+          "number": "4",
+          "tier": "weiterfuehrend",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Bei den Römern waren Würfelspiele sehr beliebt. In einem Spiel würfelte man mit sechs Würfeln und bildete die Summe aller Augen (Spieler 1: III + V + IV + VI + VI + V; Spieler 2: VI + I + I + II + I + III; Spieler 3: VI + I + III + V + IV + VI).",
+          "has_diagram": true,
+          "skill_tags": [
+            "roemische-zahlen-schreiben",
+            "addition"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Stelle die Ergebnisse der einzelnen Spieler als römische Zahlen dar.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wer hat in dem abgebildeten Spiel gewonnen?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Schreibe die Zahlen im Zehnersystem.",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-lesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "VI", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "XVIII", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "XIX", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "CLXIV", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "MCMIII", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "MDCCCLIX", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Regeln der römischen Schreibweise anwenden:",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-schreiben",
+            "fehleranalyse"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Erkennst du, welche römische Zahl Julian schreiben wollte? XXXXVIIII. Wie schreibt man die Zahl korrekt in römischer Schreibweise?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schreibe 14 und 99 mit römischen Zahlzeichen. Erkläre die Regeln, die du verwendet hast.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Jahreszahlen zuordnen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-lesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welches Datum passt zu welchem Ereignis? (MI, DCCC, MCMXLV, MCMLXI) – Ende des Zweiten Weltkriegs / Wikinger betreten amerikanisches Festland / Erster Mensch im Weltall / Karl der Große wird gekrönt.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Erstellt eigene Karten mit römischen Jahresangaben und Ereignissen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-stolper-8",
+          "number": "8",
+          "tier": "stolperstelle",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Stolperstelle: Jannik und Katharina versuchen die Jahreszahl MDCLXIX zu übersetzen. Sie erhalten dabei unterschiedliche Ergebnisse. Wo liegt der Fehler? Begründe.\nJannik: MDCLXIX = M + D + C + L + X + I + X = 1000 + 500 + 100 + 50 + 10 + 1 + 10 = 1671\nKatharina: MDCLXIX = MD + C + L + X + IX = 1500 + 100 + 50 + 10 + 9 = 1669",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-lesen",
+            "fehleranalyse"
+          ],
+          "trap_note": "Subtraktionsregel übersehen: IX steht für 10 - 1 = 9, nicht 1 + 10 = 11.",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.3-ausblick-9",
+          "number": "9",
+          "tier": "ausblick",
+          "page": 17,
+          "image": "IMG_1840.HEIC",
+          "prompt": "Ausblick: Cäsar eroberte Gallien mit etwa 60 000 Legionären. Kann man diese Zahl mit römischen Zahlzeichen aufschreiben?",
+          "has_diagram": false,
+          "skill_tags": [
+            "roemische-zahlen-schreiben"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Ermittle die größte Zahl, die man mit den Zahlzeichen I, V, X, L, C, D, M schreiben kann.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Erfinde ein Zeichen für 5000. Wie groß ist nun die größte Zahl?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Welche Zeichen musst du noch erfinden, um die Größe von Cäsars Heer anzugeben?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.3-streifzug",
+      "title": "Streifzug: Zahlen im Zweiersystem",
+      "pages": "18-19",
+      "images": [
+        "IMG_1841.HEIC",
+        "IMG_1842.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Stellenwerttafel des Zweiersystems",
+          "summary": "Das Zweiersystem (Dualsystem/Binärsystem) ist ein Stellenwertsystem mit den Ziffern 0 und 1. Stellenwerte von rechts nach links: Einer, Zweier, Vierer, Achter, 16er, 32er, ... (jeweils · 2). Man schreibt z. B. (101)₂ und liest „eins null eins im Zweiersystem“.",
+          "terms": [
+            "Zweiersystem",
+            "Dualsystem",
+            "Binärsystem",
+            "Dezimalsystem"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Schreibe die Zahl (1011)₂ in unserem Zehnersystem.",
+          "solution": "(1011)₂ = 1 · 8 + 0 · 4 + 1 · 2 + 1 · 1 = 8 + 2 + 1 = 11."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Schreibe die Zahl 58 im Zweiersystem.",
+          "solution": "58 = 32 + 16 + 8 + 2 -> 58 = (111010)₂."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.3-streifzug-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Schreibe die Zahl in unserem Zehnersystem.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "umwandeln"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "(110)₂", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "(111)₂", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "(1001)₂", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "(10000)₂", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "(10110)₂", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "(11111)₂", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "(101010)₂", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "(10110111)₂", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Schreibe die Zahl im Zweiersystem.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "umwandeln"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "5", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "6", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "21", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "64", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "33", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "68", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "100", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "177", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Welche der beiden Zahlen ist größer? Setze für ■ das richtige Zeichen < oder > ein.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "zahlen-vergleichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "(111)₂ ■ (1000)₂", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "(110000)₂ ■ (101101)₂", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "(100101)₂ ■ (100101)₁₀", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "(10101010)₂ ■ (101)₁₀", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Schreibe jeweils den Vorgänger und den Nachfolger im Zweiersystem auf.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "vorgaenger",
+            "nachfolger"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "(110)₂", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "(1000)₂", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "(1111)₂", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "(10111)₂", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Ordne die Zahlen (1110)₂, (10001)₂, (1010)₂, (11000)₂ und (10101)₂ der Größe nach. Rechne danach ins Zehnersystem um und überprüfe damit dein Ergebnis.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "zahlen-ordnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.3-streifzug-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Stellenzahl und Ziffernkombinationen im Zweiersystem:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welches ist die größte 4-, 5- und 6-stellige Zahl, die man im Zweiersystem aufschreiben kann? Notiere die Zahlen und wandle sie anschließend ins Zehnersystem um.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie viele Stellen hat die Zahl 999 im Zweiersystem?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Bilde eine möglichst große und eine möglichst kleine Zahl aus 4 Einsen und 3 Nullen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Muster im Zweiersystem:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "gerade-ungerade"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Rechne ins Zweiersystem um. Was fällt dabei auf? ① 3, ② 7, ③ 15, ④ 127, ⑤ 5, ⑥ 9, ⑦ 17, ⑧ 65",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Woran erkennt man im Zweiersystem, dass eine Zahl gerade ist? Wann ist sie ungerade?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Stellenverschiebung im Zweiersystem:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "stellenwert"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Wie ändert sich der Wert einer Zahl im Zweiersystem, wenn man hinten eine 0 anhängt?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Enya behauptet: „Wenn man vorn eine Eins anhängt, wird die Zahl mehr als doppelt so groß.“ Stimmt das? Erkläre.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Entscheide, ob Anastasia und Jonas recht haben. Begründe.\nAnastasia: „Im Zweiersystem ist diejenige Zahl die größere, die mehr Einsen hat.“\nJonas: „Eine Zahl hat im Zweiersystem stets mehr Stellen als im Zehnersystem.“",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.3-streifzug-basis-10",
+          "number": "10",
+          "tier": "basis",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Zum Abwiegen mit einer Balkenwaage stehen Gewichte zu 1 g, 2 g, 4 g, 8 g, 16 g, 32 g, 64 g und 128 g zur Verfügung.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zweiersystem",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Welche Gewichte benötigt man, um einen 70 g schweren Gegenstand zu wiegen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wie schwer ist der leichteste Gegenstand, bei dem man 5 Gewichte benötigt?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.3-streifzug-forsch-11",
+          "number": "11",
+          "tier": "forschungsauftrag",
+          "page": 19,
+          "image": "IMG_1842.HEIC",
+          "prompt": "Forschungsauftrag: Das 16er-System (Hexadezimalsystem) hat 16 Ziffern. Dafür benötigt man außer 0 bis 9 noch sechs weitere Ziffern (A = 10, B = 11, ..., F = 15). Beispiel: Die Zahl (2B8)₁₆ bedeutet 2 · 256 + 11 · 16 + 8 · 1 = 696.",
+          "has_diagram": false,
+          "skill_tags": [
+            "hexadezimalsystem",
+            "umwandeln"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Schreibe die Zahlen 10, 20, 30, 100, 200, 255, 256 und 400 im Hexadezimalsystem.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schreibe die Zahlen (100)₂, (10000)₂, (101010)₂, (100100100)₂ im Hexadezimalsystem.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.4",
+      "title": "Runden",
+      "pages": "20-21",
+      "images": [
+        "IMG_1843.HEIC",
+        "IMG_1844.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Vereinbarung zum Runden natürlicher Zahlen",
+          "summary": "Wähle zunächst die Rundungsstelle. Abrunden: Folgt nach der Rundungsstelle eine 0, 1, 2, 3 oder 4, wird abgerundet. Aufrunden: Folgt nach der Rundungsstelle eine 5, 6, 7, 8 oder 9, so wird aufgerundet. Ziffern hinter der Rundungsstelle werden durch Nullen ersetzt.",
+          "terms": [
+            "Rundungsstelle",
+            "Abrunden",
+            "Aufrunden",
+            "≈"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Runde die Zahl: a) 35 auf Zehner, b) 1835 auf Hunderter, c) 79 835 auf Tausender.",
+          "solution": "a) Die Rundungsstelle ist die 3, rechts daneben steht 5 -> 35 ≈ 40. b) Die Rundungsstelle ist die 8, rechts daneben steht 3 -> 1835 ≈ 1800. c) Die Rundungsstelle ist die 9, rechts daneben steht 8 -> 79 835 ≈ 80 000."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.4-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 20,
+          "image": "IMG_1843.HEIC",
+          "prompt": "Runde die Zahlen auf die vorgegebene Rundungsstelle.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Zehner", "expression": "86; 131; 648", "answer": "" },
+            { "label": "b", "prompt": "Hunderter", "expression": "460; 7549; 7956", "answer": "" },
+            { "label": "c", "prompt": "Tausender", "expression": "8 359; 67 498; 89 528", "answer": "" },
+            { "label": "d", "prompt": "Zehntausender", "expression": "84 931; 625 129; 996 732", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.4-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 20,
+          "image": "IMG_1843.HEIC",
+          "prompt": "Runde 75 845 auf Zehner, Hunderter, Tausender und Zehntausender.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.4-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 20,
+          "image": "IMG_1843.HEIC",
+          "prompt": "Zoés Schulweg wird in einem Routenplaner mit 789 Metern angegeben. Gib die Entfernung gerundet an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.4-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Runde die Zahlen, bei denen es sinnvoll ist. Begründe deine Entscheidung.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sinnvoll-runden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Lenas Telefonnummer lautet 865214.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Das Konzert hatte 13 589 Besucher.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Nils wohnt in der Goethestraße 198.", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Darmstadt hat 149 743 Einwohner.", "expression": "", "answer": "" },
+            { "label": "e", "prompt": "Gib weitere Beispiele an, bei denen es sinnvoll oder nicht sinnvoll ist, zu runden.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.4-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Runden und Ausgangszahlen bestimmen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Runde 35 634, 20 471, 187 456 und 859 328 auf Zehner, Hunderter, Tausender und Zehntausender.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Eine Zahl wurde auf volle Zehner gerundet und lautet nun 240. Gib drei mögliche Ausgangszahlen an.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.4-stolper-6",
+          "number": "6",
+          "tier": "stolperstelle",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Stolperstelle: Paul hat die folgenden Aufgaben bearbeitet. Prüfe, ob seine Lösungen richtig sind. Korrigiere alle Fehler.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "fehleranalyse"
+          ],
+          "trap_note": "Zwei häufige Rundungsfehler: a) Falsche Rundungsstelle bzw. nicht aufrunden mit Übertrag (1995 auf Z ≈ 2000; 129 950 auf H ≈ 130 000); b) Schrittweises Runden (erst auf Z, dann auf H) statt direkt auf die geforderte Stelle (3549 auf H ≈ 3500, nicht 3600).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Runde die Zahl 1995 auf Zehner und die Zahl 129 950 auf Hunderter. Lösung: 1995 ≈ 1000; 129 950 ≈ 129 000",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Runde die Zahl 3549 auf volle Hunderter. Lösung: 1. Schritt: 3549 ≈ 3550; 2. Schritt: 3550 ≈ 3600. Also ist 3549 ≈ 3600.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.4-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Herr Müller möchte sein Bad renovieren. Dazu braucht er 1440 neue Fliesen und 62 ℓ Wandfarbe. Er rundet und kauft 1400 Fliesen sowie 60 ℓ Farbe. Begründe, warum Herr Müller nicht sinnvoll rechnet. Überlege dir, wie du besser rechnen kannst.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.4-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Rundungsfehler: Der Rundungsfehler bezeichnet den Unterschied zur Ausgangszahl nachdem man gerundet hat. Runde die Zahlen auf Hunderter und auf Zehner. Gib bei jeder Rundung den Rundungsfehler an. Beispiel: Die Zahl 532 wird auf 500 abgerundet (Rundungsfehler 32). Die Zahl 884 wird auf 900 aufgerundet (Rundungsfehler 16).",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "rundungsfehler"
+          ],
+          "trap_note": "Hinweis zu 8 (Selbstkontrolle in der Birne): Rundungsfehler 1, 18, 2, 4, 28, 2, 49, 48, 6, 44, 2, 4.",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "52", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "349", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "4918", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "294", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "756", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "972", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.4-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Julian hat einige Zahlen gerundet und den Rundungsfehler angegeben. Auf welche Stelle wurde gerundet? Was kann man über die Zahl sagen, die gerundet wurde? (Tabelle: a) 50 / Fehler 4; b) 110 / Fehler 2; c) 1200 / Fehler 17; d) 3400 / Fehler 41)",
+          "has_diagram": true,
+          "skill_tags": [
+            "runden",
+            "rundungsfehler"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "gerundete Zahl: 50, Rundungsfehler: 4", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "gerundete Zahl: 110, Rundungsfehler: 2", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "gerundete Zahl: 1200, Rundungsfehler: 17", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "gerundete Zahl: 3400, Rundungsfehler: 41", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.4-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Schülerzahl gerundet:",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Die Schülerzahl einer Schule ist gerundet auf Zehner 680 Schüler. Wie viele Schüler sind es demnach mindestens? Wie viele Schüler sind es höchstens?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Wenn man die Schülerzahl auf Hunderter rundet, so sind es 700 Schüler. Wie viele Schüler sind es jetzt mindestens? Wie viele Schüler sind es jetzt höchstens?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.4-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Mila und ihre Mutter gehen einkaufen. Mila hat 50 € dabei. Sie kauft sich neue Jeans für rund 40 € und ein T-Shirt für rund 20 €. Wie ist das möglich?",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.4-ausblick-12",
+          "number": "12",
+          "tier": "ausblick",
+          "page": 21,
+          "image": "IMG_1844.HEIC",
+          "prompt": "Ausblick: Die beiden Zahlen sind gerundet. Zwischen welchen Zahlen liegt die Summe der zugehörigen genauen Zahlen?",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "intervall"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "320 und 140 (gerundet auf Z)", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "1500 und 2700 (gerundet auf H)", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "46 000 und 58 000 (gerundet auf T)", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "5300 (auf H) und 12 000 (auf T)", "answer": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.5",
+      "title": "Zahlenstrahl",
+      "pages": "22-24",
+      "images": [
+        "IMG_1845.HEIC",
+        "IMG_1846.HEIC",
+        "IMG_1847.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Zahlenstrahl",
+          "summary": "Die natürlichen Zahlen kann man am Zahlenstrahl als Punkte darstellen. Der Zahlenstrahl beginnt mit der Zahl Null. Er hat kein Ende, da die Folge der natürlichen Zahlen nicht abbricht. Der Abstand zwischen zwei benachbarten Punkten ist immer gleich groß. Je weiter rechts die Zahl auf dem Zahlenstrahl ist, desto größer ist sie.",
+          "terms": [
+            "Zahlenstrahl",
+            "Skala",
+            "Einheit"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Zeichne einen Zahlenstrahl und markiere die Zahlen: a) 1, 3, 6, 9; b) 5, 20, 25, 40; c) 20, 50, 140, 170.",
+          "solution": "a) Wähle 2 Kästchen = 1 Einheit. b) Wähle 2 Kästchen = 5 Einheiten. c) Bei Zahlen über 100 wähle für 2 Kästchen mindestens 10 oder 20 Einheiten (hier 2 Kästchen = 20 Einheiten)."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.5-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Auf dem Zahlenstrahl sind einige Zahlen markiert. Wie lauten diese Zahlen?",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Zahlenstrahl 0 bis 100 in 10er-Schritten (markiert bei 60, 70, 80, 110, 125)", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Zahlenstrahl 0 bis 50 in 10er-Schritten (markiert bei 22, 28, 35, 46)", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Ersetze die Buchstaben an den Zahlenstrahlen durch die entsprechenden Zahlen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-ablesen"
+          ],
+          "trap_note": "Hinweis zu 2b: Die Summe der Zahlen ist 540.",
+          "subtasks": [
+            { "label": "a", "prompt": "Buchstaben A bis G am Zahlenstrahl (0, A, 2, ..., B, C, D, E, F, G)", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Buchstaben A bis E am Zahlenstrahl (0, A, B, 100, C, D, E)", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Zeichne jeweils einen Zahlenstrahl mit der Einteilung 1 Kästchen = 1 Einheit. Markiere die Zahlen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "1, 5, 8, 11, 15", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "3, 7, 12, 14, 18", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "0, 2, 4, 8, 16", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Zeichne jeweils einen Zahlenstrahl und markiere die Zahlen. Wähle für 2 Kästchen so viele Einheiten, dass der Zahlenstrahl gut in dein Heft passt.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "2, 5, 8, 12", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "10, 15, 30, 50, 65", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "30, 60, 80, 150", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Hier sind Ausschnitte eines Zahlenstrahls abgebildet. Ersetze die Buchstaben durch die entsprechenden Zahlen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Ausschnitt 200 bis 300+ (A, B, C, D, E, F)", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Ausschnitt um 500 bis 600+ (A, B, C, D, E, F)", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Ausschnitt 50 bis 80+ (A, B, C, D, E, F)", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Felix möchte die Zahlen 10, 20, 30, ... 120 am Zahlenstrahl darstellen. Wie lang sollte er den Zahlenstrahl zeichnen, damit er gut in das Heft passt? Zeichne einen solchen Zahlenstrahl in dein Heft.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.5-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 23,
+          "image": "IMG_1846.HEIC",
+          "prompt": "Zeichne einen geeigneten Zahlenstrahl, auf dem die folgenden Zahlen genau eingetragen werden können:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "100, 50, 150, 25, 125 und 75", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "40, 80, 120, 160, 200 und 240", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 24,
+          "image": "IMG_1847.HEIC",
+          "prompt": "Ausschnitt eines Zahlenstrahls zeichnen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Zeichne den Ausschnitt eines Zahlenstrahls von 200 bis 500 mit 2 Kästchen = 20 Einheiten. Markiere die Zahlen: 220, 360, 380, 400, 440",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne den Ausschnitt eines Zahlenstrahls mit einer geeigneten Einteilung. Markiere dann die Zahlen: 7500, 8000, 9000, 9500, 10 500",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.5-stolper-9",
+          "number": "9",
+          "tier": "stolperstelle",
+          "page": 24,
+          "image": "IMG_1847.HEIC",
+          "prompt": "Stolperstelle: Fehler am Zahlenstrahl erkennen und korrigieren.",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen",
+            "fehleranalyse"
+          ],
+          "trap_note": "Ungleiche Abstände am Zahlenstrahl (bei Paul ist 2 Kästchen = 2 Einheiten nicht durchgehalten; bei Monika sind die Abstände zwischen 500, 520, 530, 540 nicht gleichmäßig).",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Paul soll einen Zahlenstrahl zeichnen. Er hat eine Einteilung von 2 Kästchen = 2 Einheiten gewählt und einige Zahlen markiert (0, 6, 10, 19, 20). Korrigiere seinen Fehler.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Monika hat den Ausschnitt eines Zahlenstrahls gezeichnet, auf dem Zahlen zwischen 500 und 520 genau markiert werden sollen (Abstände 500, 520, 530, 540 jeweils 2 Kästchen). Welchen Fehler hat sie begangen? Was kann man hier besser machen? Zeichne einen geeigneten Ausschnitt des Zahlenstrahls.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.5-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 24,
+          "image": "IMG_1847.HEIC",
+          "prompt": "Gesucht sind zwei Zahlen, die sich um 8 unterscheiden. Auf einem Zahlenstrahl liegen sie beide gleich weit von der Zahl 12 entfernt. Bestimme die beiden Zahlen. Zeichne dazu einen geeigneten Zahlenstrahl.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen",
+            "zahlenraetsel"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.5-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 24,
+          "image": "IMG_1847.HEIC",
+          "prompt": "Zahlen zwischen zwei Grenzen am Zahlenstrahl:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen",
+            "zahlen-vergleichen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Gesucht sind alle natürlichen Zahlen, die auf dem Zahlenstrahl links von 60 und rechts von 55 liegen. Zeichne dazu einen geeigneten Ausschnitt des Zahlenstrahls.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Gesucht sind alle natürlichen Zahlen, die größer sind als 250, aber kleiner sind als 260. Zeichne dazu einen geeigneten Ausschnitt des Zahlenstrahls.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.5-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 24,
+          "image": "IMG_1847.HEIC",
+          "prompt": "Welche Zahl liegt genau in der Mitte zwischen den eingetragenen Zahlen?",
+          "has_diagram": true,
+          "skill_tags": [
+            "zahlenstrahl-ablesen",
+            "mitte-bestimmen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Zahlenstrahl mit 12 und 22", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Zahlenstrahl mit 180 und 360", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.5-ausblick-13",
+          "number": "13",
+          "tier": "ausblick",
+          "page": 24,
+          "image": "IMG_1847.HEIC",
+          "prompt": "Ausblick: Bei jedem Bundesligaspiel werden die Zuschauer gezählt. Die Tabelle zeigt die durchschnittliche Anzahl von Besuchern einiger Vereine in der Spielzeit 2013/2014 (Bayern München 71 000, Borussia Dortmund 80 323, Schalke 04 61 569, Hertha BSC Berlin 51 892, Hamburger SV 51 819, VfB Stuttgart 50 471, Hoffenheim 26 906, SC Freiburg 23 388).",
+          "has_diagram": true,
+          "skill_tags": [
+            "runden",
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Runde die Zuschauerzahlen auf volle Tausender.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Zeichne mit den gerundeten Werten ein geeignetes Säulen- oder Balkendiagramm.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.6",
+      "title": "Größen schätzen",
+      "pages": "25-27",
+      "images": [
+        "IMG_1848.HEIC",
+        "IMG_1849.HEIC",
+        "IMG_1850.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Ausgewählte Größen und ihre Einheiten",
+          "summary": "Eine Größe setzt sich aus Maßzahl und Maßeinheit zusammen (z. B. 100 m). Gebräuchliche Maßeinheiten: Länge: 1 mm (Millimeter), 1 cm (Zentimeter), 1 dm (Dezimeter), 1 m (Meter), 1 km (Kilometer). Gewicht: 1 mg (Milligramm), 1 g (Gramm), 1 kg (Kilogramm), 1 t (Tonne). Zeit: 1 s (Sekunde), 1 min (Minute), 1 h (Stunde), 1 d (Tag). Schätzen gelingt durch Vergleichen mit bekannten Größen.",
+          "terms": [
+            "Maßzahl",
+            "Maßeinheit",
+            "Größe",
+            "Schätzen"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Schätze und begründe deine Schätzung: a) Wie hoch ist eine Getränkedose? b) Wie viel wiegt eine volle Kiste mit 12 1-ℓ-Wasserflaschen? c) Wie schnell ist ein Spitzensportler auf 400 m?",
+          "solution": "a) Etwa eine Handlänge (10 cm bis 20 cm). b) 1 Liter Wasser wiegt etwa 1 kg, 12 Liter also 12 kg plus Kiste und Flaschen, insgesamt zwischen 13 und 15 kg (bei Plastikflaschen, bei Glas noch mehr). c) Weltklassesprinter läuft 100 m unter 10 s, für 400 m mindestens viermal so lang, also etwa 45 s."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.6-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 25,
+          "image": "IMG_1848.HEIC",
+          "prompt": "Schätze und begründe deine Antwort:",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "groessen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Ein Auto wiegt ungefähr 1 t. Wie viel wiegt ein LKW?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Ein Zimmer ist etwa 2,50 m hoch. Wie hoch ist dann ein Haus mit 5 Etagen?",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Um die Zahl 23 laut und verständlich auszusprechen, braucht man ungefähr 1 s. Wie lange brauchst du dann, um von 20 bis 40 zu zählen?",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.6-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 26,
+          "image": "IMG_1849.HEIC",
+          "prompt": "Schätze die Länge der Gegenstände: a) Büroklammer, b) Auto, c) Kreide/Holzstück, d) Kirche.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schaetzen",
+            "laengen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Büroklammer", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Auto", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Kreide", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Kirche", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 26,
+          "image": "IMG_1849.HEIC",
+          "prompt": "Ordne den Gegenständen ein passendes Gewicht zu (Auswahl: 2 mg, 10 g, 2 kg, 500 g, 95 kg, 400 kg, 2 t). Überlege zunächst, in welcher Gewichtseinheit man das Gewicht zweckmäßig angibt.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schaetzen",
+            "gewichte"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Wassermelone", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Fußball", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Pferd", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "2-Euro-Münze", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 26,
+          "image": "IMG_1849.HEIC",
+          "prompt": "Alltagsbeispiele für Größen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "groessen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Nenne Produkte aus dem Supermarkt, die ungefähr 100 g, 250 g, 500 g oder 1 kg schwer sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Gib jeweils Gegenstände an, die 1 cm, 10 cm, 1 m oder 10 m lang sind.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "c",
+              "prompt": "Gib jeweils Ereignisse an, die ungefähr 1 s, 1 min, 1 h oder 2 h lang dauern.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.6-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 26,
+          "image": "IMG_1849.HEIC",
+          "prompt": "Lückengeschichte zu Einheiten:",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-zuordnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Ergänze die Lücken: „Vom Frankfurter Hauptbahnhof waren wir mit der S-Bahn in nur 10 ■ am Frankfurter Flughafen. 2,5 ■ vor dem Abflug erreichten wir das Terminal. Leider mussten wir 35 ■ am Check-In anstehen, weil vor uns 17 ■ anstanden. Als ich meinen Koffer aufs Förderband stellte, zeigte die Anzeige 16,5 ■ an. Unser Flug benötigte für die knapp 9000 ■ nur 10 ■. Unfassbar, dass ein 560 ■ schweres Flugzeug in der Luft bleibt. Nachdem wir ausstiegen fing ich bei 36 ■ direkt an zu schwitzen.“",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schreibe eine eigene Lückengeschichte und lass die Lücken von einem Mitschüler ergänzen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.6-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 26,
+          "image": "IMG_1849.HEIC",
+          "prompt": "Schätze die Länge, das Gewicht oder die Zeitspanne. Begründe deine Schätzung. Prüfe dann durch Messen, Zählen oder Rechnen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Die Breite der Tafel in deiner Klasse.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Die Länge, die Höhe und die Breite deines Klassenzimmers.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Das Gewicht aller Schulbücher, die du an diesem Tag in die Schule mitgebracht hast.", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Das Gewicht aller Schüler der Schule.", "expression": "", "answer": "" },
+            { "label": "e", "prompt": "Die Anzahl der Stunden, die du in einer Woche in der Schule verbringst.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 26,
+          "image": "IMG_1849.HEIC",
+          "prompt": "Mathematikbuch schätzen und messen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Schätze die Länge, Breite und Dicke deines Mathematikbuchs. Überprüfe deine Schätzung durch Messen mit einem Lineal.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Schätze das Gewicht deines Mathematikbuchs. Überprüfe deine Schätzung durch Messen.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Wie lange würdest du benötigen, um dein Mathematikbuch Seite für Seite laut vorzulesen? Begründe.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-stolper-8",
+          "number": "8",
+          "tier": "stolperstelle",
+          "page": 27,
+          "image": "IMG_1850.HEIC",
+          "prompt": "Stolperstelle: Julia hat das Gewicht, die Größe oder die Zeitdauer geschätzt. Überprüfe und benenne mögliche Fehler.",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "fehleranalyse"
+          ],
+          "trap_note": "Falsche Einheit (wiegt 30 m statt t), unrealistische Strecke (Hamburg-München 10 000 m = 10 km), falscher Proportionalitätsschluss bei Wasser kochen/Sprinter-Ausdauer.",
+          "subtasks": [
+            { "label": "a", "prompt": "Ein Blauwal wiegt bis zu 30 m.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Die Strecke von Hamburg nach München ist 10 000 m lang.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "In einem Kochtopf wird Wasser erhitzt. Es dauert 2 min, bis 1 ℓ Wasser kocht. Daher dauert es 20 min, bis 10 ℓ Wasser kochen.", "expression": "",
+              "answer": "" },
+            { "label": "d", "prompt": "Ein Sprinter braucht für 100 m 12 s. Für 10 km benötigt er also 1200 s.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 27,
+          "image": "IMG_1850.HEIC",
+          "prompt": "Teste dein Gefühl für Längen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Zeichne auf weißem Papier ohne Lineal Strecken von 2 cm, 10 cm, 20 cm und 26 cm. Überprüfe danach durch Messen mit dem Lineal.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Arbeitet in Gruppen: Nehmt eine Schnur und spannt damit eine Länge von 1 m, 2 m und 6 m. Überprüft durch Messen mit einem Maßband.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 27,
+          "image": "IMG_1850.HEIC",
+          "prompt": "Teste dein Zeitgefühl:",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen",
+            "zeit"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Schließe die Augen und öffne sie nach genau einer Minute wieder. Überprüfe dich selbst mit einer Uhr.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Teste auch dein Gefühl für längere und kürzere Zeitabschnitte (für 2 min oder 10 s).", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 27,
+          "image": "IMG_1850.HEIC",
+          "prompt": "Arbeitet in Gruppen. Schätzt die folgenden Anzahlen, Zeitdauern, ... und begründet eure Lösung.",
+          "has_diagram": false,
+          "skill_tags": [
+            "schaetzen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "die Anzahl der Schüler in eurer Schule", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "die Zeit, die ihr für Mathematik-Hausaufgaben seit Beginn des Schuljahres benötigt habt", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "die Höhe eurer Schule", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "das Gewicht aller Schülertische in eurem Klassenzimmer", "expression": "", "answer": "" },
+            { "label": "e", "prompt": "die Anzahl der Schüler, die man benötigen würde, um eine 1000 m lange Menschenkette zu bilden", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.6-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 27,
+          "image": "IMG_1850.HEIC",
+          "prompt": "Schätze jeweils die Weltrekorde aus der Tierwelt (Blauwal, Netzpython, Riesenschildkröte, Giraffe, Gepard, Strauß) und recherchiere dann in einem Lexikon oder im Internet.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schaetzen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.6-ausblick-13",
+          "number": "13",
+          "tier": "ausblick",
+          "page": 27,
+          "image": "IMG_1850.HEIC",
+          "prompt": "Ausblick: Prüfe, ob die Aussage wahr oder falsch ist. Begründe deine Antwort.",
+          "has_diagram": false,
+          "skill_tags": [
+            "groessen",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Die Entfernung von Berlin nach Wiesbaden ist länger als die Strecke, die du in zehn Stunden zu Fuß zurücklegen kannst.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Einer deiner Arme ist schwerer als eine Flasche Sprudel.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Langsam von 1 bis 20 zu zählen dauert länger, als eine trockene Scheibe Toastbrot zu essen.", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "1 kg Eisen ist schwerer als 1 kg Federn.", "expression": "", "answer": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.7",
+      "title": "Größen umrechnen",
+      "pages": "28-31",
+      "images": [
+        "IMG_1851.HEIC",
+        "IMG_1852.HEIC",
+        "IMG_1853.HEIC",
+        "IMG_1854.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Umrechnungszahlen bei Längen und Gewichten",
+          "summary": "Länge: 1 km = 1000 m, 1 m = 10 dm, 1 dm = 10 cm, 1 cm = 10 mm. Gewicht: 1 t = 1000 kg, 1 kg = 1000 g, 1 g = 1000 mg. Kleinere Einheit heißt größere Maßzahl; größere Einheit heißt kleinere Maßzahl.",
+          "terms": [
+            "Umrechnungszahl",
+            "km",
+            "m",
+            "dm",
+            "cm",
+            "mm",
+            "t",
+            "kg",
+            "g",
+            "mg"
+          ]
+        },
+        {
+          "title": "Umrechnungszahlen bei Zeiten",
+          "summary": "Tag: 1 d = 24 h; Stunde: 1 h = 60 min; Minute: 1 min = 60 s.",
+          "terms": [
+            "d",
+            "h",
+            "min",
+            "s"
+          ]
+        },
+        {
+          "title": "Zeitpunkt und Zeitspanne",
+          "summary": "Zwischen zwei Zeitpunkten liegt die Zeitspanne. Beispiel: Zwischen den Zeitpunkten 14:00 und 18:00 liegt die Zeitspanne von 4 Stunden.",
+          "terms": [
+            "Zeitpunkt",
+            "Zeitspanne"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Rechne um: a) 3 m in die nächstkleinere Einheit, b) 4000 mg in die nächstgrößere Einheit.",
+          "solution": "a) 3 m = 3 · 10 dm = 30 dm. b) 4000 mg = 4 · 1000 mg = 4 g."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Rechne um: a) 5 h in die nächstkleinere Einheit, b) 72 h in die nächstgrößere Einheit.",
+          "solution": "a) 5 h = 5 · 60 min = 300 min. b) 72 h = 3 · 24 h = 3 d."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.7-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 28,
+          "image": "IMG_1851.HEIC",
+          "prompt": "Rechne die Größenangabe in die nächstkleinere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "laengen",
+            "gewichte"
+          ],
+          "trap_note": "VAR-Falle: Nach dem Multiplizieren mit 10 oder 1000 unbedingt die NEUE kleinere Einheit hinschreiben (nicht die alte Einheit kopieren).",
+          "subtasks": [
+            { "label": "a", "prompt": "Länge", "expression": "6 cm", "answer": "" },
+            { "label": "b", "prompt": "Länge", "expression": "20 m", "answer": "" },
+            { "label": "c", "prompt": "Länge", "expression": "4 km", "answer": "" },
+            { "label": "d", "prompt": "Länge", "expression": "132 dm", "answer": "" },
+            { "label": "e", "prompt": "Gewicht", "expression": "18 kg", "answer": "" },
+            { "label": "f", "prompt": "Gewicht", "expression": "30 g", "answer": "" },
+            { "label": "g", "prompt": "Gewicht", "expression": "5 t", "answer": "" },
+            { "label": "h", "prompt": "Gewicht", "expression": "212 g", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 28,
+          "image": "IMG_1851.HEIC",
+          "prompt": "Rechne die Größenangabe in die nächstgrößere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "laengen",
+            "gewichte"
+          ],
+          "trap_note": "VAR-Falle: Bei Umrechnung in die größere Einheit durch 10 bzw. 1000 teilen und die neue größere Einheit angeben.",
+          "subtasks": [
+            { "label": "a", "prompt": "Länge", "expression": "5000 m", "answer": "" },
+            { "label": "b", "prompt": "Länge", "expression": "40 dm", "answer": "" },
+            { "label": "c", "prompt": "Länge", "expression": "60 mm", "answer": "" },
+            { "label": "d", "prompt": "Länge", "expression": "436 000 m", "answer": "" },
+            { "label": "e", "prompt": "Gewicht", "expression": "6000 g", "answer": "" },
+            { "label": "f", "prompt": "Gewicht", "expression": "9000 kg", "answer": "" },
+            { "label": "g", "prompt": "Gewicht", "expression": "24 000 mg", "answer": "" },
+            { "label": "h", "prompt": "Gewicht", "expression": "1 983 000 g", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 29,
+          "image": "IMG_1852.HEIC",
+          "prompt": "Ergänze die Lücken.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "Einheit bzw. Maßzahl passend zur Umrechnungszahl (10 bei m/dm/cm/mm; 1000 bei km/m und t/kg/g/mg) ergänzen.",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "6 m = ■ dm", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "3 dm = 30 ■", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "23 km = ■ m", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "16 cm = 160 ■", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "3 kg = ■ g", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "70 g = ■ mg", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "12 t = ■ kg", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "15 t = 15 000 ■", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 29,
+          "image": "IMG_1852.HEIC",
+          "prompt": "Größen vergleichen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "groessen-vergleichen"
+          ],
+          "trap_note": "Vor dem Vergleichen erst in dieselbe Maßeinheit umrechnen.",
+          "subtasks": [
+            { "label": "a", "prompt": "Was ist länger: 3 km oder 2953 m, 94 dm oder 10 m, 57 000 mm oder 570 m?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Was ist schwerer: 8 kg oder 7389 g, 40 000 mg oder 400 g, 743 kg oder 7 420 000 000 mg?", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 29,
+          "image": "IMG_1852.HEIC",
+          "prompt": "Vergleiche die Quartettkarten (Seehund: Länge 17 dm, Gewicht 150 kg; Hund: Länge 120 cm, Gewicht 45 kg; Hauskatze: Länge 95 cm, Gewicht 5000 g; Luchs: Länge 1,5 m, Gewicht 22 kg). Ordne die Tiere:",
+          "has_diagram": true,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "groessen-vergleichen"
+          ],
+          "trap_note": "Unterschiedliche Einheiten (dm, cm, m bzw. kg, g) zuerst auf eine gemeinsame Einheit bringen.",
+          "subtasks": [
+            { "label": "a", "prompt": "nach der Länge", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "nach dem Gewicht", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 29,
+          "image": "IMG_1852.HEIC",
+          "prompt": "Rechne die Zeiten in die nächstkleinere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "zeit"
+          ],
+          "trap_note": "Zeitumrechnung: Umrechnungszahl ist 60 (min/s, h/min) bzw. 24 (d/h), NICHT 10 oder 100!",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "3 min", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "7 h", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "3 Tage", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "13 min", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 29,
+          "image": "IMG_1852.HEIC",
+          "prompt": "Rechne die Zeiten in die nächstgrößere Einheit um.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "zeit"
+          ],
+          "trap_note": "Durch 60 bzw. 24 teilen und neue Einheit angeben.",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "120 s", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "180 min", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "48 h", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "120 h", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Rechne in die angegebene Einheit um.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "zeit"
+          ],
+          "trap_note": "VAR-Falle Zeit-Halbe/Viertel: eineinhalb Stunden = 90 min (1,5 · 60, nicht 150!), eine halbe Stunde = 30 min, eine Viertelstunde = 15 min. Hinweis zu 8 (Heißluftballon): Maßzahlen der Lösungen 30, 48, 30, 120, 36, 3600, 45, 90, 600, 12, 15, 168.",
+          "subtasks": [
+            { "label": "a", "prompt": "in min: eine halbe Stunde, eine Viertelstunde, eine Dreiviertelstunde, eineinhalb Stunden", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "in s: eine halbe Minute, zwei Minuten, zehn Minuten, eine Stunde", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "in h: ein halber Tag, eineinhalb Tage, zwei Tage, sieben Tage", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Was dauert länger: 122 s oder 2 min, 1440 min oder 2 Tage, 4 h oder 18 000 s?",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "zeit",
+            "groessen-vergleichen"
+          ],
+          "trap_note": "Erst in gleiche Zeiteinheit umrechnen (z. B. 2 min = 120 s).",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.7-basis-10",
+          "number": "10",
+          "tier": "basis",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Entscheide, ob Zeitpunkt oder Zeitspanne gemeint sind.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zeitpunkt",
+            "zeitspanne"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Ich komme dann um vier zu dir.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Für die Hausaufgaben habe ich den ganzen Nachmittag gebraucht.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Die Erde dreht sich pro Tag einmal um ihre Achse.", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Der Mathematiker Gauß lebte von 1777 bis 1855.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-11",
+          "number": "11",
+          "tier": "basis",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Gib die Zeitspanne zwischen den Zeitpunkten an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zeitspanne"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "16:15 Uhr bis 16:53 Uhr", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "10 Uhr bis 18 Uhr", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "*1707 †1783", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-basis-12",
+          "number": "12",
+          "tier": "basis",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Amelie und Ole hatten von 7:50 Uhr bis 12:55 Uhr Schule. Wie lange waren sie in der Schule? (Amelie: 7:50 -> +10 min -> 8:00 -> +4 h -> 12:00 -> +55 min -> 12:55; Ole: 7:50 -> +5 h -> 12:50 -> +5 min -> 12:55).",
+          "has_diagram": false,
+          "skill_tags": [
+            "zeitspanne",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Wie würdest du rechnen? Berechne das Ergebnis.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Der Kinofilm läuft von 15:45 Uhr bis 17:28 Uhr. Wie lange dauert der Film?", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Herr Landau fährt jeden Morgen mit der S-Bahn um 6:50 Uhr zur Arbeit. Heute ist er um 17:12 Uhr wieder zu Hause. Wie lang war er unterwegs?", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Das Fußballtraining um 17:30 Uhr dauert 1 h 45 min. Wann endet das Training?", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Rechne die Geldbeträge in die angegebene Einheit um (1 € = 100 ct).",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "geld"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "in Cent", "expression": "5 €; 2,79 €; 30,05 €", "answer": "" },
+            { "label": "b", "prompt": "in €", "expression": "200 Cent; 465 Cent; 5699 Cent", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Wofür steht das „k“ in „km“ oder „kg“? Finde die Bedeutung heraus.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.7-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Rechne in zwei (oder mehr) Schritten in die in Klammern angegebene Einheit um. Beispiel: 3 dm = 3 · 10 cm = 30 cm = 30 · 10 mm = 300 mm",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "Mehrstufige Umrechnung: keine Zwischenstufe (z. B. dm bei m -> mm) überspringen, sonst fehlt eine Null!",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "19 m (in cm)", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "32 km (in dm)", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "15 m (in mm)", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "3 km (in mm)", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "2 t (in g)", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "50 kg (in mg)", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "17 t (in mg)", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "2 h (in s)", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 30,
+          "image": "IMG_1853.HEIC",
+          "prompt": "Ungewöhnliche Einheiten in sinnvolle Einheiten umrechnen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Rechne in sinnvolle Einheiten um: Die Klasse 5a nimmt an den Bundesjugendspielen teil. Sie muss 200 000 cm bis zum Stadion laufen und braucht dafür 1200 s. Alexander springt 3000 mm weit. Sabine wirft den 160 000 mg schweren Ball 210 dm weit. Mona braucht für den 100 000-cm-Lauf 240 s. Die Kugel beim Kugelstoßen ist 4000 g schwer, Zoé wirft sie 9000 mm weit. Die Klasse ist insgesamt 150 min im Stadion.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Schreibe selbst eine Geschichte mit ungewöhnlichen Einheiten.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-17",
+          "number": "17",
+          "tier": "weiterfuehrend",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Eine Python-Schlange kann sechs Meter lang werden, eine Waldameise 5 bis 10 mm. Wie viele Ameisen ergeben in Kette die Länge einer Python?",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "sachaufgabe"
+          ],
+          "trap_note": "Zuerst 6 m in mm umrechnen (6000 mm) vor dem Teilen.",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.7-stolper-18",
+          "number": "18",
+          "tier": "stolperstelle",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Stolperstelle: Sabrina hat in ihren Rechnungen Fehler gemacht. Beschreibe die Fehler und berichtige sie.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "fehleranalyse"
+          ],
+          "trap_note": "Typische Umrechnungsfallen: a) 24 km = 24 000 m (Faktor 1000, nicht 100); b) 3000 kg = 3 t (nicht 3 g, Verwechslung von größer/kleiner); c) 7 min = 420 s (Faktor 60, nicht 10); d) 5 m = 5000 mm (Faktor 1000, nicht 10 000).",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "24 km = 2400 m", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "3000 kg = 3 g", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "7 min = 70 s", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "5 m = 50 000 mm", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-19",
+          "number": "19",
+          "tier": "weiterfuehrend",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Mit Größen rechnen: Rechne in dieselbe Einheit um und rechne dann aus. Beispiel: 21 m + 17 cm = 2100 cm + 17 cm = 2117 cm",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "rechnen-mit-groessen"
+          ],
+          "trap_note": "Hinweis zu 19: In allen Ergebnissen kommen die gleichen Ziffern vor (Prüfhinweis: immer gleiche Ziffernfolge). Immer erst in die kleinere Einheit umwandeln und Einheit am Ergebnis mitführen.",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "200 m + 3 m", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "30 cm + 2 mm", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "2 km + 300 m", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "230 g + 20 kg", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "3 g - 700 mg", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "4 t - 800 kg", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "3 h + 50 min", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "1 min - 37 s", "answer": "" },
+            { "label": "i", "prompt": "", "expression": "8 d + 11 h", "answer": "" },
+            { "label": "j", "prompt": "", "expression": "320 dm + 3 km", "answer": "" },
+            { "label": "k", "prompt": "", "expression": "33 t - 667 000 g", "answer": "" },
+            { "label": "l", "prompt": "", "expression": "1 h - 368 s", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-20",
+          "number": "20",
+          "tier": "weiterfuehrend",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Erkläre, warum es bei den folgenden Aufgaben sinnvoller ist, die kleinere Einheit in die größere umzurechnen und dann zu addieren. Rechne.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "rechnen-mit-groessen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "60 m + 20 dm", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "90 g + 4000 mg", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "3 km + 5000 m", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "2 min + 120 s", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "89 000 kg - 80 t", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "72 h - 1 d", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-21",
+          "number": "21",
+          "tier": "weiterfuehrend",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Felix ist in Frankfurt Hauptbahnhof und will nach Kassel Hauptbahnhof fahren. In Kassel-Wilhelmshöhe muss er umsteigen (Fahrplan: Frankfurt Hbf ab 08:58 -> Kassel-Wilhelmshöhe an 10:19; ab 09:13 -> an 10:55; Kassel-Wilhelmshöhe ab 10:05 -> Kassel Hbf an 10:10; ab 10:35 -> an 10:40; ab 10:49 -> an 10:55).",
+          "has_diagram": true,
+          "skill_tags": [
+            "zeitspanne",
+            "fahrplan"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Wie lange fährt der Zug von Frankfurt Hauptbahnhof nach Kassel-Wilhelmshöhe bei den zwei angezeigten Verbindungen?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Wie lange fährt Felix von Kassel-Wilhelmshöhe nach Kassel Hauptbahnhof bei den angezeigten Verbindungen?", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Felix muss spätestens um 10:45 Uhr in Kassel am Hauptbahnhof sein. Welche Verbindung kann er nehmen? Wie lange fährt er?", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-weiter-22",
+          "number": "22",
+          "tier": "weiterfuehrend",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Runde die Größen. Beispiel: 3448 m gerundet auf km: 3448 m ≈ 3000 m = 3 km",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "runden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Runde auf km", "expression": "5689 m; 9400 m; 34 650 m", "answer": "" },
+            { "label": "b", "prompt": "Runde auf cm", "expression": "71 mm; 146 mm; 95 mm", "answer": "" },
+            { "label": "c", "prompt": "Runde auf m", "expression": "873 cm; 32 dm; 9950 mm", "answer": "" },
+            { "label": "d", "prompt": "Runde auf kg", "expression": "9129 g; 1345 g; 21 750 g", "answer": "" },
+            { "label": "e", "prompt": "Runde auf t", "expression": "1100 kg; 4505 kg; 9500 kg", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.7-ausblick-23",
+          "number": "23",
+          "tier": "ausblick",
+          "page": 31,
+          "image": "IMG_1854.HEIC",
+          "prompt": "Ausblick: Eine Woche hat 7 Tage. Ein Jahr, das kein Schaltjahr ist, hat 365 Tage.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zeit",
+            "kalender"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Welcher Wochentag ist am 3. Oktober, wenn der 1. September ein Sonntag war?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "In diesem Jahr ist Irinas Geburtstag an einem Samstag. An welchem Wochentag ist er nächstes Jahr, wenn kein Schaltjahr ist? Überlege auch für deinen eigenen Geburtstag.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Wie viele Tage sind es vom 16. Oktober bis zum Jahresende? Wie viele sind es von dem heutigen Datum aus?", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Die Sommerferien gehen vom 28. Juli bis zum 10. September. Wie viele Tage sind das?", "expression": "", "answer": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.8",
+      "title": "Größen in Kommaschreibweise",
+      "pages": "32-33",
+      "images": [
+        "IMG_1855.HEIC",
+        "IMG_1856.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Einheitentafel",
+          "summary": "Größen in Kommaschreibweise kann man mithilfe einer Einheitentafel in eine kleinere Einheit ohne Komma umrechnen. Bei Längen hat m drei Stellen (H, Z, E), dm eine Stelle (E), cm eine Stelle (E), mm eine Stelle (E). Bei Gewichten haben t (E), kg (H, Z, E), g (H, Z, E), mg (H, Z, E) jeweils Dreierblöcke.",
+          "terms": [
+            "Kommaschreibweise",
+            "Einheitentafel"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Schreibe mithilfe einer Einheitentafel ohne Komma: a) 6,7 km und 3,8 cm; b) 1,175 kg und 0,85 t.",
+          "solution": "a) 6,7 km = 6 km 700 m = 6700 m; 3,8 cm = 3 cm 8 mm = 38 mm. b) 1,175 kg = 1 kg 175 g = 1175 g; 0,85 t = 0 t 850 kg = 850 kg."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.8-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 32,
+          "image": "IMG_1855.HEIC",
+          "prompt": "Trage die Längen in eine Einheitentafel ein. Schreibe dann ohne Komma.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheitentafel",
+            "laengen"
+          ],
+          "trap_note": "VAR-Falle: Nullen am Ende auffüllen (z. B. 8,9 m = 890 cm oder 89 dm) UND die neue kleinere Einheit hinter die Zahl schreiben!",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "8,95 m", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "8,9 m", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "0,2 cm", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "4,2 km", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.8-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 32,
+          "image": "IMG_1855.HEIC",
+          "prompt": "Trage die Größen in eine Einheitentafel ein. Schreibe dann ohne Komma.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheitentafel"
+          ],
+          "trap_note": "VAR-Falle: Bei kg/g/t sind es 3 Stellen pro Einheit (0,9 kg = 900 g, nicht 90 g oder 9 g; 20,25 km = 20 250 m).",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "9,225 t", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "6,75 kg", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "2,9 g", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "0,9 kg", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "10,5 kg", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "20,25 km", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "20,25 g", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "20,25 m", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.8-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Schreibe ohne Komma (Bilder mit Größenangaben).",
+          "has_diagram": true,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "Auch bei der neuen Zahl ohne Komma immer die passende kleinere Maßeinheit dazuschreiben.",
+          "subtasks": [
+            { "label": "a", "prompt": "Fußballtor", "expression": "7,32 m; 2,44 m", "answer": "" },
+            { "label": "b", "prompt": "Erdbeerschale", "expression": "2,5 kg", "answer": "" },
+            { "label": "c", "prompt": "Schulweg", "expression": "1,5 km", "answer": "" },
+            { "label": "d", "prompt": "Elefant", "expression": "5,6 t", "answer": "" },
+            { "label": "e", "prompt": "Baumstamm-Durchmesser", "expression": "2,1 cm", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.8-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Schreibe ohne Komma. Verwende – falls nötig – eine Einheitentafel.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheitentafel"
+          ],
+          "trap_note": "Aufpassen bei Nullen nach dem Komma (6,002 km = 6002 m; 6,02 km = 6020 m; 6,2 km = 6200 m).",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "6,002 km; 6,02 km; 6,2 km", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "27,98 m; 279,8 m; 279,8 cm", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "0,775 kg; 0,75 kg; 0,7 kg", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "7,5 g; 7,55 g; 7,555 g", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.8-weiter-5",
+          "number": "5",
+          "tier": "weiterfuehrend",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Schreibe ohne Komma. Verwende eine geeignete Einheitentafel. Tipp zu 5: 0,300 km = 0,3 km = 300 m.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheitentafel"
+          ],
+          "trap_note": "Endnullen nach dem Komma verändern den Wert nicht (0,960 kg = 960 g; 20,300 m = 2030 cm oder 203 dm).",
+          "subtasks": [
+            { "label": "1", "prompt": "", "expression": "4,2 kg", "answer": "" },
+            { "label": "2", "prompt": "", "expression": "34,67 kg", "answer": "" },
+            { "label": "3", "prompt": "", "expression": "16,891 t", "answer": "" },
+            { "label": "4", "prompt": "", "expression": "5,76 km", "answer": "" },
+            { "label": "5", "prompt": "", "expression": "43,92 km", "answer": "" },
+            { "label": "6", "prompt": "", "expression": "5,76 m", "answer": "" },
+            { "label": "7", "prompt": "", "expression": "10,81 g", "answer": "" },
+            { "label": "8", "prompt": "", "expression": "0,960 kg", "answer": "" },
+            { "label": "9", "prompt": "", "expression": "0,302 t", "answer": "" },
+            { "label": "10", "prompt": "", "expression": "102,94 km", "answer": "" },
+            { "label": "11", "prompt": "", "expression": "70,301 km", "answer": "" },
+            { "label": "12", "prompt": "", "expression": "20,300 m", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.8-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Bei Zeitangaben verzichtet man in der Regel auf die Verwendung des Kommas. Erkläre, warum Zeitangaben wie 1,7 h oder 12,37 min vermieden werden.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zeit",
+            "kommaschreibweise"
+          ],
+          "trap_note": "Umrechnungszahl 60 statt 10/100/1000! (z. B. 1,5 h = 90 min, nicht 150 min).",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.8-stolper-7",
+          "number": "7",
+          "tier": "stolperstelle",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Stolperstelle: Fehler bei Einheitentafel und Kommaschreibweise erkennen und verbessern.",
+          "has_diagram": true,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheitentafel",
+            "fehleranalyse"
+          ],
+          "trap_note": "Klassische Einheitentafel-Fallen: m braucht 3 Spalten (H, Z, E), nicht 1 Spalte (3,7 km = 3700 m, nicht 37 m); fehlende Nullen bei 0,6 m = 60 cm, 4,5 kg = 4500 g, 5,005 t = 5005 kg.",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Jan hat eine Einheitentafel für Längen angelegt (Spalten km | m | dm | cm | mm ohne H/Z/E bei m) und rechnet damit um: 3 km 7 m -> 3,7 km = 37 m. Erkläre, was er falsch gemacht hat, und verbessere.",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Miriam rechnet ohne Einheitentafel. Verbessere ihre Fehler: ① 0,6 m = 6 cm; ② 4,5 kg = 45 g; ③ 5,005 t = 55 kg",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        },
+        {
+          "task_id": "1.8-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Ordne der Größe nach.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "groessen-vergleichen"
+          ],
+          "trap_note": "Alle Angaben erst in dieselbe Einheit ohne Komma umrechnen.",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "1200 mm, 12 cm, 1,2 dm, 0,12 m", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "360 mm, 3,6 cm, 0,0036 m", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "2700 g, 2 kg, 70 g, 2,007 kg", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "60 000 mg, 6 g, 0,06 kg", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.8-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Ein Kleinwagen hat ein zulässiges Gesamtgewicht von 980 kg. Laut Fahrzeugschein hat er mit vollem Tank ein Leergewicht von 795 kg. Berechne, wie viel Gepäck noch in den Kofferraum geladen werden darf, wenn zwei Personen mit je 75 kg im Auto mitfahren.",
+          "has_diagram": false,
+          "skill_tags": [
+            "sachaufgabe",
+            "gewichte"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.8-ausblick-10",
+          "number": "10",
+          "tier": "ausblick",
+          "page": 33,
+          "image": "IMG_1856.HEIC",
+          "prompt": "Ausblick: Es geht auch umgekehrt: Beim Umwandeln von Größen in eine größere Einheit können Zahlen mit Komma entstehen.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            {
+              "label": "a",
+              "prompt": "Schreibe die folgenden Größen mit Komma. Du kannst eine Einheitentafel verwenden: ① 250 cm (in m), ② 3500 m (in km), ③ 37 mm (in cm), ④ 612 dm (in m), ⑤ 4865 g (in kg), ⑥ 6390 kg (in t), ⑦ 450 g (in kg), ⑧ 23 mg (in g)",
+              "expression": "",
+              "answer": ""
+            },
+            {
+              "label": "b",
+              "prompt": "Louis soll ohne Einheitentafel 1848 g in kg angeben. Er überlegt sich: „1 kg = 1000 g, also ist die Umrechnungszahl 1000. Ich muss daher das Komma von 1848 g um 3 Stellen (Einer, Zehner und Hunderter) nach links setzen: 1,848 kg.“ Prüfe die Überlegung von Louis an den Beispielen aus a) und an eigenen Beispielen.",
+              "expression": "",
+              "answer": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.9",
+      "title": "Maßstab",
+      "pages": "34-37",
+      "images": [
+        "IMG_1857.HEIC",
+        "IMG_1858.HEIC",
+        "IMG_1859.HEIC",
+        "IMG_1860.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Maßstab",
+          "summary": "Ein Maßstab gibt an, wievielmal die Dinge im Bild verkleinert oder vergrößert wurden. Ein Maßstab 1 : 500 („1 zu 500“) stellt eine 500-fache Verkleinerung dar: 1 cm im Bild entsprechen 500 cm = 5 m in Wirklichkeit. Ein Maßstab 500 : 1 („500 zu 1“) stellt eine 500-fache Vergrößerung dar.",
+          "terms": [
+            "Maßstab",
+            "Maßstabsleiste",
+            "Verkleinerung",
+            "Vergrößerung"
+          ]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Der Stadtplan hat einen Maßstab von 1 : 10 000. Vom Rathaus zum Staatstheater sind es auf der Karte 4 cm. Berechne, wie weit die Entfernung in Wirklichkeit ist.",
+          "solution": "1 cm im Stadtplan entsprechen 10 000 cm in Wirklichkeit. Länge in Wirklichkeit: 4 cm · 10 000 = 40 000 cm = 400 m."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Ein Handballfeld ist 40 m lang und 20 m breit. Berechne die Längen, wenn das Handballfeld im Maßstab von 1 : 200 gezeichnet werden soll.",
+          "solution": "Wandle die wirklichen Längen vor dem Dividieren in cm um: 40 m = 4000 cm -> 4000 cm : 200 = 20 cm; 20 m = 2000 cm -> 2000 cm : 200 = 10 cm. Im Heft ist das Feld 20 cm lang und 10 cm breit."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "1.9-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 35,
+          "image": "IMG_1858.HEIC",
+          "prompt": "Schreibe zu den Angaben einen Text wie im Beispiel. Beispiel: 1 : 25 000 bedeutet, dass 1 cm in der Karte 25 000 cm = 250 m in Wirklichkeit sind.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "1 : 2000", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "1 : 50 000", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "1 : 250 000", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "1 : 4 000 000", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 35,
+          "image": "IMG_1858.HEIC",
+          "prompt": "Berechne die Länge in Wirklichkeit.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Maßstab 1 : 5, Länge in der Karte 5 cm", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Maßstab 1 : 100, Länge in der Karte 4 cm", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Maßstab 1 : 5000, Länge in der Karte 2 cm", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Maßstab 1 : 20 000, Länge in der Karte 3 cm", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 35,
+          "image": "IMG_1858.HEIC",
+          "prompt": "Eine Karte des Edersees hat den Maßstab 1 : 6000. In Nord-Süd-Richtung ist der See auf der Karte etwa 20 cm breit. Berechne, wie lang diese Strecke in Wirklichkeit ist.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.9-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 35,
+          "image": "IMG_1858.HEIC",
+          "prompt": "Astrid, Lea und Sarah messen zu Hause in einer Karte die Entfernung zur Schule. Dabei benutzen die drei Mädchen jedoch Karten mit unterschiedlichen Maßstäben (Astrid: 1 : 100 000 / 6 cm; Lea: 1 : 50 000 / 9 cm; Sarah: 1 : 25 000 / 20 cm). Untersuche, wer von den Mädchen am weitesten von der Schule entfernt wohnt.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "groessen-vergleichen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.9-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 36,
+          "image": "IMG_1859.HEIC",
+          "prompt": "Ein Basketballfeld ist 30 m lang und 15 m breit. Berechne die Längen, wenn das Basketballfeld im Maßstab von 1 : 500 gezeichnet werden soll.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "Zuerst Meter in Zentimeter umrechnen (30 m = 3000 cm, 15 m = 1500 cm).",
+          "subtasks": []
+        },
+        {
+          "task_id": "1.9-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 36,
+          "image": "IMG_1859.HEIC",
+          "prompt": "Berechne die Länge im Bild.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Maßstab 1 : 3, Länge in Wirklichkeit 15 cm", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Maßstab 1 : 50, Länge in Wirklichkeit 2 m", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Maßstab 1 : 1000, Länge in Wirklichkeit 50 m", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Maßstab 1 : 20 000, Länge in Wirklichkeit 8 km", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 36,
+          "image": "IMG_1859.HEIC",
+          "prompt": "Maßstäbe zuordnen und messen (Kärtchen: 1 : 100, 1 : 1000, 1 : 20 000 000, 1 : 1 000 000 000; Bilder: VW-Bus, Brandenburger Tor, Deutschland, Erde):",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Schätze, welcher Maßstab zu welchem Bild passt. Sortiere die Bilder nach der Größe des Maßstabs.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Miss im Bild die Länge des Automobils, die Höhe des Brandenburger Tors, die Nord-Süd-Ausdehnung von Deutschland und den Durchmesser der Erde und berechne die Werte in der Wirklichkeit. Recherchiere ob deine Ergebnisse stimmen.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 36,
+          "image": "IMG_1859.HEIC",
+          "prompt": "Übertrage die Tabelle in dein Heft und vervollständige die fehlenden Einträge.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Maßstab 1 : 50, Länge im Bild 10 cm", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Maßstab 1 : 100, Länge im Bild 5 cm", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Maßstab 1 : 20, Länge in Wirklichkeit 4000 cm", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Maßstab 1 : 20 000, Länge in Wirklichkeit 800 m", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 36,
+          "image": "IMG_1859.HEIC",
+          "prompt": "Fabian benutzt einen Stadtplan mit dem Maßstab 1 : 25 000.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Erkläre, warum es wichtig ist, dass auf einem Stadtplan der Maßstab angegeben wird.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Fabian möchte zum Bahnhof und misst auf dem Plan eine Entfernung von 6 cm. Berechne, wie lang diese Strecke in Wirklichkeit ist und erkläre deine Rechnung.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Auf einem Wegweiser steht „Oper 500 m“. Berechne, wie lang diese Entfernung auf Fabians Stadtplan ist.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-stolper-10",
+          "number": "10",
+          "tier": "stolperstelle",
+          "page": 37,
+          "image": "IMG_1860.HEIC",
+          "prompt": "Stolperstelle: Tim und Fynn haben zwei Modellautos. Beide Autos sind 40 cm lang. Tims Auto ist im Maßstab 1 : 5 nachgebaut, Fynns Auto im Maßstab 1 : 6.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "fehleranalyse"
+          ],
+          "trap_note": "Dividieren statt Multiplizieren beim Übergang vom Modell zur Wirklichkeit (40 cm · 5 = 200 cm = 2 m, nicht 40 : 5 = 8 cm!).",
+          "subtasks": [
+            { "label": "a", "prompt": "Tim möchte berechnen, wie groß sein Auto in Wirklichkeit ist. Er rechnet: 40 cm : 5 = 8 cm. Was hat Tim falsch gemacht? Korrigiere seinen Fehler.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Fynn behauptet: „Die Autos sind in Wirklichkeit fast gleich groß, da der Maßstab fast gleich ist.“ Berechne die Originallängen von Fynns Auto. Erkläre dann, was an der Behauptung falsch ist.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 37,
+          "image": "IMG_1860.HEIC",
+          "prompt": "Der Eiffelturm in Paris ist fast 300 m hoch. Im Souvenirladen gibt es Modelle im Maßstab 1 : 500, 1 : 1000 und 1 : 2000.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Berechne die Höhe dieser Modelle.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Lenny und Jonas diskutieren. Lenny: „Verdoppelt man den Maßstab, so verdoppelt sich auch die Höhe des Modells.“ Jonas: „Verdoppelt man den Maßstab, so halbiert sich die Höhe des Modells.“ Wer von beiden hat recht? Begründe.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 37,
+          "image": "IMG_1860.HEIC",
+          "prompt": "Das Bild zeigt eine Skizze von Toms Kinderzimmer (3 m · 3 m; Bett 180 cm · 80 cm). Er möchte einen maßstabsgetreuen Grundriss des Zimmers auf ein DIN-A4-Blatt (210 mm breit, 297 mm hoch) zeichnen.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "grundriss-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Untersuche, welchen der angegebenen Maßstäbe er dazu benutzen kann. Zeichne mit dem gewählten Maßstab den Grundriss: ① 1 : 5, ② 1 : 10, ③ 1 : 15.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Zeichne in den Grundriss auch das Bett ein. Zeichne außerdem einen Schreibtisch (90 cm breit, 45 cm lang) und einen Kleiderschrank (120 cm lang, 60 cm breit) mit ein.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 37,
+          "image": "IMG_1860.HEIC",
+          "prompt": "Maßstab bestimmen: Bestimme zur Maßstabsleiste den Maßstab mithilfe deines Lineals.",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "messen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Leiste 0 bis 1250 m", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Leiste 0 bis 4 km", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Leiste 0 bis 60 km", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Leiste 0 bis 10 km", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.9-ausblick-14",
+          "number": "14",
+          "tier": "ausblick",
+          "page": 37,
+          "image": "IMG_1860.HEIC",
+          "prompt": "Ausblick: In den USA gibt es am Mount Rushmore vier Präsidentenköpfe, die in den Fels des Berges gehauen wurden.",
+          "has_diagram": true,
+          "skill_tags": [
+            "schaetzen",
+            "massstab"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Schätze anhand des Bildes ab, wie groß der Kopf ist. Erkläre, wie du deinen Schätzwert ermittelt hast.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Schätze, wie hoch eine Stein-Statue des „ganzen“ George Washington im gleichen Maßstab wäre. Recherchiere, wie groß George Washington tatsächlich war.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Welcher Maßstab wurde für den Präsidentenkopf am Mount Rushmore verwendet?", "expression": "", "answer": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "1.10",
+      "title": "Vermischte Aufgaben",
+      "pages": "38-39",
+      "images": [
+        "IMG_1861.HEIC",
+        "IMG_1862.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "1.10-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 38,
+          "image": "IMG_1861.HEIC",
+          "prompt": "Maria hat ihre Mitschüler nach deren Größe gefragt und die Ergebnisse in einem Säulendiagramm dargestellt (Körpergröße in cm: 131–140: 1; 141–150: 12; 151–160: 14; 161–170: 3).",
+          "has_diagram": true,
+          "skill_tags": [
+            "diagramm-ablesen",
+            "haeufigkeitstabelle"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Fertige eine Häufigkeitstabelle an.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Wie viele Schüler sind in Marias Klasse? Begründe deine Antwort.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Wie viele Schüler sind größer als 150 cm?", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Wie viele Schüler sind höchstens 160 cm groß?", "expression": "", "answer": "" },
+            { "label": "e", "prompt": "Kannst du aus dem Diagramm ablesen, wie groß das größte Mädchen und der größte Junge der Klasse ist? Begründe deine Antwort.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 38,
+          "image": "IMG_1861.HEIC",
+          "prompt": "Die Tabelle enthält die Einwohnerzahlen der größten Städte in Hessen (Stand 2015): Darmstadt 157 390, Frankfurt 724 486, Gießen 83 628, Hanau 93 382, Kassel 200 507, Offenbach 132 068, Wiesbaden 280 108.",
+          "has_diagram": true,
+          "skill_tags": [
+            "runden",
+            "saeulendiagramm-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Runde die Zahlen so, dass du sie gut in einem Säulendiagramm darstellen kannst.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Zeichne das Säulendiagramm.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 38,
+          "image": "IMG_1861.HEIC",
+          "prompt": "Regina geht einkaufen. Im Kopf rundet sie auf volle Euro und addiert die gerundeten Beträge, um den Endpreis besser abschätzen zu können.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "An der Kasse muss sie genau 3 € weniger zahlen, als sie zuvor abgeschätzt hat. Wie viele Artikel hat sie mindestens gekauft?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Regina überlegt, wie viele Artikel sie wohl mindestens hätte kaufen müssen, wenn sie an der Kasse 3 € mehr zahlen müsste als berechnet. Bestimme diese Anzahl.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 38,
+          "image": "IMG_1861.HEIC",
+          "prompt": "Welche Zahl ist gesucht? Begründe deine Wahl.",
+          "has_diagram": false,
+          "skill_tags": [
+            "stellenwert",
+            "zahlenraetsel"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "die kleinste Zahl mit 4 Ziffern", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "die größte Zahl mit 7 Ziffern", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "die größte vierstellige Zahl aus den Ziffern 1 und 2, die diese gleich oft enthält", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "die kleinste zehnstellige Zahl aus den Ziffern 8 und 9, die diese gleich oft enthält", "expression": "", "answer": "" },
+            { "label": "e", "prompt": "die größte zwölfstellige Zahl, in der jede Ziffer mindestens einmal vorkommt", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 38,
+          "image": "IMG_1861.HEIC",
+          "prompt": "In der Zeitung las man Mitte 2012: „Banküberfall in der Innenstadt. Täter erbeuteten Goldbarren im Wert von etwa 1 Million Euro.“ (Infotext: Ein Gramm Gold war 2012 etwa 40 Euro wert.)",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen",
+            "sachaufgabe"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Wie schwer war die Beute?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Informiere dich, wie viel 1 g Gold aktuell wert ist. Wie viel ist die Beute zur Zeit ungefähr wert? Runde sinnvoll, sodass du das Ergebnis berechnen kannst.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Wie viele Tüten Gummibärchen könnte man von 1 kg Gold kaufen? Begründe deine Schätzung.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 39,
+          "image": "IMG_1862.HEIC",
+          "prompt": "Das Bild zeigt zwei Riesenschuhe (mit kleiner Person daneben). Überlegt gemeinsam:",
+          "has_diagram": true,
+          "skill_tags": [
+            "schaetzen",
+            "groessen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Schätzt die Länge und die Schuhgröße der Riesenschuhe.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Wie weit würde jemand mit so großen Füßen in der Minute gehen, wenn er genauso viele Schritte in der Minute machen würde wie du?", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 39,
+          "image": "IMG_1862.HEIC",
+          "prompt": "Auf einem Bauernhof leben fünf Pferde, ein Esel, zwei Hunde, zwanzig Kühe, zehn Schafe, zehn Schweine, acht Hasen, drei Enten, zwölf Hühner und eine Ziege.",
+          "has_diagram": false,
+          "skill_tags": [
+            "haeufigkeitstabelle",
+            "saeulendiagramm-zeichnen",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Stelle die Anzahl der auf dem Bauernhof lebenden Tiere – geordnet nach ihrer Häufigkeit – in einer Häufigkeitstabelle dar. Erstelle danach ein Säulendiagramm.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Ein Schwein wiegt ungefähr 200 kg. Wie viel wiegen alle Schweine zusammen? Gib das Gewicht in Gramm, Kilogramm und Tonnen an.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Im Lager sind noch vier 25-Kilogramm-Säcke Kraftfutter für die Pferde. Ein Pferd bekommt jeden Tag 3000 g Kraftfutter. Reicht der Vorrat eine Woche für alle Pferde?", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Die durchschnittliche Futtermenge für ein Pferd beträgt pro Tag 3 kg Kraftfutter, 6 kg Heu und 1 kg Stroh. 1 kg Kraftfutter kostet 50 Cent, 1 kg Heu 5 Cent und 1 kg Stroh 3 Cent. Berechne für jede Futterart die Kosten, die für ein Pferd in einem Monat (30 Tage) anfallen. Gib auch die monatlichen Futterkosten für ein Pferd insgesamt an. Runde auf ganze Euro.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 39,
+          "image": "IMG_1862.HEIC",
+          "prompt": "Mark hat ein neues Modellflugzeug im Maßstab 1 : 45 geschenkt bekommen. Peters Modellflugzeug ist nur halb so lang und dafür im Maßstab 1 : 100 gebaut. Entscheide, welche Aussage richtig ist. Begründe.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "begruenden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "In der Wirklichkeit ist Marks Flugzeug länger.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "In der Wirklichkeit ist Peters Flugzeug länger.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Wäre Peters Flugzeug im Maßstab 1 : 90 gebaut, dann wären die Flugzeuge in der Wirklichkeit gleich groß.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1.10-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 39,
+          "image": "IMG_1862.HEIC",
+          "prompt": "Landkarten und Stadtpläne gibt es in unterschiedlichen Maßstäben. Berechne die fehlenden Einträge und gib alle Ergebnisse in Zentimetern, Metern und Kilometern an (Landkarten 1 : 100 000 / 2 cm; Touristenkarten 1 : 50 000 / Wirklichkeit 3 km; Wanderkarten 1 : 20 000 / 5 cm; Stadtpläne 1 : 10 000 / Wirklichkeit 600 m).",
+          "has_diagram": true,
+          "skill_tags": [
+            "massstab",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "1-fundament",
+      "title": "Prüfe dein neues Fundament",
+      "pages": "40-41",
+      "images": [
+        "IMG_1863.HEIC",
+        "IMG_1864.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "1-fundament-fundament-1",
+          "number": "1",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Klaus hat seine Mitschüler nach ihren Lieblingsfußballvereinen befragt. Folgende Antworten hat er erhalten: Eintracht Frankfurt, Bayern München, Bayern München, Mainz 05, Eintracht Frankfurt, Hamburger SV, Hamburger SV, VfL Wolfsburg, Mainz 05, Borussia Dortmund, Eintracht Frankfurt, Eintracht Frankfurt, Bayern München, Mainz 05, Eintracht Frankfurt, Hamburger SV, Bayern München, Mainz 05, Eintracht Frankfurt, Schalke 04, Hamburger SV, Mainz 05, Eintracht Frankfurt, Eintracht Frankfurt, Borussia Dortmund, Bayern München.",
+          "has_diagram": true,
+          "skill_tags": [
+            "strichliste",
+            "haeufigkeitstabelle",
+            "saeulendiagramm-zeichnen",
+            "diagramm-ablesen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Erstelle zu den Daten eine Strichliste und eine Häufigkeitstabelle.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Fertige ein Säulendiagramm an.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "In dem Säulendiagramm unten sind die Antworten der Schüler der Parallelklasse zu derselben Frage dargestellt. Wie viele Schüler der Parallelklasse sind jeweils Fans der Fußballvereine?", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-2",
+          "number": "2",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Zahlwörter und Zahlen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlwort-in-ziffern"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Schreibe die Zahl 123 450 als Zahlwort.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Schreibe als Zahl: elf Millionen fünfhunderttausendeins", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-3",
+          "number": "3",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Ordne die Zahlen nach ihrer Größe: 83 315, 91 022, 85 000, 787 345, 8349, 83 402",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlen-ordnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1-fundament-fundament-4",
+          "number": "4",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Runde:",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "auf Zehner", "expression": "312, 2037, 1845", "answer": "" },
+            { "label": "b", "prompt": "auf Hunderter", "expression": "126, 6723, 73 928", "answer": "" },
+            { "label": "c", "prompt": "auf Tausender", "expression": "14 872, 498, 99 999", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-5",
+          "number": "5",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Runde die Zahlen, bei denen es sinnvoll ist. Begründe deine Entscheidung.",
+          "has_diagram": false,
+          "skill_tags": [
+            "runden",
+            "sinnvoll-runden"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Ein Bundesligaspiel zwischen dem 1. FC Köln und dem HSV besuchen 39 127 Zuschauer.", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Max hat Schuhgröße 47.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Ein Blauwal wiegt 196 000 kg.", "expression": "", "answer": "" },
+            { "label": "d", "prompt": "Die Telefonnummer einer Schule lautet 8 722 387 123.", "expression": "", "answer": "" },
+            { "label": "e", "prompt": "Im Kölner Straßenkarneval feiern 1 900 000 Menschen rund um den Kölner Dom.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-6",
+          "number": "6",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Stelle die Zahlen auf einem Zahlenstrahl dar.",
+          "has_diagram": false,
+          "skill_tags": [
+            "zahlenstrahl-zeichnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "5, 13, 2, 8, 24, 17, 21", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "200, 50, 475, 325, 600", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-7",
+          "number": "7",
+          "tier": "fundament",
+          "page": 40,
+          "image": "IMG_1863.HEIC",
+          "prompt": "Rechne in die angegebene Einheit um.",
+          "has_diagram": false,
+          "skill_tags": [
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "VAR-Falle: Immer die neue Ziel-Einheit dazuschreiben!",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "70 cm in mm", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "23 t in kg", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "7 min in s", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "470 cm in dm", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "800 dm in mm", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "420 min in h", "answer": "" },
+            { "label": "g", "prompt": "", "expression": "10 kg in mg", "answer": "" },
+            { "label": "h", "prompt": "", "expression": "550 000 mm in m", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-8",
+          "number": "8",
+          "tier": "fundament",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Schreibe in einer kleineren Einheit ohne Komma. Du kannst eine Einheitentafel verwenden.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kommaschreibweise",
+            "einheitentafel"
+          ],
+          "trap_note": "VAR-Falle: Komma entfernen UND die neue kleinere Einheit (cm, kg, mm, ct, g, m) angeben!",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "5,6 dm", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "14,5 t", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "2,875 m", "answer": "" },
+            { "label": "d", "prompt": "", "expression": "10,90 €", "answer": "" },
+            { "label": "e", "prompt": "", "expression": "0,04 kg", "answer": "" },
+            { "label": "f", "prompt": "", "expression": "30,15 km", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-9",
+          "number": "9",
+          "tier": "fundament",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Ordne einem Holzkleiderbügel sinnvoll Größenangaben zu.\nLänge: 295 cm – 170 mm – 17 cm – 0,43 m – 0,04 km – 0,000 43 km – 0,002 95 km\nGewicht: 3,104 kg – 17 g – 0,001 t – 950 g – 263 g – 1087 mg – 0,000 25 kg",
+          "has_diagram": true,
+          "skill_tags": [
+            "schaetzen",
+            "kommaschreibweise",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1-fundament-fundament-10",
+          "number": "10",
+          "tier": "fundament",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Zeitpunkte und Zeitspannen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "zeitspanne"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Ein Film beginnt um 20:25 Uhr und dauert 105 min. Wann ist er zu Ende?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Ein Zug fährt um 9:52 Uhr ab und kommt um 14:06 Uhr an. Wie lange ist er unterwegs?", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-fundament-11",
+          "number": "11",
+          "tier": "fundament",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Eine Schulturnhalle ist 40 m lang und 25 m breit. Sie soll im Maßstab 1 : 50 gezeichnet werden. Gib Länge und Breite der Turnhalle in der Zeichnung an.",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1-fundament-fundament-12",
+          "number": "12",
+          "tier": "fundament",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Auf einer Landkarte im Maßstab 1 : 900 000 beträgt die Entfernung (Luftlinie) zwischen Fulda und Gießen 8 cm. Wie weit sind die Städte in Wirklichkeit voneinander entfernt?",
+          "has_diagram": false,
+          "skill_tags": [
+            "massstab",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1-fundament-fundament-13",
+          "number": "13",
+          "tier": "fundament",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Ein Fahrrad mit 26-Zoll-Rädern legt bei jeder vollen Umdrehung der Räder etwa 2 m zurück.",
+          "has_diagram": true,
+          "skill_tags": [
+            "sachaufgabe",
+            "einheiten-umrechnen"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "Wie viele Umdrehungen macht jedes Rad des Fahrrades auf einer 6 km langen Strecke?", "expression": "", "answer": "" },
+            { "label": "b", "prompt": "Wie viele Minuten benötigt ein Radfahrer für 6 km, wenn eine Umdrehung eines Rades 1 s dauert.", "expression": "", "answer": "" },
+            { "label": "c", "prompt": "Schätze, welche Zeit du mit dem Fahrrad für 6 km benötigst.", "expression": "", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-wiederholung-1",
+          "number": "1",
+          "tier": "wiederholung",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Übertrage in dein Heft und ergänze das passende Rechenzeichen:",
+          "has_diagram": false,
+          "skill_tags": [
+            "grundrechenarten"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "4 ■ 14 = 18", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "5 ■ 4 = 20", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "48 ■ 19 = 29", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-wiederholung-2",
+          "number": "2",
+          "tier": "wiederholung",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Berechne im Kopf.",
+          "has_diagram": false,
+          "skill_tags": [
+            "kopfrechnen",
+            "multiplikation"
+          ],
+          "trap_note": "",
+          "subtasks": [
+            { "label": "a", "prompt": "", "expression": "8 · 13", "answer": "" },
+            { "label": "b", "prompt": "", "expression": "10 · 11", "answer": "" },
+            { "label": "c", "prompt": "", "expression": "12 · 5", "answer": "" }
+          ]
+        },
+        {
+          "task_id": "1-fundament-wiederholung-3",
+          "number": "3",
+          "tier": "wiederholung",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Die drei Karten (9, 8, 3) werden schräg hintereinander gelegt, um damit dreistellige Zahlen zu bilden. Bilde die größte und die kleinste Zahl.",
+          "has_diagram": true,
+          "skill_tags": [
+            "stellenwert",
+            "zahlen-ordnen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "1-fundament-wiederholung-4",
+          "number": "4",
+          "tier": "wiederholung",
+          "page": 41,
+          "image": "IMG_1864.HEIC",
+          "prompt": "Bestimme mit dem Lineal die Länge der Linie.",
+          "has_diagram": true,
+          "skill_tags": [
+            "messen"
+          ],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "1-zusammenfassung",
+      "title": "Zusammenfassung",
+      "pages": "42",
+      "images": [
+        "IMG_1865.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Daten erfassen und darstellen",
+          "summary": "Mit einem Fragebogen lassen sich Daten erheben. Abzählbare Daten lassen sich gut mit einer Strichliste zusammenfassen. Werden statt der Striche Zahlenwerte angegeben, so spricht man von einer Häufigkeitstabelle. In einem Säulendiagramm kann man Daten anschaulich darstellen, auf einen Blick erfassen und gut miteinander vergleichen.",
+          "terms": [
+            "Fragebogen",
+            "Strichliste",
+            "Häufigkeitstabelle",
+            "Säulendiagramm"
+          ]
+        },
+        {
+          "title": "Natürliche Zahlen in der Stellenwerttafel",
+          "summary": "Die Zahlen 0, 1, 2, 3 ... heißen natürliche Zahlen (kurz ℕ). Man bündelt 10 Einer zu einem Zehner, 10 Zehner zu einem Hunderter usw. In der Zahl 4 379 236 987 hat die linke 3 den Wert 300 Millionen und die rechte 3 den Wert 30 000.",
+          "terms": [
+            "natürliche Zahlen",
+            "Zehnersystem",
+            "Stellenwerttafel"
+          ]
+        },
+        {
+          "title": "Natürliche Zahlen vergleichen",
+          "summary": "Von zwei natürlichen Zahlen ist diejenige die größere, die mehr Stellen hat. Bei gleich vielen Stellen ist die Zahl mit der höchsten größeren Stelle die größere.",
+          "terms": [
+            "vergleichen"
+          ]
+        },
+        {
+          "title": "Natürliche Zahlen runden",
+          "summary": "Wenn rechts von der Rundungsstelle eine 0, 1, 2, 3 oder 4 steht, wird abgerundet. Ansonsten wird aufgerundet.",
+          "terms": [
+            "Rundungsstelle",
+            "abrunden",
+            "aufrunden"
+          ]
+        },
+        {
+          "title": "Zahlenstrahl",
+          "summary": "Der Zahlenstrahl beginnt mit der Zahl 0. Er hat keinen Endpunkt, da die Folge der natürlichen Zahlen nicht abbricht. Von zwei Zahlen ist diejenige die kleinere, die auf einem Zahlenstrahl weiter links liegt.",
+          "terms": [
+            "Zahlenstrahl"
+          ]
+        },
+        {
+          "title": "Einheiten von Größen (Länge, Gewicht, Zeit)",
+          "summary": "Länge: 1 km = 1000 m, 1 m = 10 dm, 1 dm = 10 cm, 1 cm = 10 mm. Gewicht: 1 t = 1000 kg, 1 kg = 1000 g, 1 g = 1000 mg. Zeit: 1 d = 24 h, 1 h = 60 min, 1 min = 60 s, 1 Jahr = 12 Monate, 1 Woche = 7 Tage.",
+          "terms": [
+            "Länge",
+            "Gewicht",
+            "Zeit"
+          ]
+        },
+        {
+          "title": "Maßstab",
+          "summary": "Der Maßstab gibt bei Verkleinerungen und Vergrößerungen das Verhältnis einer Länge im Bild zur entsprechenden Länge in Wirklichkeit an (z. B. 1 : 100 000).",
+          "terms": [
+            "Maßstab"
+          ]
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    }
+  ]
+}

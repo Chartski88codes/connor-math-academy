@@ -1,0 +1,2295 @@
+{
+  "chapter_number": 6,
+  "slug": "06-teilbarkeit",
+  "title": "Teilbarkeit",
+  "pages": "169-188",
+  "images": [
+    "IMG_1994.HEIC",
+    "IMG_1995.HEIC",
+    "IMG_1996.HEIC",
+    "IMG_1997.HEIC",
+    "IMG_1998.HEIC",
+    "IMG_1999.HEIC",
+    "IMG_2001.HEIC",
+    "IMG_2002.HEIC",
+    "IMG_2003.HEIC",
+    "IMG_2004.HEIC",
+    "IMG_2005.HEIC",
+    "IMG_2006.HEIC",
+    "IMG_2007.HEIC",
+    "IMG_2008.HEIC",
+    "IMG_2009.HEIC",
+    "IMG_2010.HEIC",
+    "IMG_2011.HEIC",
+    "IMG_2012.HEIC",
+    "IMG_2013.HEIC",
+    "IMG_2014.HEIC"
+  ],
+  "app_topics": [],
+  "sections": [
+    {
+      "section_id": "6-fundament",
+      "title": "Dein Fundament",
+      "pages": "170-171",
+      "images": [
+        "IMG_1995.HEIC",
+        "IMG_1996.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "6-fundament-1",
+          "number": "1",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Sicher multiplizieren: Berechne im Kopf.",
+          "has_diagram": false,
+          "skill_tags": ["kopfrechnen", "multiplikation"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "9 · 8", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "7 · 9", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "6 · 7", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "8 · 8", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "6 · 8", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "9 · 4", "answer": ""},
+            {"label": "g", "prompt": "", "expression": "3 · 13", "answer": ""},
+            {"label": "h", "prompt": "", "expression": "4 · 12", "answer": ""},
+            {"label": "i", "prompt": "", "expression": "5 · 16", "answer": ""},
+            {"label": "j", "prompt": "", "expression": "9 · 9", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-2",
+          "number": "2",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Bilde das Dreifache (das Fünffache; das Zehnfache) der Zahl.",
+          "has_diagram": false,
+          "skill_tags": ["kopfrechnen", "multiplikation", "vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "7", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "8", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "9", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "10", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "12", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-3",
+          "number": "3",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Berechne geschickt.",
+          "has_diagram": false,
+          "skill_tags": ["rechengesetze", "multiplikation", "vorteilhaft-rechnen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "25 · 17 · 4", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "5 · 37 · 2", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "19 · 5 · 20", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "2 · 39 · 5", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "7 · 19 · 0", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "2 · 59 · 50", "answer": ""},
+            {"label": "g", "prompt": "", "expression": "25 · 47 · 0", "answer": ""},
+            {"label": "h", "prompt": "", "expression": "50 · 32 · 20", "answer": ""},
+            {"label": "i", "prompt": "", "expression": "4 · 25 · 10", "answer": ""},
+            {"label": "j", "prompt": "", "expression": "15 · 5 · 4", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-4",
+          "number": "4",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Bei diesen Rechenmauern steht über zwei Zahlen immer deren Produkt. Übertrage die Rechenmauern in dein Heft und ergänze.",
+          "has_diagram": true,
+          "skill_tags": ["rechenmauer", "multiplikation", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Unterste Reihe: 1 | 2 | 3 | 2", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Unterste Reihe: 2 | leer | leer | 2; zweite Reihe: 6 | leer | 2", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Unterste Reihe: 1 | leer | leer | leer; zweite Reihe: 2 | leer | leer; dritte Reihe: 4 | leer; Spitze: 24", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-5",
+          "number": "5",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Finde Multiplikationsaufgaben. Beispiel: 3 · 12 = 36. Faktor-Tabelle 1: [7, 2, 17; 3, 13, 19; 5, 11, 6] · Faktor-Tabelle 2: [3, 9, 12; 2, 7, 4; 5, 11, 1] = Produkt-Tabelle: [121, 26, 76; 15, 85, 6; 18, 36, 49].",
+          "has_diagram": true,
+          "skill_tags": ["multiplikation", "faktoren"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-6",
+          "number": "6",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Ein Pkw benötigt für 100 km im Durchschnitt 7 l Benzin. Gib an, wie viel Liter Benzin man für 1000 km benötigt.",
+          "has_diagram": false,
+          "skill_tags": ["sachaufgabe", "multiplikation"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-7",
+          "number": "7",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Sicher dividieren: Berechne im Kopf.",
+          "has_diagram": false,
+          "skill_tags": ["kopfrechnen", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "27 : 9", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "24 : 6", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "20 : 4", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "36 : 4", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "45 : 9", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "18 : 3", "answer": ""},
+            {"label": "g", "prompt": "", "expression": "56 : 8", "answer": ""},
+            {"label": "h", "prompt": "", "expression": "49 : 7", "answer": ""},
+            {"label": "i", "prompt": "", "expression": "81 : 9", "answer": ""},
+            {"label": "j", "prompt": "", "expression": "80 : 10", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-8",
+          "number": "8",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Die Schüler sollen 39 483 : 123 rechnen. Wer hat richtig gerechnet? Anja: 3021, Tom: 3210, Eva: 321, Paul: 3201, Markus: 32 100.",
+          "has_diagram": false,
+          "skill_tags": ["division", "ueberschlag"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-9",
+          "number": "9",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Welcher Rest ergibt sich, wenn man die Zahl durch 2 (durch 3; durch 5; durch 10) dividiert?",
+          "has_diagram": false,
+          "skill_tags": ["division-mit-rest", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "11", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "18", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "23", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "30", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "32", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "60", "answer": ""},
+            {"label": "g", "prompt": "", "expression": "15", "answer": ""},
+            {"label": "h", "prompt": "", "expression": "228", "answer": ""},
+            {"label": "i", "prompt": "", "expression": "420", "answer": ""},
+            {"label": "j", "prompt": "", "expression": "425", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-10",
+          "number": "10",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Gib eine Zahl an, die nicht 1 ist und durch die man beide Zahlen ohne Rest dividieren kann.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-teiler", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "6 und 9", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "18 und 24", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "16 und 24", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "30 und 60", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "3 und 7", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-11",
+          "number": "11",
+          "tier": "fundament",
+          "page": 170,
+          "image": "IMG_1995.HEIC",
+          "prompt": "Gib eine Zahl größer als 1 an, durch die man alle Zahlen ohne Rest dividieren kann.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-teiler", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "6, 15, 21", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "28, 35, 49, 63", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "34, 51, 68, 187", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "27, 45, 63, 108", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-12",
+          "number": "12",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Rechenwege bei der Division.",
+          "has_diagram": false,
+          "skill_tags": ["schriftliche-division", "halbschriftliche-division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Erkläre die unterschiedlichen Rechenwege für die Aufgabe 1472 : 8. (1) Schriftliche Division 1472 : 8 = 184; (2) 1000 : 8 = 125, 400 : 8 = 50, 72 : 8 = 9 -> 1472 : 8 = 184; (3) 800 : 8 = 100, 640 : 8 = 80, 32 : 8 = 4 -> 1472 : 8 = 184.", "expression": "1472 : 8", "answer": "184"},
+            {"label": "b", "prompt": "Berechne 1136 : 4 auf unterschiedlichen Wegen.", "expression": "1136 : 4", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-13",
+          "number": "13",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Berechne schriftlich.",
+          "has_diagram": false,
+          "skill_tags": ["schriftliche-division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "5480 : 8", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "4265 : 5", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "1680 : 3", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "6580 : 7", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "9216 : 9", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-14",
+          "number": "14",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Übertrage die Tabelle in dein Heft und vervollständige sie. (Spalten: : | 1 | 2 | 3 | 4 | 12 | 24; Zeile 1: 24 | 24 | 12 | ...; Zeile 2: 48 | ...; Zeile 3: leer | ... | 6 (bei 12) | ...; Zeile 4: leer | ... | 10 (bei 24))",
+          "has_diagram": true,
+          "skill_tags": ["division", "tabelle"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-15",
+          "number": "15",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Finde Divisionsaufgaben. Beispiel: 18 : 6 = 3. Dividend: [111, 45, 95; 18, 34, 22; 49, 169, 84] : Divisor: [1, 7, 5; 21, 2, 11; 13, 6, 19] = Quotient: [13, 4, 9; 111, 7, 5; 2, 17, 3].",
+          "has_diagram": true,
+          "skill_tags": ["division", "fachbegriffe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-16",
+          "number": "16",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Von Wiesbaden nach Kiel sind es etwa 650 km. Wie lange würde ein Radfahrer für eine solche Strecke benötigen, wenn er unentwegt fahren und in einer Stunde 25 km zurücklegen könnte?",
+          "has_diagram": false,
+          "skill_tags": ["sachaufgabe", "division"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-17",
+          "number": "17",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Kurz und knapp: Bilde möglichst viele verschiedene Multiplikationsaufgaben, deren Produkt 30 ist.",
+          "has_diagram": false,
+          "skill_tags": ["multiplikation", "teiler"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-18",
+          "number": "18",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Wie verändert sich der Wert eines Produktes, wenn",
+          "has_diagram": false,
+          "skill_tags": ["fachbegriffe", "produktveraenderung"],
+          "trap_note": "Richtung und Faktor der Veränderung angeben (z.B. halbiert sich / vervierfacht sich), nicht nur eine Zahl nennen.",
+          "subtasks": [
+            {"label": "a", "prompt": "ein Faktor halbiert wird,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "beide Faktoren verdoppelt werden?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-fundament-19",
+          "number": "19",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Der Wert eines Produkts von zwei aufeinanderfolgenden Zahlen ist 156. Wie heißen diese Zahlen?",
+          "has_diagram": false,
+          "skill_tags": ["multiplikation", "zahlenraetsel"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-20",
+          "number": "20",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Übertrage in dein Heft und vervollständige: 3 -(·5)-> 15 -(:■)-> 5 -(·12)-> ■ -(:■)-> 15 -(·7)-> ■",
+          "has_diagram": true,
+          "skill_tags": ["multiplikation", "division", "operatorkette"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-fundament-21",
+          "number": "21",
+          "tier": "fundament",
+          "page": 171,
+          "image": "IMG_1996.HEIC",
+          "prompt": "Der Quotient aus zwei Zahlen zwischen 1 und 25 ist 7. Welche Zahlen könnten dividiert worden sein?",
+          "has_diagram": false,
+          "skill_tags": ["division", "fachbegriffe"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "6.1",
+      "title": "Teiler und Vielfache",
+      "pages": "172-174",
+      "images": [
+        "IMG_1997.HEIC",
+        "IMG_1998.HEIC",
+        "IMG_1999.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Teiler, Vielfache",
+          "summary": "Ein Teiler einer Zahl ist eine natürliche Zahl, welche diese Zahl ohne Rest teilt: 30 : 3 = 10 (3 ist Teiler). Man schreibt kurz 3 | 30 (lies „3 teilt 30“) oder 4 ∤ 30 (lies „4 teilt nicht 30“). Multipliziert man eine Zahl mit 1, 2, 3, 4, ..., so erhält man ein Vielfaches der ersten Zahl. Ist eine Zahl a ein Teiler einer Zahl b, dann ist b ein Vielfaches von a.",
+          "terms": ["Teiler", "Vielfaches", "teilbar", "teilt", "teilt nicht"]
+        },
+        {
+          "title": "Teilermenge",
+          "summary": "Alle Teiler einer natürlichen Zahl a werden in Form einer Teilermenge T_a = {...} angegeben.",
+          "terms": ["Teilermenge"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "a) Prüfe, ob 4 ein Teiler von 48 und 38 ist. b) Bestimme die ersten drei Vielfache von 7.",
+          "solution": "a) Dividiere die Zahl durch 4 und prüfe, ob dabei ein Rest bleibt oder nicht. 48 : 4 = 12 (ohne Rest), also: 4 | 48. 38 : 4 = 9 Rest 2, also: 4 ∤ 38. b) Multipliziere 7 mit 1, 2 und 3: 1 · 7 = 7; 2 · 7 = 14; 3 · 7 = 21."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Bestimme alle Teiler von 63 und gib sie als Teilermenge T_63 an.",
+          "solution": "Zerlege die Zahl 63 in alle möglichen Produkte. Die Faktoren sind die Teiler der Zahl: 63 = 1 · 63 = 3 · 21 = 7 · 9. Schreibe die Teiler anschließend als Teilermenge auf: T_63 = {1, 3, 7, 9, 21, 63}."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "6.1-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 172,
+          "image": "IMG_1997.HEIC",
+          "prompt": "Entscheide, ob die erste Zahl ein Teiler der zweiten ist. Setze das richtige Zeichen | oder ∤.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "schreibweise"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "3 ■ 15", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "7 ■ 24", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "8 ■ 62", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "2 ■ 36", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "4 ■ 60", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "12 ■ 60", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 172,
+          "image": "IMG_1997.HEIC",
+          "prompt": "Bestimme alle Teiler von 16 (von 14, von 18).",
+          "has_diagram": false,
+          "skill_tags": ["teiler"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.1-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 172,
+          "image": "IMG_1997.HEIC",
+          "prompt": "Bestimme die ersten fünf Vielfachen.",
+          "has_diagram": false,
+          "skill_tags": ["vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "8", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "12", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "25", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "34", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "75", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "220", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 172,
+          "image": "IMG_1997.HEIC",
+          "prompt": "Untersuche, ob",
+          "has_diagram": false,
+          "skill_tags": ["vielfache", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "82 ein Vielfaches von 24 ist,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "168 ein Vielfaches von 14 ist,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "96 ein Vielfaches von 12 ist,", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "136 ein Vielfaches von 16.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Bestimme alle Teiler der Zahl und gib sie als Teilermenge an.",
+          "has_diagram": false,
+          "skill_tags": ["teilermenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "16", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "14", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "18", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "30", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "74", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "99", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Welche Teilermenge kann es sein? Setze die fehlenden Zahlen ein.",
+          "has_diagram": false,
+          "skill_tags": ["teilermenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "T_(■) = {■, 5}", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "T_(■) = {1, ■, 3, ■, 6, ■}", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "T_(■) = {1, 3, 17, ■}", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Alle Vielfachen einer Zahl kann man mit ihrer Vielfachenmenge angeben. Die Vielfachenmenge von 4 lautet V_4 = {4, 8, 12, 16, ...}. Bestimme die Vielfachenmengen von",
+          "has_diagram": false,
+          "skill_tags": ["vielfachenmenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "3", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "5", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "7", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "10", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "35", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "80", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Welche Vielfachenmenge kann es sein? Setze die fehlenden Zahlen ein.",
+          "has_diagram": false,
+          "skill_tags": ["vielfachenmenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "V_(■) = {■, 4, ■, 8, ...}", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "V_(■) = {■, ■, 9, ■, ...}", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "V_(■) = {■, ■, ■, 100, ...}", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Zeichne einen Zahlenstrahl von 1 bis 40.",
+          "has_diagram": true,
+          "skill_tags": ["zahlenstrahl", "vielfache", "gemeinsame-vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Markiere alle Vielfachen von 4 in Grün und alle Vielfachen von 3 in Rot.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Beschreibe, welche Eigenschaft die grün und rot markierten Zahlen haben.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Es sind drei aufeinander folgende Vielfache gegeben. (1) ..., 28, 35, 42, ... (2) ..., 64, 72, 80, ... (3) ..., 48, 60, 72, ... (4) ..., 143, 156, 169, ...",
+          "has_diagram": false,
+          "skill_tags": ["vielfache", "zahlenfolgen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib an, welche Zahl vervielfacht wurde. Erkläre, wie du die Antwort gefunden hast.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Ergänze die nächsten drei Vielfachen.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Gib drei Zahlen an, die gleichzeitig Vielfache aller angegebenen Zahlen sind.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "2 und 5", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "5 und 10", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "2; 4 und 6", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "3; 6 und 9", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 173,
+          "image": "IMG_1998.HEIC",
+          "prompt": "Zeichne einen Zahlenstrahl von 0 bis 20.",
+          "has_diagram": true,
+          "skill_tags": ["zahlenstrahl", "teiler", "gemeinsame-teiler"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Markiere alle Teiler von 20 in Rot und alle Teiler von 16 in Grün.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Beschreibe, welche Eigenschaft die grün und rot markierten Zahlen haben.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Eine Klasse hat 24 Schüler. Finde alle Möglichkeiten, die Klasse in gleich große Gruppen einzuteilen.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.1-weiter-14",
+          "number": "14",
+          "tier": "weiterfuehrend",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Teiler und Vielfache von 15.",
+          "has_diagram": false,
+          "skill_tags": ["teilermenge", "vielfachenmenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib alle Teiler von 15 und die ersten fünf Vielfachen von 15 in der Mengenschreibweise an.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Überprüfe, ob die Teiler von 15 auch Teiler der Vielfachen von 15 sind. Erkläre deine Beobachtung.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Bestimme die gemeinsamen Teiler der Zahlen.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-teiler"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "8 und 20", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "15 und 35", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "48 und 60", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "12, 18 und 30", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "35, 42 und 98", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-stolper-16",
+          "number": "16",
+          "tier": "stolperstelle",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Stolperstelle: Prüfe die Aussagen. Korrigiere, wenn nötig.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "begruenden"],
+          "trap_note": "Durch 0 darf man nicht teilen; außerdem ist jede Zahl selbst ihr größter Teiler.",
+          "subtasks": [
+            {"label": "a", "prompt": "„0 ist Teiler von 10, da bei 10 : 0 = 0 kein Rest bleibt.“", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "„Jeder Teiler einer Zahl ist kleiner als die Zahl selbst.“", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-17",
+          "number": "17",
+          "tier": "weiterfuehrend",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "In der Schildkrötenformation mussten die römischen Legionäre genau in einem Rechteck stehen. Auch in der Marschordnung standen sie in Reih und Glied.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Bestimme die Möglichkeiten, die es für eine Truppe von 60 Legionären gibt, sich in einem Rechteck zu formieren.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Vier Römer sind erkrankt. Können die Legionäre sich trotzdem zu einem Rechteck formieren?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Der Anführer verkündet: „Es darf nie passieren, dass genau ein oder genau sieben Legionäre fehlen.“ Erkläre, wie er das gemeint haben könnte.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-18",
+          "number": "18",
+          "tier": "weiterfuehrend",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Bei Memory werden die Spielkarten zu Spielbeginn in einem Rechteck ausgelegt.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "In einer kleinen Spielvariante wird Memory mit 12 Paaren gespielt und in einer großen Variante mit 15 Paaren. Untersuche, bei welcher Variante es zu Spielbeginn mehr Möglichkeiten gibt, die Karten in einem Rechteck auszulegen.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Häufig gehen mit der Zeit Spielkarten verloren, so dass mit weniger Karten gespielt werden muss. Untersuche, welche Möglichkeiten für ein Rechteck es gibt, wenn bei beiden Varianten 2 Kartenpaare fehlen.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.1-weiter-19",
+          "number": "19",
+          "tier": "weiterfuehrend",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Die Mitglieder des Schulchors (maximal 50 Schüler) sollen sich für ihren Auftritt in gleich langen Reihen aufstellen. Sie versuchen es in Reihen mit 2, 3, 4 und 6 Personen. Jedes Mal bleibt eine Person übrig. Bestimme, wie viele Mitglieder der Schulchor hat. Es gibt mehrere Möglichkeiten. Findest du alle?",
+          "has_diagram": false,
+          "skill_tags": ["vielfache", "division-mit-rest", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.1-ausblick-20",
+          "number": "20",
+          "tier": "ausblick",
+          "page": 174,
+          "image": "IMG_1999.HEIC",
+          "prompt": "Ausblick: Die Teiler einer Zahl außer der Zahl selbst heißen echte Teiler. Ist die Summe der echten Teiler einer Zahl gleich der Zahl selbst, so heißt die Zahl vollkommene Zahl. Ist die Summe kleiner als die Zahl, so ist sie eine „arme Zahl“. Ist die Summe größer als die Zahl, so wird sie eine „reiche Zahl“ genannt.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "vollkommene-zahlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zeige, dass 6 eine vollkommene Zahl und 12 eine reiche Zahl ist.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Überprüfe, ob es sich bei 26, 28, 30 um arme, reiche oder vollkommene Zahlen handelt.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Die drittkleinste vollkommene Zahl ist 496. Weise rechnerisch nach, dass 496 eine vollkommene Zahl ist.", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "6.2",
+      "title": "Teilbarkeit von Summen",
+      "pages": "175-176",
+      "images": [
+        "IMG_2001.HEIC",
+        "IMG_2002.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Satz über die Teiler einer Summe",
+          "summary": "Sind alle Summanden teilbar durch eine Zahl, dann ist auch die Summe durch diese Zahl teilbar. Ist genau ein Summand nicht teilbar durch eine Zahl, dann ist auch die Summe nicht teilbar durch diese Zahl. Eine entsprechende Aussage gilt auch für Differenzen.",
+          "terms": ["Summenregel", "Differenzenregel", "Summand", "Minuend", "Subtrahend"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Prüfe, ob die Zahl durch 7 teilbar ist. a) 1421, b) 814, c) 2051.",
+          "solution": "a) 1421 = 1400 + 21. 1400 und 21 sind durch 7 teilbar, also ist auch 1421 durch 7 teilbar. b) 1. Möglichkeit: 814 = 700 + 70 + 44; 2. Möglichkeit: 814 = 700 + 100 + 14; 3. Möglichkeit: 814 = 800 + 14. Da es in den Zerlegungen immer genau eine Zahl gibt, die nicht durch 7 teilbar ist, ist auch 814 nicht durch 7 teilbar. c) Du kannst auch eine Differenz bilden: 2051 = 2100 - 49. 2100 und 49 sind durch 7 teilbar, also ist auch 2051 teilbar durch 7."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "6.2-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 175,
+          "image": "IMG_2001.HEIC",
+          "prompt": "Zerlege die Zahlen so in eine Summe, dass jeder Summand durch die Zahl in Klammern teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["summenregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "24666 (6)", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "28756 (7)", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "30465 (15)", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "44231 (11)", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 175,
+          "image": "IMG_2001.HEIC",
+          "prompt": "Zerlege die Zahlen so in eine Differenz, dass Minuend und Subtrahend durch die Zahl im Klammern teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["differenzenregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "16983 (17)", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "34720 (7)", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "51935 (13)", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "89400 (30)", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 175,
+          "image": "IMG_2001.HEIC",
+          "prompt": "Prüfe die Behauptung ohne die Summe oder die Differenz zu berechnen.",
+          "has_diagram": false,
+          "skill_tags": ["summenregel", "differenzenregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "11 teilt 330 + 22", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "8 teilt 720 - 16", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "17 teilt 170 + 24", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "13 teilt 650 - 13", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 175,
+          "image": "IMG_2001.HEIC",
+          "prompt": "Prüfe, ob die folgenden Summen und Differenzen durch 2 (durch 5) teilbar sind.",
+          "has_diagram": false,
+          "skill_tags": ["summenregel", "differenzenregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "34 568 + 2345", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "45 700 - 22 010", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "89 545 + 10370", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "56712 - 34880", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Zerlege die Zahl in eine Summe und prüfe, ob sie teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["summenregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "durch 6:", "expression": "3060, 1832, 24 658", "answer": ""},
+            {"label": "b", "prompt": "durch 8:", "expression": "248, 4486, 24 848", "answer": ""},
+            {"label": "c", "prompt": "durch 16:", "expression": "1608, 352, 4882", "answer": ""},
+            {"label": "d", "prompt": "durch 30:", "expression": "15 300, 24 070, 48 660", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Zerlege die Zahl in eine Differenz und prüfe, ob sie teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["differenzenregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "durch 6:", "expression": "576, 17 996, 3586", "answer": ""},
+            {"label": "b", "prompt": "durch 12:", "expression": "708, 59 880, 23 978", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-weiter-7",
+          "number": "7",
+          "tier": "weiterfuehrend",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Für einen Theaterbesuch sammelt die Klassensprecherin von allen Mitschülern 464 € ein. Kann das stimmen, wenn der Eintritt für jeden 16 € kostet?",
+          "has_diagram": false,
+          "skill_tags": ["sachaufgabe", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.2-stolper-8",
+          "number": "8",
+          "tier": "stolperstelle",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Stolperstelle: Tim behauptet: „100 ist nicht teilbar durch 10, denn 100 ist 72 + 28 und die Zahlen 72 und 28 sind nicht durch 10 teilbar. Also ist auch 100 nicht durch 10 teilbar.“ Erkläre, was Tim falsch gemacht hat.",
+          "has_diagram": false,
+          "skill_tags": ["summenregel", "begruenden"],
+          "trap_note": "Wenn BEIDE Summanden nicht teilbar sind, kann die Summe trotzdem teilbar sein (Reste ergänzen sich).",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.2-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Prüfe die Behauptungen, indem du in eine Summe oder Differenz zerlegst. Die Buchstaben der richtigen Behauptungen ergeben von oben nach unten gelesen ein Lösungswort. Tabelle: 7 teilt 438 (M) | 7 teilt 343 (T); 11 teilt 275 (E) | 10 teilt 333 (A); 13 teilt 273 (I) | 13 teilt 155 (F); 17 teilt 316 (T) | 17 teilt 153 (L); 18 teilt 172 (U) | 18 teilt 558 (E); 35 teilt 385 (R) | 35 teilt 425 (S).",
+          "has_diagram": true,
+          "skill_tags": ["summenregel", "differenzenregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.2-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Man kann jede vier- oder mehrstellige Zahl als Summe aus einem Vielfachen von 1000 und einem dreistelligen Rest darstellen. Beispiel: 24 728 = 24 000 + 728. Da alle Vielfachen von 1000 durch 8 teilbar sind, muss man nur noch prüfen, ob 728 durch 8 teilbar ist. 720 und 8 sind durch 8 teilbar und damit ist auch 24 728 durch 8 teilbar.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-8", "summenregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Prüfe die Behauptungen.", "expression": "8 teilt 32 772; 8 teilt 32 792; 8 teilt 32 872; 8 teilt 32 892", "answer": ""},
+            {"label": "b", "prompt": "Gib vier mindestens sechsstellige Zahlen an, die durch 8 teilbar sind.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Ergänze die fehlende Ziffer, sodass die Zahl durch 8 teilbar ist.", "expression": "21411■; 387■84; 55555■; 4■6248", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.2-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Dein Mathematikbuch ist 13 mm dick. Kann eine Buchhandlung damit ein 62 cm breites Regalbrett füllen, ohne dass eine Lücke gelassen werden muss? Wie sieht es bei einem 92,3 cm breiten Regal aus?",
+          "has_diagram": false,
+          "skill_tags": ["sachaufgabe", "einheiten", "teilbarkeit"],
+          "trap_note": "Zuerst cm in mm umrechnen (62 cm = 620 mm; 92,3 cm = 923 mm)!",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.2-ausblick-12",
+          "number": "12",
+          "tier": "ausblick",
+          "page": 176,
+          "image": "IMG_2002.HEIC",
+          "prompt": "Ausblick: Ist ein Faktor eines Produktes teilbar durch eine Zahl, dann ist auch das Produkt durch diese Zahl teilbar. Prüfe, ob die folgenden Behauptungen zutreffen.",
+          "has_diagram": false,
+          "skill_tags": ["produktregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "7 ist ein Teiler von 189 = 9 · 21", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "13 ist ein Teiler von 910 = 10 · 91", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "12 ist ein Teiler von 720 = 5 · 144", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "11 ist ein Teiler von 345 = 23 · 15", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "17 ist ein Teiler von 247 = 19 · 13", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "34 ist ein Teiler von 816 = 68 · 12", "answer": ""},
+            {"label": "g", "prompt": "", "expression": "18 ist ein Teiler von 1620 = 324 · 5", "answer": ""},
+            {"label": "h", "prompt": "", "expression": "45 ist ein Teiler von 1080 = 12 · 90", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "6-streifzug",
+      "title": "Streifzug: Spiel: Teiler-Labyrinth",
+      "pages": "177",
+      "images": [
+        "IMG_2003.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Spielregeln",
+          "summary": "Stellt eure Spielfiguren auf das „Start“-Feld. Ihr seid reihum am Zug. Wer den Weg durch das Labyrinth findet und das „Ziel“-Feld als Erster erreicht, ist Sieger. Die oder der Jüngste beginnt. Zugregeln: Du darfst nicht über die schwarzen Wände ziehen. Du darfst nur waagerecht oder senkrecht ziehen und kein Feld mehrmals in einem Zug betreten. Ein Feld heißt legal, wenn deine gewürfelte Augenzahl auch ein Teiler der Zahl des Feldes ist. Du darfst nur auf legale Felder ziehen. Dein Zug: Würfle. Bei einer 1 bleibst du stehen und dein linker Nachbar ist an der Reihe. Bei einer 2, 3, 4, 5 oder 6 darfst du genauso viele Schritte auf ein legales Feld ziehen, wie du gewürfelt hast. Gibt es kein legales Feld, bleibst du stehen und dein linker Nachbar ist an der Reihe. Gibt es mehrere legale Felder, darfst du dir aussuchen, auf welches du ziehst.",
+          "terms": ["Teiler-Labyrinth", "legales Feld"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Entscheide und begründe auf welches Feld der Spieler zieht. a) Sophie steht auf Feld 25 und würfelt eine Zwei. b) Anton steht auf Feld 45 und würfelt eine Drei.",
+          "solution": "a) Sophie kann von Feld 25 mit zwei Schritten die Felder 41, 53, 11, 40 und 13 erreichen. Nur die 40 ist durch Zwei teilbar. Sophie rückt weiter auf Feld 40. b) Anton kann von Feld 45 mit drei Schritten die Felder 13, 31, 61, 40 und 68 erreichen. Keine dieser Zahlen ist durch Drei teilbar. Anton bleibt auf Feld 45 stehen und der linke Nachbar ist an der Reihe."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "6-streifzug-1",
+          "number": "1",
+          "tier": "streifzug",
+          "page": 177,
+          "image": "IMG_2003.HEIC",
+          "prompt": "Julian steht auf Feld 60 und würfelt eine Vier. Für welches Feld wird er sich entscheiden?",
+          "has_diagram": true,
+          "skill_tags": ["teiler", "labyrinth"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-streifzug-2",
+          "number": "2",
+          "tier": "streifzug",
+          "page": 177,
+          "image": "IMG_2003.HEIC",
+          "prompt": "Die Felder des Spiels haben verschiedene Farben.",
+          "has_diagram": true,
+          "skill_tags": ["teiler", "primzahlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Überlege, welche Bedeutung die Farben für die entsprechenden Zahlen haben könnten.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Ist es im Spielverlauf möglich, auf einem blauen Feld zu landen? Begründe deine Antwort!", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "6.3",
+      "title": "Teilbarkeitsregeln",
+      "pages": "178-180",
+      "images": [
+        "IMG_2004.HEIC",
+        "IMG_2005.HEIC",
+        "IMG_2006.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Teilbarkeit durch 2, 5 und 10 – Endziffernregel",
+          "summary": "Eine Zahl ist ... durch 2 teilbar, wenn sie auf 2, 4, 6, 8, 0 endet; ... durch 5 teilbar, wenn sie auf 5 oder 0 endet; ... durch 10 teilbar, wenn sie auf 0 endet. Die geraden Zahlen sind 2, 4, 6, 8, 10 ..., die ungeraden Zahlen sind 1, 3, 5, 7, 9 ...",
+          "terms": ["Endziffernregel", "gerade Zahlen", "ungerade Zahlen"]
+        },
+        {
+          "title": "Quersummenregeln",
+          "summary": "Die Quersumme einer Zahl ist die Summe aller Ziffern dieser Zahl (z.B. Quersumme von 9123: 9 + 1 + 2 + 3 = 15). Eine Zahl ist durch 3 teilbar, wenn ihre Quersumme durch 3 teilbar ist. Eine Zahl ist durch 9 teilbar, wenn ihre Quersumme durch 9 teilbar ist.",
+          "terms": ["Quersumme", "Quersummenregel"]
+        },
+        {
+          "title": "Teilbarkeit durch 6",
+          "summary": "Eine Zahl ist durch 6 teilbar, wenn sie gerade ist und ihre Quersumme durch 3 teilbar ist.",
+          "terms": ["Teilbarkeit durch 6"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "a) Untersuche, ob die Zahlen 672, 150, 125 durch 2, 5, 10 teilbar sind. b) Gib eine dreistellige Zahl an, die durch 2 und durch 5 teilbar ist.",
+          "solution": "a) 672 endet auf 2, ist also durch 2 teilbar. 150 endet auf 0, ist also durch 2, 5 und 10 teilbar. 125 endet auf 5, ist also durch 5 teilbar. b) Eine Zahl, die durch 2 und durch 5 teilbar ist, muss auf 0 enden: 120, 990, 870, ..."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Prüfe, ob die Zahl durch 3 oder durch 9 teilbar ist. a) 3177, b) 2931, c) 2806.",
+          "solution": "a) 3 + 1 + 7 + 7 = 18; 3 | 18, 9 | 18 -> 3177 ist durch 3 und durch 9 teilbar. b) 2 + 9 + 3 + 1 = 15; 3 | 15, 9 ∤ 15 -> 2931 ist durch 3, aber nicht durch 9 teilbar. c) 2 + 8 + 0 + 6 = 16; 3 ∤ 16, 9 ∤ 16 -> 2806 ist weder durch 3 noch durch 9 teilbar."
+        },
+        {
+          "title": "Beispiel 3",
+          "prompt": "Prüfe, ob die Zahl durch 6 teilbar ist. a) 2806, b) 2808.",
+          "solution": "a) 2 + 8 + 0 + 6 = 16; 3 ∤ 16 -> 2806 ist nicht durch 6 teilbar. b) 2 + 8 + 0 + 8 = 18; 3 | 18, 2 | 2808 -> 2808 ist durch 6 teilbar."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "6.3-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 178,
+          "image": "IMG_2004.HEIC",
+          "prompt": "Untersuche, ob die Zahlen durch 2, 5, 10 teilbar sind.",
+          "has_diagram": false,
+          "skill_tags": ["endziffernregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "265", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "476", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "1390", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "457", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "656", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "675", "answer": ""},
+            {"label": "g", "prompt": "", "expression": "123", "answer": ""},
+            {"label": "h", "prompt": "", "expression": "12 438", "answer": ""},
+            {"label": "i", "prompt": "", "expression": "23 340", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 178,
+          "image": "IMG_2004.HEIC",
+          "prompt": "Ordne zu, welche der Zahlen (224, 635, 207, 1000, 441, 515, 370, 8484) teilbar sind",
+          "has_diagram": false,
+          "skill_tags": ["endziffernregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "durch 2,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "durch 5,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "durch 2 und durch 5,", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "weder durch 2 noch durch 5.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 178,
+          "image": "IMG_2004.HEIC",
+          "prompt": "Bestimme alle zweistelligen Zahlen, die sowohl durch 2 als auch durch 5 teilbar sind. Erkläre das Ergebnis.",
+          "has_diagram": false,
+          "skill_tags": ["endziffernregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.3-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 178,
+          "image": "IMG_2004.HEIC",
+          "prompt": "Bilde aus den Ziffern 0, 1, 2, 3, 4, 5 alle zweistelligen Zahlen, die teilbar sind",
+          "has_diagram": false,
+          "skill_tags": ["endziffernregel", "kombinatorik"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "durch 2,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "durch 5,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "durch 10.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 179,
+          "image": "IMG_2005.HEIC",
+          "prompt": "Überprüfe, ob die Zahl durch 3 teilbar ist. Benutze die Quersummenregel.",
+          "has_diagram": false,
+          "skill_tags": ["quersummenregel", "teilbarkeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "345", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "78", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "1347", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "5556", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "111 111", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 179,
+          "image": "IMG_2005.HEIC",
+          "prompt": "Bilde aus den Ziffern (1, 2, 3, 4, 5, 6, 7, 8, 9, 0) möglichst viele",
+          "has_diagram": false,
+          "skill_tags": ["quersummenregel", "kombinatorik"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "dreistellige Zahlen, die durch 3 teilbar sind,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "vierstellige Zahlen, die durch 9 teilbar sind,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "fünfstellige Zahlen, die durch 3 und 9 teilbar sind.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 179,
+          "image": "IMG_2005.HEIC",
+          "prompt": "Ergänze die fehlende Ziffer, sodass die Zahl durch 9 teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["quersummenregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "35■", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "45■1", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "42■7", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "8■23", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "3■96", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 179,
+          "image": "IMG_2005.HEIC",
+          "prompt": "Welche der Zahlen 234; 255; 308; 324; 1342; 1713; 4218; 6228; 7107 und 9126 sind",
+          "has_diagram": false,
+          "skill_tags": ["quersummenregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "durch 3,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "durch 9 teilbar?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-9",
+          "number": "9",
+          "tier": "basis",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Überprüfe, ob die Zahl durch 6 teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-6"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "33", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "96", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "462", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "4561", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "2736", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-10",
+          "number": "10",
+          "tier": "basis",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Bilde aus den Ziffern (1, 2, 3, 4, 5, 6, 7, 8, 9, 0) möglichst viele fünfstellige Zahlen, die durch 6 teilbar sind.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-6", "kombinatorik"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.3-basis-11",
+          "number": "11",
+          "tier": "basis",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Ergänze die fehlende Ziffer, sodass die Zahl durch 6 teilbar wird. Gib alle Möglichkeiten an.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-6"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "71■", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "44■", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "91■", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "123■", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "3■36", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-basis-12",
+          "number": "12",
+          "tier": "basis",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Gib alle durch 6 teilbaren Zahlen zwischen 370 und 400 an.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-6"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.3-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Untersuche die Zahl auf Teilbarkeit durch 2, 3, 5, 6, 9 und 10. Begründe mithilfe der zugehörigen Teilbarkeitsregel.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeitsregeln", "begruenden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "45", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "77", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "4332", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "8080", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "990", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-stolper-14",
+          "number": "14",
+          "tier": "stolperstelle",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Stolperstelle: Johanna behauptet: „Eine Zahl ist genau dann durch 6 teilbar, wenn ihre Quersumme durch 6 teilbar ist.“ Überprüfe die Aussage an eigenen Beispielen.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-6", "quersummenregel"],
+          "trap_note": "Gegenbeispiel z.B. 15 (Quersumme 6, aber ungerade) oder 12 (Quersumme 3, trotzdem durch 6 teilbar).",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.3-weiter-15",
+          "number": "15",
+          "tier": "weiterfuehrend",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Finde Zahlenpaare, die durch dieselbe Zahl teilbar sind, sodass keine Zahlen übrig bleiben: 40, 81, 51, 32, 48, 39, 55, 54, 58, 70, 75, 96.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit", "gemeinsame-teiler"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.3-weiter-16",
+          "number": "16",
+          "tier": "weiterfuehrend",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Überprüfe, ob die Aussage wahr ist. Begründe.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeitsregeln", "begruenden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wenn eine Zahl durch 10 teilbar ist, dann ist sie auch durch 5 teilbar.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wenn eine Zahl durch 3 teilbar ist, dann ist sie auch durch 9 teilbar.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Wenn eine Zahl durch 2 und durch 6 teilbar ist, dann ist sie auch durch 12 teilbar.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.3-ausblick-17",
+          "number": "17",
+          "tier": "ausblick",
+          "page": 180,
+          "image": "IMG_2006.HEIC",
+          "prompt": "Ausblick: Erkunde die Teilbarkeit durch 4. Zeige, dass alle Vielfachen von 100 durch 4 teilbar sind. Erkläre dann, warum man bei 116, 2028, 10 032, 400 084, 478 158 nur eine zweistellige Zahl auf Teilbarkeit durch 4 prüfen muss. Gib diese Zahl an und prüfe auf Teilbarkeit durch 4.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-4", "summenregel"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "6.4",
+      "title": "Primzahlen",
+      "pages": "181-182",
+      "images": [
+        "IMG_2007.HEIC",
+        "IMG_2008.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Primzahlen",
+          "summary": "Eine Zahl ist immer teilbar durch 1 und durch sich selbst. Hat eine Zahl nur diese beiden Teiler, so heißt sie Primzahl. Die ersten Primzahlen sind 2, 3, 5, 7, 11, 13, ... Hinweis: 1 ist keine Primzahl, da 1 nur einen Teiler hat.",
+          "terms": ["Primzahl"]
+        },
+        {
+          "title": "Primfaktorzerlegung",
+          "summary": "Natürliche Zahlen, die keine Primzahlen sind, lassen sich eindeutig als Produkt schreiben, dessen Faktoren Primzahlen sind. Solch ein Produkt heißt Primfaktorzerlegung der Zahl. Primfaktorzerlegungen schreibt man auch mit Potenzen: 120 = 2 · 2 · 2 · 3 · 5 = 2^3 · 3 · 5.",
+          "terms": ["Primfaktorzerlegung", "Primfaktor", "Potenz"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Prüfe, ob es sich um eine Primzahl handelt. a) 23, b) 27.",
+          "solution": "a) 23 hat nur die Teiler 1 und 23. T_23 = {1; 23}, 23 ist Primzahl. b) 27 hat mehr als zwei Teiler. T_27 = {1; 3; 9; 27}, 27 ist keine Primzahl."
+        },
+        {
+          "title": "Beispiel 2",
+          "prompt": "Zerlege die Zahl 120 in Primfaktoren.",
+          "solution": "Schreibe die Zahl 120 als Produkt. Zerlege die Faktoren solange weiter, bis du nur noch Primfaktoren hast. Verwende nicht den Faktor 1. Sortiere die Primfaktoren: 120 = 10 · 12 = 2 · 5 · 3 · 4 = 2 · 5 · 3 · 2 · 2 = 2 · 2 · 2 · 3 · 5."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "6.4-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 181,
+          "image": "IMG_2007.HEIC",
+          "prompt": "Prüfe, welche Zahlen Primzahlen sind.",
+          "has_diagram": false,
+          "skill_tags": ["primzahlen"],
+          "trap_note": "1 ist keine Primzahl!",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "1, 3, 6, 9, 4, 7, 2, 8, 5", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "13, 21, 39, 25, 19, 16, 31, 43, 49", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "83, 29, 63, 61, 48, 77, 71", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "97, 121, 201, 123, 101, 149, 151", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 181,
+          "image": "IMG_2007.HEIC",
+          "prompt": "Wie viele Primzahlen liegen zwischen 20 und 30? Notiere sie.",
+          "has_diagram": false,
+          "skill_tags": ["primzahlen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.4-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 181,
+          "image": "IMG_2007.HEIC",
+          "prompt": "Gib alle Primzahlen an.",
+          "has_diagram": false,
+          "skill_tags": ["primzahlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "zwischen 100 und 120", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "zwischen 150 und 180", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "zwischen 230 und 270", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Übertrage die Aufgaben und ergänze in den Kästchen den fehlenden Primfaktor.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "22 = 2 · ■", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "50 = 2 · ■ · 5", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "63 = 3 · 3 · ■", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "24 = 2 · 2 · 2 · ■", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Zerlege die Zahl in Primfaktoren.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "24", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "57", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "660", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "348", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "735", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-basis-6",
+          "number": "6",
+          "tier": "basis",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Zerlege die Zahl in Primfaktoren und schreibe gleiche Faktoren als Potenzen.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "potenzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "72", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "125", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "360", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "1024", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "567", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-basis-7",
+          "number": "7",
+          "tier": "basis",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Schreibe die Zahlen wenn möglich als Produkt von Primzahlen. Begründe, warum dies nicht bei allen Teilaufgaben möglich ist.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "primzahlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "81", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "93", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "57", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "29", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "121", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-basis-8",
+          "number": "8",
+          "tier": "basis",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Fiona, Robin und Tom wollen die Zahl 180 in Primfaktoren zerlegen. Sie rechnen unterschiedlich: Fiona: 180 = 2 · 90; Robin: 180 = 18 · 10; Tom: 180 = 30 · 6.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Setze die Zerlegung von Fiona, Robin und Tom fort.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zeige, dass sich am Ende immer die gleiche Primfaktorzerlegung ergibt.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Betrachte die folgenden Produkte. Erkläre, wie du ohne zu rechnen, feststellen kannst, ob der Wert der Produkte derselbe ist.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "potenzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "2 · 8 · 25 und 4 · 5 · 20", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "2 · 4 · 8 und 2^2 · 4^2", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "6 · 8 · 27 und 3^3 · 4 · 24", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "7 · 9 · 15 und 21 · 45", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "6 · 12 · 16 und 2^2 · 144", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "4 · 12 · 35 und 5 · 14 · 22", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-stolper-10",
+          "number": "10",
+          "tier": "stolperstelle",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Stolperstelle: Begründe mit Hilfe der Primfaktorzerlegung:",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "teiler", "vielfache"],
+          "trap_note": "Nicht jede Behauptung stimmt – prüfe genau, ob alle Primfaktoren enthalten sind!",
+          "subtasks": [
+            {"label": "a", "prompt": "15 ist Teiler von 240", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "18 teilt 732", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "345 ist Vielfaches von 23", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "78 ist Vielfaches von 1716", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Die Zahl 1500 lässt sich als Produkt aus 2^2 · 3 · 5^3 darstellen. Nutze dieses Wissen, um die Primfaktorzerlegung anzugeben, ohne den Quotienten zu berechnen:",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "1500 : 3", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "1500 : 4", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "1500 : 15", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "1500 : 30", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "1500 : 75", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-weiter-12",
+          "number": "12",
+          "tier": "weiterfuehrend",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Bestimme zunächst den Wert des Terms und gib dann dessen Teilermenge an.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "teilermenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "2 · 3 · 7", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "2 · 5 · 7", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "2^2 · 3^2", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "2^3 · 3", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "7 · 11", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.4-weiter-13",
+          "number": "13",
+          "tier": "weiterfuehrend",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Die Zahl 13 ist eine Mirpzahl. „Mirp“ bedeutet rückwärts gelesen „prim“. Die Mirpzahl 13 ist rückwärts gelesen die Primzahl 31. Finde weitere Mirpzahlen.",
+          "has_diagram": false,
+          "skill_tags": ["primzahlen"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.4-ausblick-14",
+          "number": "14",
+          "tier": "ausblick",
+          "page": 182,
+          "image": "IMG_2008.HEIC",
+          "prompt": "Ausblick: Erforsche die Primfaktorzerlegung von Produkten und Quotienten.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung", "multiplikation", "division"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Zerlege beide Zahlen in Primfaktoren. (1) 4 und 20, (2) 6 und 18, (3) 10 und 80, (4) 30 und 90, (5) 210 und 15.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Welche Primfaktorzerlegung ergibt sich, wenn man beide Zahlen multipliziert?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Welche Primfaktorzerlegung ergibt sich, wenn man beide Zahlen dividiert?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "6.5",
+      "title": "Gemeinsame Teiler und gemeinsame Vielfache",
+      "pages": "183-184",
+      "images": [
+        "IMG_2009.HEIC",
+        "IMG_2010.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Kleinstes gemeinsames Vielfaches und größter gemeinsamer Teiler",
+          "summary": "Das kleinste gemeinsame Vielfache (kgV) zweier natürlicher Zahlen ist die kleinste Zahl, die gleichzeitig ein Vielfaches jeder der beiden Zahlen ist. Der größte gemeinsame Teiler (ggT) zweier natürlicher Zahlen ist die größte Zahl, die gleichzeitig beide Zahlen teilt. Ist der größte gemeinsame Teiler zweier Zahlen 1, so heißen die Zahlen „teilerfremd“.",
+          "terms": ["kgV", "kleinstes gemeinsames Vielfaches", "ggT", "größter gemeinsamer Teiler", "teilerfremd"]
+        }
+      ],
+      "beispiele": [
+        {
+          "title": "Beispiel 1",
+          "prompt": "Bestimme mithilfe der Primfaktorzerlegungen. a) ggT(24; 60), b) kgV(24; 60).",
+          "solution": "Zerlege 24 und 60 in Primfaktoren. Schreibe gleiche Primfaktoren übereinander: 24 = 2 · 2 · 2 · 3; 60 = 2 · 2 · 3 · 5. a) Der ggT ergibt sich aus dem Produkt der Primfaktoren, die in beiden Zerlegungen vorkommen: ggT(24; 60) = 2 · 2 · 3 = 12. b) Das kgV ergibt sich aus dem Produkt aller Primfaktoren. Allerdings werden Faktoren, die in beiden Zerlegungen vorkommen, nur einmal berücksichtigt: kgV(24; 60) = 2 · 2 · 2 · 3 · 5 = 120."
+        }
+      ],
+      "tasks": [
+        {
+          "task_id": "6.5-basis-1",
+          "number": "1",
+          "tier": "basis",
+          "page": 183,
+          "image": "IMG_2009.HEIC",
+          "prompt": "Gib die gemeinsamen Teiler der Zahlen an.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-teiler"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "4 und 8", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "18 und 27", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "12 und 35", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "48 und 120", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "15, 45 und 60", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-basis-2",
+          "number": "2",
+          "tier": "basis",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Gib die ersten vier gemeinsamen Vielfachen der Zahlen an.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "7 und 14", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "18 und 27", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "3 und 5", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "40 und 50", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "4, 6 und 9", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-basis-3",
+          "number": "3",
+          "tier": "basis",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Gib den größten gemeinsamen Teiler (ggT) und das kleinste gemeinsame Vielfache (kgV) an.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "kgV", "primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "12 = 2 · 2 · 3 und 88 = 2 · 2 · 2 · 11", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "90 = 2 · 3 · 3 · 5 und 140 = 2 · 2 · 5 · 7", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-basis-4",
+          "number": "4",
+          "tier": "basis",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Bestimme den ggT mithilfe der Primfaktorzerlegungen.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "ggT(12; 18)", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "ggT(21; 63)", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "ggT(100; 220)", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "ggT(126; 280)", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "ggT(30; 36; 78)", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-basis-5",
+          "number": "5",
+          "tier": "basis",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Bestimme das kgV mithilfe der Primfaktorzerlegungen.",
+          "has_diagram": false,
+          "skill_tags": ["kgV", "primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "kgV(6; 9)", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "kgV(14; 20)", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "kgV(15; 60)", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "kgV(44; 121)", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "kgV(8; 10; 12)", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-weiter-6",
+          "number": "6",
+          "tier": "weiterfuehrend",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Finde Zahlenpaare zu vorgegebenem ggT.",
+          "has_diagram": false,
+          "skill_tags": ["ggT"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Nenne zwei einstellige Zahlen, deren ggT gleich 3 (4; 1) ist.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Nenne zwei zweistellige Zahlen, deren ggT gleich 5 (6; 11) ist.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Nenne zwei dreistellige Zahlen, deren ggT gleich 2 (3; 4) ist.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-stolper-7",
+          "number": "7",
+          "tier": "stolperstelle",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Stolperstelle: Nenne – falls möglich – zwei (drei; vier) Zahlen, deren kgV die angegebene Zahl ist.",
+          "has_diagram": false,
+          "skill_tags": ["kgV", "teiler"],
+          "trap_note": "Bei Primzahlen (wie 13) gibt es nur die beiden Teiler 1 und 13; mit drei verschiedenen Zahlen > 1 ist es nicht möglich.",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "13", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "50", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "144", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "176", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "210", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-weiter-8",
+          "number": "8",
+          "tier": "weiterfuehrend",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Fehlende Zahlen bei ggT und kgV bestimmen.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "kgV"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib für ■ solche Zahlen an, dass die Aussage wahr wird. Nenne immer 3 Möglichkeiten. (1) Der ggT von 16 und ■ ist 4. (2) Der ggT von ■ und 24 ist 2. (3) Das kgV von 4 und ■ ist 36. (4) Das kgV von ■ und 12 ist 60.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Warum findest du für „Der ggT von 7 und ■ ist 2.“ keine Lösung?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-weiter-9",
+          "number": "9",
+          "tier": "weiterfuehrend",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Ein Karton soll vollständig mit Würfeln ausgelegt werden. Der Karton ist 6 cm breit, 9 cm lang und 15 cm hoch. Gib die größte Kantenlänge an, die ein solcher Würfel haben könnte.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.5-weiter-10",
+          "number": "10",
+          "tier": "weiterfuehrend",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Die Buslinien 5 und 7 fahren am Bahnhof beide um 8:00 Uhr, sodass man ohne Wartezeit umsteigen kann. Die Buslinie 5 fährt alle 20 min, die Buslinie 7 alle 25 min. Bestimme die drei nächsten Uhrzeiten, bei denen beide Buslinien wieder gleichzeitig abfahren.",
+          "has_diagram": false,
+          "skill_tags": ["kgV", "sachaufgabe", "zeit"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.5-weiter-11",
+          "number": "11",
+          "tier": "weiterfuehrend",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Zusammenhang zwischen ggT und kgV.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "kgV", "primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Bestimme den ggT und das kgV. (1) 3 und 4, (2) 7 und 21, (3) 12 und 16, (4) 36 und 60, (5) 80 und 140.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Zwischen dem ggT und dem kgV zweier Zahlen a und b gilt der Zusammenhang: kgV(a; b) = a · b : ggT(a; b). Setze die Zahlen und deine Ergebnisse für den ggT aus a) in die Formel ein und überprüfe damit deine Ergebnisse für das kgV.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Erläutere für a = 4 und b = 14, warum die Formel in b) gilt. Schreibe dazu die Primfaktorzerlegungen der beiden Zahlen auf.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.5-ausblick-12",
+          "number": "12",
+          "tier": "ausblick",
+          "page": 184,
+          "image": "IMG_2010.HEIC",
+          "prompt": "Ausblick: Informiere dich im Internet über den Euklidischen Algorithmus zur Bestimmung des größten gemeinsamen Teilers zweier Zahlen. Führe ihn an drei interessanten Beispielen durch und präsentiere die Beispiele deiner Klasse.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "euklidischer-algorithmus"],
+          "trap_note": "",
+          "subtasks": []
+        }
+      ]
+    },
+    {
+      "section_id": "6.6",
+      "title": "Vermischte Aufgaben",
+      "pages": "185",
+      "images": [
+        "IMG_2011.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "6.6-vermischte-1",
+          "number": "1",
+          "tier": "vermischte",
+          "page": 185,
+          "image": "IMG_2011.HEIC",
+          "prompt": "Mit dem Sieb des Eratosthenes kann man Primzahlen finden: Schreibe Zahlen von 1 ausgehend der Reihe nach auf. Streiche die 1 durch, denn sie ist keine Primzahl. Unterstreiche die 2, denn sie ist eine Primzahl. Streiche nun alle anderen Vielfachen von 2 durch. Gehe bei der 3 und ihren Vielfachen vor wie bei der 2. Zahlen, die bereits durchgestrichen sind, kannst du auslassen. Also brauchst du bei der 4 und ihren Vielfachen nichts mehr machen. Fahre mit der 5 und ihren Vielfachen fort und so weiter.",
+          "has_diagram": false,
+          "skill_tags": ["primzahlen", "sieb-des-eratosthenes"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie kannst du anschließend erkennen, welche Zahlen Primzahlen sind und welche nicht?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Bestimme mit dem Sieb des Eratosthenes alle Primzahlen von 1 bis 100. Überlege, warum du keine Zahlen mehr durchstreichen musst, wenn du bei der 11 angekommen bist.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6.6-vermischte-2",
+          "number": "2",
+          "tier": "vermischte",
+          "page": 185,
+          "image": "IMG_2011.HEIC",
+          "prompt": "Finde die kleinste Zahl, die durch alle einstelligen Zahlen teilbar ist. Erkläre, wie du vorgegangen bist.",
+          "has_diagram": false,
+          "skill_tags": ["kgV", "primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.6-vermischte-3",
+          "number": "3",
+          "tier": "vermischte",
+          "page": 185,
+          "image": "IMG_2011.HEIC",
+          "prompt": "Wer bin ich? (1) Ich bin ein gemeinsamer Teiler von 18 und 48 und bin ungerade. (2) Ich habe 8 Teiler, bin größer als 40 und kleiner als 50. (3) Ich bin ein Vielfaches von 6 und 9 und bin kleiner als 20. (4) Ich habe 5 Teiler und bin kleiner als 40. (5) Denke dir selbst ein solches Zahlenrätsel aus und tausche es mit deinem Partner.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "vielfache", "zahlenraetsel"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.6-vermischte-4",
+          "number": "4",
+          "tier": "vermischte",
+          "page": 185,
+          "image": "IMG_2011.HEIC",
+          "prompt": "Auf dem Schulfest hatte die Klasse 5b mehrere Stände. Am Abend werden die Kassen überprüft. Untersuche, ob die Beträge in den Kassen stimmen können. Dosenwerfen: 2 € pro Spiel – Kasse: 116 €; Lose ziehen: 3 € für 5 Lose – Kasse: 242 €; Kaffee und Kuchen: 3 € – Kasse: 466 €; Bratwurst mit Pommes: 4 € – Kasse: 184 €.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.6-vermischte-5",
+          "number": "5",
+          "tier": "vermischte",
+          "page": 185,
+          "image": "IMG_2011.HEIC",
+          "prompt": "Wenn man die Teilnehmer eines Geländelaufs in zwei, drei oder fünf gleich große Gruppen einteilt, bleibt jeweils immer ein Teilnehmer übrig. Gib an, wie viele Teilnehmer es insgesamt sein könnten. Begründe dein Ergebnis.",
+          "has_diagram": false,
+          "skill_tags": ["kgV", "division-mit-rest", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6.6-vermischte-6",
+          "number": "6",
+          "tier": "vermischte",
+          "page": 185,
+          "image": "IMG_2011.HEIC",
+          "prompt": "Um 6:20 Uhr fahren Busse der Linien 320, 460 und 840 zur gleichen Zeit am Hauptbahnhof ab. (Fahrplan: 320: 6:20, 6:24, 6:28, 6:32, ...; 460: 6:20, 6:26, 6:32, 6:38, ...; 840: 6:20, 6:30, 6:40, 6:50, ...)",
+          "has_diagram": true,
+          "skill_tags": ["kgV", "sachaufgabe", "zeit"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Alle drei Linien fahren in regelmäßigen Abständen. Gib diese Abstände an.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Untersuche, wann alle drei Linien das nächste Mal gleichzeitig abfahren.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Wie oft fahren alle drei Linien bis zum Betriebsschluss um 22:00 Uhr gleichzeitig vom Hauptbahnhof ab?", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "6-pruefe",
+      "title": "Prüfe dein neues Fundament",
+      "pages": "186-187",
+      "images": [
+        "IMG_2012.HEIC",
+        "IMG_2013.HEIC"
+      ],
+      "wissen": [],
+      "beispiele": [],
+      "tasks": [
+        {
+          "task_id": "6-pruefe-1",
+          "number": "1",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Vielfache bestimmen.",
+          "has_diagram": false,
+          "skill_tags": ["vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib die drei kleinsten Vielfachen der Zahl 6 an.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Gib die fünf kleinsten Vielfachen der Zahl 14 an.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Gib die Vielfachen von 6 zwischen 100 und 130 an.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-2",
+          "number": "2",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Prüfe, ob die Aussage richtig oder falsch ist.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "30 ist ein Vielfaches von 8.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "150 ist ein Vielfaches von 25.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "12 ist ein Teiler von 48.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "9 ist ein Teiler von 111.", "expression": "", "answer": ""},
+            {"label": "e", "prompt": "60 ist teilbar durch 15.", "expression": "", "answer": ""},
+            {"label": "f", "prompt": "260 ist teilbar durch 20.", "expression": "", "answer": ""},
+            {"label": "g", "prompt": "39 teilt 13.", "expression": "", "answer": ""},
+            {"label": "h", "prompt": "7 teilt 91.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-3",
+          "number": "3",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Bestimme alle Teiler der Zahl und gib sie als Teilermenge an.",
+          "has_diagram": false,
+          "skill_tags": ["teilermenge"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "12", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "19", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "36", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "100", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "144", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "260", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-4",
+          "number": "4",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Untersuche, ob die Zahl durch 2 (durch 5; durch 10) teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["endziffernregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "32", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "75", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "290", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "523", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "1094", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "2025", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-5",
+          "number": "5",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Untersuche, ob die Zahl durch 3 (durch 9) teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["quersummenregel"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "57", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "83", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "679", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "789", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "1332", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "8562", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-6",
+          "number": "6",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Welche Ziffern kannst du für ■ einsetzen, damit die Zahl 79■",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeitsregeln"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "durch 2 teilbar ist,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "durch 3 teilbar ist,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "durch 5 teilbar ist,", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "durch 2 und 3 teilbar ist?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-7",
+          "number": "7",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Untersuche, ob die Zahl durch 6 teilbar ist.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeit-durch-6"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "76", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "99", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "102", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "166", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "282", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "333", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-8",
+          "number": "8",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Zahlen finden mit Teilbarkeitsbedingungen.",
+          "has_diagram": false,
+          "skill_tags": ["vielfache", "primzahlen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Gib eine Zahl zwischen 100 und 150 an, die Vielfaches von 6 und von 16 ist.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Gib eine ungerade Zahl zwischen 1000 und 1010 an, die keine Primzahl ist.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Gib zwei Primzahlen an, deren Differenz 15 ist.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-9",
+          "number": "9",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Prüfe, ob die Aussage richtig oder falsch ist. Begründe.",
+          "has_diagram": false,
+          "skill_tags": ["teilbarkeitsregeln", "begruenden"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Jedes Vielfache von 8 ist durch 8 teilbar.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Jede Zahl, die durch 9 teilbar ist, ist auch durch 18 teilbar.", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Jede Zahl, die durch 10 teilbar ist, ist auch durch 5 teilbar.", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Jede Zahl, die durch 2 und durch 5 teilbar ist, ist auch durch 10 teilbar.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-10",
+          "number": "10",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Auf einem Schulfest wird Kuchen zu 2 € pro Stück verkauft. Am Abend sind bei der Abrechnung 1311 € in der Kasse. Kann das stimmen? Begründe deine Antwort.",
+          "has_diagram": false,
+          "skill_tags": ["endziffernregel", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-pruefe-11",
+          "number": "11",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Sofia möchte eine 96 cm breite Wand aus Holzbrettern zusammenbauen. Im Baumarkt gibt es Bretter in den Breiten 10 cm, 12 cm, 14 cm, 15 cm, 16 cm und 20 cm. Sofia möchte die Bretter nicht zersägen.",
+          "has_diagram": false,
+          "skill_tags": ["teiler", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Welche Breiten sind für sie geeignet?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viele Bretter muss sie mindestens kaufen?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-12",
+          "number": "12",
+          "tier": "pruefe",
+          "page": 186,
+          "image": "IMG_2012.HEIC",
+          "prompt": "Welche der Zahlen sind Primzahlen? 27, 11, 47, 57, 68, 69, 85, 91, 94, 97, 103.",
+          "has_diagram": false,
+          "skill_tags": ["primzahlen"],
+          "trap_note": "Vorsicht bei 57 (= 3 · 19) und 91 (= 7 · 13)!",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-pruefe-13",
+          "number": "13",
+          "tier": "pruefe",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Zerlege die Zahl in Primfaktoren.",
+          "has_diagram": false,
+          "skill_tags": ["primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "36", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "84", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "99", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "128", "answer": ""},
+            {"label": "e", "prompt": "", "expression": "150", "answer": ""},
+            {"label": "f", "prompt": "", "expression": "225", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-14",
+          "number": "14",
+          "tier": "pruefe",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Gib die ersten vier gemeinsamen Vielfachen der Zahlen an.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-vielfache"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "3 und 4", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "6 und 12", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "12 und 16", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "10 und 15", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-15",
+          "number": "15",
+          "tier": "pruefe",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Gib die gemeinsamen Teiler der Zahlen an.",
+          "has_diagram": false,
+          "skill_tags": ["gemeinsame-teiler"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "12 und 16", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "24 und 36", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "48 und 49", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "64 und 128", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-16",
+          "number": "16",
+          "tier": "pruefe",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Bestimme den ggT und das kgV mithilfe der Primfaktorzerlegungen.",
+          "has_diagram": false,
+          "skill_tags": ["ggT", "kgV", "primfaktorzerlegung"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "18 und 54", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "80 und 112", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "132 und 144", "answer": ""},
+            {"label": "d", "prompt": "", "expression": "108 und 162", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-17",
+          "number": "17",
+          "tier": "pruefe",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Samuel und Katharina gehen nach festen Regeln joggen um gesund und fit zu bleiben. Samuel joggt jeden sechsten Tag, während Katharina jeden vierten Tag joggt.",
+          "has_diagram": false,
+          "skill_tags": ["kgV", "sachaufgabe"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viele Tage können sie höchstens in einem Monat gemeinsam joggen? Begründe.", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viele Tage können sie höchstens in einem Jahr gemeinsam joggen? Begründe.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-pruefe-18",
+          "number": "18",
+          "tier": "pruefe",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Prüfe, ob die Zahlen in der ersten Spalte (4, 5, 6, 9) die Zahlen in der obersten Zeile (198, 444, 890, 1234, 4455, 42120, 56403) teilen oder nicht teilen. Trage das richtige Zeichen ein (| = teilt oder ∤ = teilt nicht).",
+          "has_diagram": true,
+          "skill_tags": ["teilbarkeitsregeln", "tabelle"],
+          "trap_note": "",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-wiederholung-1",
+          "number": "1",
+          "tier": "wiederholung",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Wiederholungsaufgaben: Übertrage in dein Heft und setze ein passendes Rechenzeichen ein.",
+          "has_diagram": false,
+          "skill_tags": ["grundrechenarten"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "", "expression": "12 ■ 88 = 100", "answer": ""},
+            {"label": "b", "prompt": "", "expression": "100 ■ 5 = 20", "answer": ""},
+            {"label": "c", "prompt": "", "expression": "48 ■ 19 = 29", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-wiederholung-2",
+          "number": "2",
+          "tier": "wiederholung",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Gib an oder berechne.",
+          "has_diagram": false,
+          "skill_tags": ["einheiten", "groessen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "Wie viel cm^3 sind ein Liter?", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "Wie viel Zentimeter passen in einen Meter?", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "Wie viel Gramm enthält eine Tonne?", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "Wie viele Minuten hat ein Tag?", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-wiederholung-3",
+          "number": "3",
+          "tier": "wiederholung",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Die 212 Schüler der Körbe-Grundschule planen einen großen Schulausflug. Für die gesamte Schule werden Reisebusse organisiert. In jeden Bus passen höchstens 50 Schüler. Wie viele Busse müssen mindestens bestellt werden?",
+          "has_diagram": false,
+          "skill_tags": ["sachaufgabe", "division-mit-rest"],
+          "trap_note": "Aufrunden nötig, da 4 Busse nur 200 Schüler fassen!",
+          "subtasks": []
+        },
+        {
+          "task_id": "6-wiederholung-4",
+          "number": "4",
+          "tier": "wiederholung",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Gib Beispiele für Gegenstände oder Situationen an, die",
+          "has_diagram": false,
+          "skill_tags": ["groessen", "schaetzen"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "1 cm breit sind,", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "2500 kg schwer sind,", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "90 Sekunden lang sind,", "expression": "", "answer": ""},
+            {"label": "d", "prompt": "1000 cm^3 einnehmen.", "expression": "", "answer": ""}
+          ]
+        },
+        {
+          "task_id": "6-wiederholung-5",
+          "number": "5",
+          "tier": "wiederholung",
+          "page": 187,
+          "image": "IMG_2013.HEIC",
+          "prompt": "Zeichne in dein Heft",
+          "has_diagram": false,
+          "skill_tags": ["geometrie", "vierecke"],
+          "trap_note": "",
+          "subtasks": [
+            {"label": "a", "prompt": "ein Quadrat", "expression": "", "answer": ""},
+            {"label": "b", "prompt": "ein Trapez, das kein Parallelogramm ist", "expression": "", "answer": ""},
+            {"label": "c", "prompt": "ein Viereck mit 4 gleich langen Seiten, das kein Quadrat ist", "expression": "", "answer": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "section_id": "6-zusammenfassung",
+      "title": "Zusammenfassung",
+      "pages": "188",
+      "images": [
+        "IMG_2014.HEIC"
+      ],
+      "wissen": [
+        {
+          "title": "Teiler und Vielfache, Primzahlen",
+          "summary": "Ist das Ergebnis von a : b (b ≠ 0) eine natürliche Zahl (ohne Rest), dann ist a durch b teilbar. Ist die Zahl a durch b teilbar, dann nennt man die Zahl b einen Teiler von a (kurz: b | a). Multipliziert man eine Zahl a mit 1, 2, 3, 4, ..., dann nennt man das Ergebnis ein Vielfaches der Zahl a. Ist eine Zahl a ein Teiler einer Zahl b, dann ist b ein Vielfaches von a. Natürliche Zahlen, die genau zwei Teiler haben, heißen Primzahlen. Beispiele: 21 ist durch 7 teilbar, denn 21 : 7 = 3 (7 | 21). 7 ist kein Teiler von 18 (7 ∤ 18), denn 18 : 7 = 2 Rest 4. 24 ist ein Vielfaches von 4, denn 4 · 6 = 24. 7 ist eine Primzahl (Teiler: 1 und 7).",
+          "terms": ["Teiler", "Vielfaches", "Primzahl"]
+        },
+        {
+          "title": "Teilbarkeitsregeln",
+          "summary": "Endziffernregeln: Eine Zahl ist genau dann durch 2 teilbar, wenn sie auf 2; 4; 6; 8; 0 endet; durch 5 teilbar, wenn sie auf 5 oder 0 endet; durch 10 teilbar, wenn sie auf 0 endet. Quersummenregel: Eine Zahl ist genau dann durch 3 teilbar, wenn ihre Quersumme durch 3 teilbar ist. Eine Zahl ist genau dann durch 9 teilbar, wenn ihre Quersumme durch 9 teilbar ist. Eine Zahl ist genau dann durch 6 teilbar, wenn sie gerade ist und ihre Quersumme durch 3 teilbar ist.",
+          "terms": ["Endziffernregeln", "Quersummenregel"]
+        },
+        {
+          "title": "Primfaktorzerlegung",
+          "summary": "Natürliche Zahlen, die keine Primzahlen sind, lassen sich eindeutig als Produkt schreiben, dessen Faktoren Primzahlen sind. Solch ein Produkt heißt Primfaktorzerlegung der Zahl. Beispiele: 18 = 2 · 9 = 2 · 3 · 3; 60 = 6 · 10 = 2 · 3 · 2 · 5 = 2 · 2 · 3 · 5.",
+          "terms": ["Primfaktorzerlegung"]
+        },
+        {
+          "title": "kleinstes gemeinsames Vielfaches (kgV)",
+          "summary": "Das kleinste gemeinsame Vielfache (kgV) zweier natürlicher Zahlen ist die kleinste Zahl, die gleichzeitig Vielfaches jeder der beiden Zahlen ist. Beispiel (im Buch vertauscht mit ggT-Beispiel): kgV(8; 12) = 2 · 2 · 2 · 3 = 24.",
+          "terms": ["kgV"]
+        },
+        {
+          "title": "größter gemeinsamer Teiler (ggT)",
+          "summary": "Der größte gemeinsame Teiler (ggT) zweier natürlicher Zahlen ist die größte Zahl, die gleichzeitig beide Zahlen teilt. Beispiel (im Buch vertauscht mit kgV-Beispiel): ggT(8; 12) = 2 · 2 = 4.",
+          "terms": ["ggT"]
+        }
+      ],
+      "beispiele": [],
+      "tasks": []
+    }
+  ]
+}
