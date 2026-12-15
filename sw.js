@@ -1,17 +1,20 @@
-const CACHE_NAME = 'connor-fc-v7-pause-ipad-scale';
+const CACHE_NAME = 'connor-fc-v9-sprites-phaser4';
 const CORE_ASSETS = [
   './',
   './index.html',
   './play.html',
-  './js/three.min.js',
-  './js/three-addons.js',
-  './js/arcade-game.js',
+  './js/phaser.min.js',
+  './js/freistoss-rules.js',
+  './js/freistoss-phaser.js',
   './manifest.webmanifest',
-  './assets/models/athlete.glb',
   './assets/connor-fc-crest.svg',
   './assets/alpine-trail-map.jpg',
   './assets/alpine-arcade-backdrop.jpg',
   './assets/alpine-clubhouse.jpg',
+  './assets/sprites/striker.png',
+  './assets/sprites/keeper-ready.png',
+  './assets/sprites/keeper-dive.png',
+  './assets/sprites/defender.png',
   './assets/apple-touch-icon.png',
   './assets/icon-192.png',
   './assets/icon-512.png'

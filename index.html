@@ -612,7 +612,7 @@
               <span class="mono-math" id="arcadeHighscoreLabel">Rekord: 0</span>
               <span id="freePlayModePill" class="hidden px-2.5 py-0.5 rounded-full bg-[#e76f51] text-white font-extrabold">Test-Modus aktiv (Freispiel)</span>
             </div>
-            <h2 class="text-xl sm:text-2xl font-black text-[#162e26] mt-1" data-i18n="arcade_title">Gipfel-Sprint &amp; Torjäger</h2>
+            <h2 class="text-xl sm:text-2xl font-black text-[#162e26] mt-1" data-i18n="arcade_title">Adler-Freistoß Pro · Skills &amp; Gipfel-Turnier</h2>
           </div>
 
           <div class="flex items-center gap-2.5 flex-wrap">
@@ -622,24 +622,22 @@
             </button>
             <button type="button" id="arcadeStartRunBtn" class="btn-trail-a text-xs sm:text-sm">
               <span class="glyph-pill bg-white text-[#d90429]">A</span>
-              <span id="arcadeStartBtnText" data-i18n="btn_start_arcade">Lauf starten (1 Token)</span>
+              <span id="arcadeStartBtnText" data-i18n="btn_start_arcade">Freistoß-Runde starten (1 Token)</span>
             </button>
           </div>
         </div>
 
-        <!-- Responsive Playable 3D WebGL Arena Stage (scales cleanly across 4:3 iPad, Portrait, & 16:9 Desktop) -->
-        <div id="arcadeStageBox" class="relative w-full min-h-[380px] sm:min-h-[450px] lg:min-h-0 aspect-[4/3] sm:aspect-[16/10] lg:aspect-[16/9] rounded-[16px] overflow-hidden border-[3px] border-[#162e26] bg-[#162e26]">
-          <canvas id="adlerArcadeCanvas" class="w-full h-full block touch-none"></canvas>
-        </div>
+        <!-- Responsive Playable Phaser 4 Stage (scales cleanly across iPad Portrait, 4:3, & Desktop) -->
+        <div id="arcadeStageBox" class="relative w-full min-h-[450px] sm:min-h-[500px] lg:min-h-0 aspect-[4/3] sm:aspect-[16/10] lg:aspect-[16/9] rounded-[16px] overflow-hidden border-[3px] border-[#162e26] bg-[#16243b]"></div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
           <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#cfc3ab]">
-            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip1_title">360° Steuerung &amp; Switch-Controller</div>
-            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip1_desc">Linker Touch-Stick (oder WASD / Bluetooth Nintendo Switch Controller) zum Dribbeln. [B] spielt Doppelpässe mit #7, [ZR] zündet den Turbo-Dash.</p>
+            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip1_title">FC Wisch-Kurve &amp; Lupfer (iPad-Touch)</div>
+            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip1_desc">Ziehe mit dem Finger einen C-Bogen um die Mauer ins Eck: Ende der Linie = Ziel im Tor, schneller Zug = flacher Laser, ruhiger Bogen = Lupfer über die Wand!</p>
           </div>
           <div class="p-3.5 rounded-[12px] bg-[#efe7d6] border-2 border-[#cfc3ab]">
-            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip2_title">[A] Kurvenschuss, Grätsche &amp; Hyper-Adler</div>
-            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip2_desc">Halte [A] mit Ball für harte Effet-Schüsse (bei 100 % Energie: Zeitlupen-Hyper-Adler-Schuss!). Ohne Ball führt [A] eine Grätsche aus.</p>
+            <div class="font-extrabold text-[#162e26]" data-i18n="arc_tip2_title">FC Skills-Training &amp; Grünes Timing</div>
+            <p class="mt-0.5 text-[#496359] font-semibold leading-relaxed" data-i18n="arc_tip2_desc">Übe Eck-Ziele, Bananen-Slalom, Lupfer oder Freies Training. Profi-Tipp: Tippe beim grünen Anlauf-Blitz ein 2. Mal für den Hyper-Schuss!</p>
           </div>
         </div>
       </div>
@@ -740,9 +738,9 @@
 
   </main>
 
-  <script src="js/three.min.js"></script>
-  <script src="js/three-addons.js"></script>
-  <script src="js/arcade-game.js"></script>
+  <script src="js/phaser.min.js"></script>
+  <script src="js/freistoss-rules.js"></script>
+  <script src="js/freistoss-phaser.js"></script>
 
   <script>
     (function () {
@@ -789,13 +787,13 @@
           lbl_pick_unit: 'Kleinere Ziel-Einheit wählen:',
           btn_ruler: 'Lineal: Doppelt unterstreichen',
           btn_shoot_check: 'Abschluss prüfen',
-          arcade_title: 'Alpine Strikers 3D · 3v3 Gebirgs-Arena',
-          btn_start_arcade: '3D-Match starten (1 Token)',
+          arcade_title: 'Adler-Freistoß Pro · Skills & Gipfel-Turnier',
+          btn_start_arcade: 'Freistoß-Runde starten (1 Token)',
           btn_earn_more: 'Tokens im Training',
-          arc_tip1_title: '360° Steuerung & Switch-Controller',
-          arc_tip1_desc: 'Linker Touch-Stick (oder WASD / Bluetooth Nintendo Switch Controller) zum Dribbeln. [B] spielt Doppelpässe mit #7, [ZR] zündet den Turbo-Dash.',
-          arc_tip2_title: '[A] Kurvenschuss, Grätsche & Hyper-Adler',
-          arc_tip2_desc: 'Halte [A] mit Ball für harte Effet-Schüsse (bei 100 % Energie: Zeitlupen-Hyper-Adler-Schuss!). Ohne Ball führt [A] eine Grätsche aus.',
+          arc_tip1_title: 'FC Wisch-Kurve & Lupfer (iPad-Touch)',
+          arc_tip1_desc: 'Ziehe mit dem Finger einen C-Bogen um die Mauer ins Eck: Ende der Linie = Ziel im Tor, schneller Zug = flacher Laser, ruhiger Bogen = Lupfer über die Wand!',
+          arc_tip2_title: 'FC Skills-Training & Grünes Timing',
+          arc_tip2_desc: 'Übe Eck-Ziele, Bananen-Slalom, Lupfer oder Freies Training. Profi-Tipp: Tippe beim grünen Anlauf-Blitz ein 2. Mal für den Hyper-Schuss!',
           locker_card_title: 'Berghütten-Kabine',
           locker_kits_title: 'Trikots · Eintracht-Expedition',
           locker_balls_title: 'Spielbälle für das Finale',
@@ -839,13 +837,13 @@
           lbl_pick_unit: 'Select smaller target unit:',
           btn_ruler: 'Ruler: Double-underline',
           btn_shoot_check: 'Check Answer',
-          arcade_title: 'Alpine Strikers 3D · 3v3 Mountain Arena',
-          btn_start_arcade: 'Kick Off 3D Match (1 Token)',
+          arcade_title: 'Adler-Freistoß Pro · Skills & Summit Gauntlet',
+          btn_start_arcade: 'Start Free-Kick Run (1 Token)',
           btn_earn_more: 'Earn Tokens',
-          arc_tip1_title: '360° Analog & Switch Controller Support',
-          arc_tip1_desc: 'Left Touch Stick (or WASD / Bluetooth Nintendo Switch Controller) to dribble. [B] plays 1-2 passes with #7, [ZR] triggers Turbo-Dash.',
-          arc_tip2_title: '[A] Curve Shot, Slide Tackle & Hyper-Strike',
-          arc_tip2_desc: 'Hold [A] with the ball to charge curved shots (at 100% Hyper: Slow-Mo Hyper-Eagle Strike!). Without the ball, [A] performs a slide tackle.',
+          arc_tip1_title: 'FC Touch Swipe Curve & Chip Arcs',
+          arc_tip1_desc: 'Swipe a C-curve around the wall straight into top-bins: swipe end = goal aim, fast flick = rocket, smooth draw = lofted dip over tall walls!',
+          arc_tip2_title: 'FC Skills Training & Green Timing',
+          arc_tip2_desc: 'Master Corner Targets, Swerve Rings, Chip Barriers, or Free Practice. Pro move: tap a 2nd time on the green flash for Hyper curve!',
           locker_card_title: 'Mountain Clubhouse',
           locker_kits_title: 'Club Kits · Eintracht Expedition',
           locker_balls_title: 'Finale Matchballs',
@@ -1618,7 +1616,11 @@
             tone(360, 0, 0.08, 'sine', 0.08);
             tone(540, 0.05, 0.09, 'sine', 0.08);
           } else if (kind === 'kick') {
-            tone(150, 0, 0.1, 'triangle', 0.15);
+            tone(135, 0, 0.12, 'triangle', 0.18);
+            tone(85, 0, 0.14, 'sine', 0.14);
+          } else if (kind === 'wood') {
+            tone(310, 0, 0.14, 'triangle', 0.16);
+            tone(640, 0, 0.08, 'sine', 0.12);
           } else if (kind === 'coin') {
             tone(987.77, 0, 0.07, 'sine', 0.09);
             tone(1318.5, 0.06, 0.12, 'sine', 0.1);
@@ -2952,9 +2954,9 @@
 
       /* ---------- VIEW 3: ARCADE ---------- */
       function ensureArcadeInitialized() {
-        const canvas = document.getElementById('adlerArcadeCanvas');
-        if (!arcadeInstance && window.AdlerArcadeGame) {
-          arcadeInstance = new window.AdlerArcadeGame(canvas, {
+        const stage = document.getElementById('arcadeStageBox');
+        if (!arcadeInstance && window.AdlerFreistossGame && stage) {
+          arcadeInstance = new window.AdlerFreistossGame(stage, {
             onSfx: (sfx) => playSound(sfx),
             onRequestStart: () => attemptStartArcadeRun(),
             onRunComplete: (res) => {
@@ -2981,7 +2983,7 @@
             difficulty: Math.max(1, Math.min(5, Math.ceil((11 - standings.rank) / 2))),
             freePlay: IS_FREE_PLAY_LINK
           });
-          setTimeout(() => arcadeInstance.resize(), 30);
+          setTimeout(() => arcadeInstance.resize(), 40);
         }
       }
 

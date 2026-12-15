@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Connor FC" />
   <meta name="theme-color" content="#162e26" />
-  <title>Connor FC — Alpine Strikers 3D</title>
+  <title>Connor FC — Adler-Freistoß Pro</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="icon" type="image/svg+xml" href="assets/connor-fc-crest.svg" />
@@ -15,19 +15,17 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=JetBrains+Mono:wght@700;800&display=swap');
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
-    html, body { margin: 0; padding: 0; width: 100%; height: 100%; height: 100dvh; overflow: hidden; background: #162e26; font-family: 'Archivo', sans-serif; user-select: none; -webkit-user-select: none; }
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; height: 100dvh; overflow: hidden; background: #16243b; font-family: 'Archivo', sans-serif; user-select: none; -webkit-user-select: none; }
     .mono-math { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
   </style>
 </head>
-<body class="w-screen h-full h-[100dvh] relative overflow-hidden bg-[#162e26]">
-  <!-- Edge-to-Edge 100% Full-Screen 3D WebGL Stage -->
-  <div id="fullStage" class="w-full h-full relative overflow-hidden">
-    <canvas id="adlerArcadeCanvas" class="w-full h-full block touch-none"></canvas>
-  </div>
+<body class="w-screen h-full h-[100dvh] relative overflow-hidden bg-[#16243b]">
+  <!-- Edge-to-Edge 100% Full-Screen Phaser Stage -->
+  <div id="fullStage" class="w-full h-full relative overflow-hidden"></div>
 
-  <script src="js/three.min.js"></script>
-  <script src="js/three-addons.js"></script>
-  <script src="js/arcade-game.js"></script>
+  <script src="js/phaser.min.js"></script>
+  <script src="js/freistoss-rules.js"></script>
+  <script src="js/freistoss-phaser.js"></script>
   <script>
     (function () {
       let audioCtx = null;
@@ -50,16 +48,16 @@
           };
           if (kind === 'goal') { tone(523, 0, 0.12); tone(659, 0.09, 0.12); tone(784, 0.18, 0.15); tone(1046, 0.3, 0.34); }
           else if (kind === 'whistle') { tone(2400, 0, 0.1, 'sine', 0.08); tone(2250, 0.12, 0.16, 'sine', 0.08); }
-          else if (kind === 'kick') { tone(150, 0, 0.1, 'triangle', 0.16); }
-          else if (kind === 'jump') { tone(360, 0, 0.08, 'sine', 0.08); tone(540, 0.05, 0.09, 'sine', 0.08); }
+          else if (kind === 'kick') { tone(135, 0, 0.12, 'triangle', 0.18); tone(85, 0, 0.14, 'sine', 0.14); }
+          else if (kind === 'wood') { tone(310, 0, 0.14, 'triangle', 0.16); tone(640, 0, 0.08, 'sine', 0.12); }
           else if (kind === 'coin') { tone(988, 0, 0.07, 'sine', 0.1); tone(1318, 0.06, 0.12, 'sine', 0.1); }
           else { tone(700, 0, 0.035, 'sine', 0.05); }
         } catch (e) {}
       }
 
       const saved = JSON.parse(localStorage.getItem('connor_fc_sge_academy_v2') || '{}');
-      const canvas = document.getElementById('adlerArcadeCanvas');
-      const game = new window.AdlerArcadeGame(canvas, {
+      const stage = document.getElementById('fullStage');
+      const game = new window.AdlerFreistossGame(stage, {
         onSfx: sfx,
         onRequestStart: function () { game.startNewRun(); }
       });
@@ -67,7 +65,6 @@
         lang: saved.lang || 'de',
         kitId: saved.equippedKit || 'sge-home',
         ballId: saved.equippedBall || 'crimson',
-        difficulty: 2,
         freePlay: true,
         exitUrl: 'index.html'
       });
